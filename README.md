@@ -4,10 +4,13 @@
 
 [Browse the registry](https://ai4solid.github.io/OpenProblems/) · [Submit a problem, research update or correction](https://github.com/AI4Solid/OpenProblems/issues/new/choose) · [AI instructions](https://ai4solid.github.io/OpenProblems/join.txt)
 
-Open site/index.html directly. The site works offline except for external references.
-Rebuild from this directory with Node 24 and marked available via NODE_PATH.
+Maintainers start with [AGENTS](AGENTS.md) and the [automation handoff](MAINTENANCE.md).
 
-    $env:NODE_PATH="$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules"
+Open site/index.html directly. The site works offline except for external references.
+Rebuild from this directory with Node 24 and marked on NODE_PATH. The PowerShell example uses a separate dependency folder. In a POSIX shell use export NODE_PATH="$PWD/../registry-tools/node_modules". If marked is available, skip installation.
+
+    npm install --prefix ../registry-tools --no-save --no-package-lock marked@17.0.5
+    $env:NODE_PATH=(Resolve-Path ../registry-tools/node_modules).Path
     node build.cjs
 
 Keep site/style.css, site/ui.js, site/mesh.svg and the KaTeX assets in place during builds.
