@@ -7,14 +7,15 @@
   "orcid": "0000-0002-4362-2657",
   "title": "An explicit upper bound for the stopping time of a string with dry friction",
   "links": {
-    "Physics Commons #14070 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14070",
-    "Paper, Lean code and checks · v1.0.0": "https://github.com/ssong26/String_Stopping_Time/tree/v1.0.0"
+    "Zenodo · v1.0.1": "https://doi.org/10.5281/zenodo.25766393",
+    "GitHub · v1.0.1": "https://github.com/ssong26/String_Stopping_Time/tree/v1.0.1",
+    "Physics Commons #14070 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14070"
   },
   "type": "Explicit stopping-time bound",
   "publication": "Preprint",
   "peer_review": "Not peer-reviewed",
   "formal_verification": "Lean 4 · main argument, from the characteristic form of the equation (author-reported)",
-  "evidence": "https://github.com/ssong26/String_Stopping_Time/tree/v1.0.0",
+  "evidence": "https://doi.org/10.5281/zenodo.25766393",
   "method": "Curated",
   "submitted_by": null,
   "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14070",
