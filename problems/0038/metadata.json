@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0038",
+  "title": "Elastic Shakedown Limit of a 3D Circular Hertzian Rolling–Sliding Contact",
+  "field": "Contact mechanics",
+  "category": "Benchmark synopsis",
+  "dimension": "3D",
+  "tags": [
+    "shakedown",
+    "Hertzian contact",
+    "rolling-sliding",
+    "plasticity",
+    "von Mises",
+    "physics-commons",
+    "PC-90024"
+  ],
+  "summary": "What is the exact elastic shakedown limit of a 3D elastic–perfectly plastic von Mises half-space under repeated circular Hertzian rolling–sliding contact across the subsurface-to-surface transition?",
+  "origin": "Adapted from Physics Commons · PC-90024. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

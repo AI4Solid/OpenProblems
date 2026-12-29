@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0037-R001",
+  "problem_id": "AI4Solid-0037",
+  "problem_version": "1.0.0",
+  "published": "2026-12-12",
+  "authors": "Yi Tang",
+  "title": "improved designs for e90 and e70 with uniform lower bounds on both optima",
+  "links": {
+    "Physics Commons #654 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/654"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/654",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "abnormalphty"
+}

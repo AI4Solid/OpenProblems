@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0007-R003",
+  "problem_id": "AI4Solid-0007",
+  "problem_version": "1.0.0",
+  "authors": "Ionel-Dumitrel Ghiba, Robert J. Martin and Patrizio Neff",
+  "title": "Rank-one convexity implies polyconvexity in isotropic planar incompressible elasticity",
+  "published": "2018",
+  "links": {
+    "Journal": "https://www.sciencedirect.com/science/article/pii/S0021782418300886",
+    "arXiv": "https://arxiv.org/abs/1609.01339"
+  },
+  "type": "Positive result \u00b7 isotropic SL(2)",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:33:34.257870+00:00"
+}

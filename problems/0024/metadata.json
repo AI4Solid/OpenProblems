@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0024",
+  "title": "Qualitative Dynamics of Nonlinear Elasticity and Thermomechanics",
+  "field": "Elastodynamics",
+  "category": "Research programme",
+  "dimension": "3D",
+  "tags": [
+    "qualitative dynamics",
+    "Lyapunov function",
+    "ballistic free energy",
+    "global attractor",
+    "minimizing sequences",
+    "Ball P13"
+  ],
+  "summary": "Given a global dynamic theory of elasticity, do orbits converge to equilibria or generate minimizing sequences for the ballistic free energy?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 13, Section 3.3, p. 26.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

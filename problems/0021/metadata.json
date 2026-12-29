@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0021",
+  "title": "Uniqueness of Smooth Equilibria for Pure Displacement on a Ball",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "uniqueness",
+    "polyconvexity",
+    "pure displacement",
+    "elastostatics",
+    "topology",
+    "Ball P08"
+  ],
+  "summary": "Are sufficiently smooth equilibrium solutions unique for pure displacement problems on a domain homeomorphic to a ball with strictly polyconvex energy?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 8, Section 2.6, p. 17.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

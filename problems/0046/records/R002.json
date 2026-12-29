@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0046-R002",
+  "problem_id": "AI4Solid-0046",
+  "problem_version": "1.0.0",
+  "published": "2026-12-20",
+  "authors": "Denis Titov",
+  "title": "Raising the unrestricted edge-dislocation lower exponent from 1/4 to 3/10",
+  "links": {
+    "Physics Commons #4280 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4280"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4280",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "DTitovAI"
+}

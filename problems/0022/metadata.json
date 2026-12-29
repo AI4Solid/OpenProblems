@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0022",
+  "title": "Existence of Non-Global Local Minimizers and Non-Minimizing Weak Equilibria",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "local minimizers",
+    "critical points",
+    "Weierstrass sufficiency",
+    "Morse theory",
+    "weak solutions",
+    "Ball P09"
+  ],
+  "summary": "What general methods can prove the existence of local (but not global) energy minimizers and non-minimizing weak solutions in nonlinear elastostatics?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 9, Section 2.7, p. 17.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

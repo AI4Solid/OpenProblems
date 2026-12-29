@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0007-R002",
+  "problem_id": "AI4Solid-0007",
+  "problem_version": "1.0.0",
+  "authors": "Florian Gammer",
+  "title": "Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem",
+  "published": "2026-11-25",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2611.35338"
+  },
+  "type": "Polynomial reduction",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:16:17.037709+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0017",
+  "title": "Verifying Polyconvexity and Quasiconvexity for Anisotropic Stored-Energy Functions",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "anisotropy",
+    "polyconvexity",
+    "quasiconvexity",
+    "material symmetry",
+    "cubic symmetry",
+    "Ball P02"
+  ],
+  "summary": "Are there tractable criteria to verify polyconvexity or quasiconvexity for physically useful classes of anisotropic stored-energy functions?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 2, Section 2.2, p. 6.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

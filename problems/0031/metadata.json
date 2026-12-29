@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0031",
+  "title": "Scaling Laws and W²,² Isometric Immersion Regularity for Non-Euclidean Plates",
+  "field": "Shell mechanics",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "non-Euclidean plates",
+    "incompatible elasticity",
+    "isometric immersion",
+    "Gamma-convergence",
+    "dimension reduction"
+  ],
+  "summary": "For thin elastic plates with incompatible target Riemannian metrics, which regularity and scaling conditions guarantee existence of W²,² isometric immersions and determine the residual energy law as thickness h → 0?",
+  "origin": "Formulated from Efrati–Sharon–Kupferman (2009, arXiv:0810.2411) and Lewicka–Pakzad (2011, doi.org/10.1051/cocv/2010039).",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

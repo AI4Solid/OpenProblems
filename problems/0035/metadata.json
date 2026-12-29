@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0035",
+  "title": "Interstitial Design for a Square Hertzian Protector",
+  "field": "Impact mechanics",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "Hertzian contact",
+    "2D granular lattice",
+    "impact mitigation",
+    "combinatorial optimization",
+    "stress wave",
+    "physics-commons",
+    "PC-90004"
+  ],
+  "summary": "Which at most 16 of 64 interstitial sites minimize the largest individual wall force up to time 100?",
+  "origin": "Adapted from Physics Commons · PC-90004. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

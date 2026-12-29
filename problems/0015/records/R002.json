@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0015-R002",
+  "problem_id": "AI4Solid-0015",
+  "problem_version": "1.0.0",
+  "authors": "Robert V. Kohn",
+  "title": "New integral estimates for deformations in terms of their nonlinear strains",
+  "published": "1982",
+  "links": {
+    "DOI": "https://doi.org/10.1007/BF00250837"
+  },
+  "type": "Historical background \u00b7 nonlinear estimates",
+  "peer_review": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:28:56.373835+00:00",
+  "publication": "Journal article",
+  "formal_verification": "Not reported"
+}

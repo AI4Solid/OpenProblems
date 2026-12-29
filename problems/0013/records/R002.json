@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0013-R002",
+  "problem_id": "AI4Solid-0013",
+  "problem_version": "1.0.0",
+  "authors": "Ali Uyar",
+  "title": "A counterexample to Cassese's Conjecture 1: isotropic rank-one convexity and the zero-boundary test in dimension fourteen",
+  "published": "2026-12-20",
+  "links": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.25442119",
+    "Author": "https://www.aliuyar.dev/math/cassese-isotropic-morrey-dim14/",
+    "GitHub": "https://github.com/aliuyar1234/cassese-conjecture-1-dim14-lean4"
+  },
+  "type": "Related counterexample \u00b7 14D (author claimed)",
+  "peer_review": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:28:56.353274+00:00",
+  "publication": "Preprint",
+  "formal_verification": "Lean 4.37.0 \u00b7 CasseseChecks.matrix_counterexample (author-reported)",
+  "evidence": "https://www.aliuyar.dev/math/cassese-isotropic-morrey-dim14/"
+}

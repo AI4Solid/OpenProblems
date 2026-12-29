@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0006",
+  "title": "Global Well-Posedness of Nonlinear Elastodynamics",
+  "field": "Elastodynamics",
+  "category": "Foundational theory",
+  "dimension": "3D",
+  "tags": [
+    "动力学适定性",
+    "hyperbolic conservation laws",
+    "nonlinear PDE",
+    "weak solutions",
+    "Ball P12"
+  ],
+  "summary": "Which admissibility conditions select a unique evolution of a hyperelastic body after smooth motion breaks down?",
+  "origin": "AI4Solid periodic benchmark for Ball’s dynamics questions.",
+  "version": "1.1.0",
+  "language": "en",
+  "registered": "2026-12-29T02:16:17.032164+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

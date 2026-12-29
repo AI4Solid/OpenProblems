@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0034",
+  "title": "Elastic Hertz Chain: Optimal Grading of 19 Beads",
+  "field": "Impact mechanics",
+  "category": "Open research",
+  "dimension": "1D",
+  "tags": [
+    "Hertzian contact",
+    "impact mitigation",
+    "granular chain",
+    "optimization",
+    "stress wave",
+    "physics-commons",
+    "PC-851"
+  ],
+  "summary": "Which admissible radii minimize the normalized peak wall force over the entire impact?",
+  "origin": "Adapted from Physics Commons · PC-851. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

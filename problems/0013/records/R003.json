@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0013-R003",
+  "problem_id": "AI4Solid-0013",
+  "problem_version": "2.0.0",
+  "authors": "Vladim\u00edr \u0160ver\u00e1k",
+  "title": "Rank-one convexity does not imply quasiconvexity",
+  "published": "1992",
+  "links": {
+    "DOI": "https://doi.org/10.1017/S0308210500015080"
+  },
+  "type": "General counterexample \u00b7 includes 3 \u00d7 3",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:33:34.249871+00:00"
+}

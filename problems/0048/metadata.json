@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0048",
+  "title": "The Universal Modulus Jump in a Triangular Dislocation Gas",
+  "field": "Dislocation mechanics",
+  "category": "Conjecture",
+  "dimension": "2D",
+  "tags": [
+    "2D melting",
+    "KTHNY theory",
+    "edge dislocations",
+    "Young modulus",
+    "vector Coulomb gas",
+    "physics-commons",
+    "PC-90739"
+  ],
+  "summary": "Does the dimensionless renormalized modulus approach 16π on the solid side for sufficiently large core energy?",
+  "origin": "Adapted from Physics Commons · PC-90739. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

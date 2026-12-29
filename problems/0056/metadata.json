@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0056",
+  "title": "Maximum Shear Modulus at Minimum Bulk Modulus",
+  "field": "Homogenization & composites",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "homogenization",
+    "G-closure",
+    "Hashin-Shtrikman bounds",
+    "effective moduli",
+    "linear elasticity",
+    "physics-commons",
+    "PC-91062"
+  ],
+  "summary": "What is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?",
+  "origin": "Adapted from Physics Commons · PC-91062. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

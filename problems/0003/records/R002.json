@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0003-R002",
+  "problem_id": "AI4Solid-0003",
+  "problem_version": "1.0.0",
+  "published": "2022",
+  "authors": "X. Wang and J. P. Dempsey",
+  "title": "On the T-stress extraction method used by current version of Abaqus",
+  "links": {
+    "DOI": "https://doi.org/10.1016/j.engfracmech.2022.108881"
+  },
+  "type": "Extraction disputed",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T01:29:36.819521+00:00"
+}

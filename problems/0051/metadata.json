@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0051",
+  "title": "Finite-Time Extinction of a Fixed-End String Under Dry Friction",
+  "field": "Elastodynamics",
+  "category": "Open research",
+  "dimension": "1D",
+  "tags": [
+    "dry friction",
+    "Coulomb damping",
+    "vibrating string",
+    "finite-time stopping",
+    "differential inclusion",
+    "physics-commons",
+    "PC-90986"
+  ],
+  "summary": "Must a fixed-end linearly elastic string damped by uniform dry (Coulomb) friction come to rest in finite time whenever its initial slope and velocity are bounded?",
+  "origin": "Adapted from Physics Commons · PC-90986. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

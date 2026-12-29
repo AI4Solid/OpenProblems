@@ -1,0 +1,17 @@
+{
+  "id": "AI4Solid-0004",
+  "title": "Strong Eshelby Conjecture: Two Equal Principal Eigenstresses",
+  "version": "1.0.0",
+  "language": "en",
+  "field": "Linear elasticity",
+  "category": "Conjecture",
+  "dimension": "3D",
+  "tags": [
+    "rigidity",
+    "inclusion",
+    "ellipsoid",
+    "Lean 4"
+  ],
+  "summary": "If one uniform eigenstress with two equal principal values induces constant strain, must the inclusion be an ellipsoid?",
+  "origin": "AI4Solid formulation based on Song (2026), v1.0.2"
+}

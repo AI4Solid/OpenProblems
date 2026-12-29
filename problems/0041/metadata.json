@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0041",
+  "title": "Surface Smoothing and Dislocation Confinement in a Rough Film",
+  "field": "Dislocation mechanics",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "dislocations",
+    "rough substrate",
+    "heteroepitaxy",
+    "surface smoothing",
+    "asymptotic scaling",
+    "physics-commons",
+    "PC-90067"
+  ],
+  "summary": "How do worst-case screening and core-confinement thicknesses compare as the period grows?",
+  "origin": "Adapted from Physics Commons · PC-90067. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

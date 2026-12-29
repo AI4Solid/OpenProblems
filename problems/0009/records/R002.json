@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0009-R002",
+  "problem_id": "AI4Solid-0009",
+  "problem_version": "1.1.0",
+  "published": "2005",
+  "authors": "Gianni Dal Maso, Gilles A. Francfort and Rodica Toader",
+  "title": "Quasistatic crack growth in nonlinear elasticity",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00205-004-0351-4"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

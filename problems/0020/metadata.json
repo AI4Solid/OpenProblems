@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0020",
+  "title": "Justification of the Ciarlet–Nečas Model for Smooth Self-Contact",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "self-contact",
+    "invertibility",
+    "Ciarlet-Necas condition",
+    "free boundary",
+    "non-interpenetration",
+    "Ball P07"
+  ],
+  "summary": "Can the Ciarlet–Nečas minimization problem be rigorously justified as a model of frictionless self-contact without assuming free-boundary regularity?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 7, Section 2.5, p. 16.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

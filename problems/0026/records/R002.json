@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0026-R002",
+  "problem_id": "AI4Solid-0026",
+  "problem_version": "1.0.0",
+  "published": "2013",
+  "authors": "Julian Braun and Bernd Schmidt",
+  "title": "On the passage from atomistic systems to nonlinear elasticity theory for general multi-body potentials with p-growth",
+  "links": {
+    "DOI": "https://doi.org/10.3934/nhm.2013.8.879"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

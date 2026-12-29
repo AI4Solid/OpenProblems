@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0023",
+  "title": "Bifurcation Theory for Mixed Boundary Conditions in Nonlinear Elastostatics",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "bifurcation",
+    "buckling",
+    "mixed boundary conditions",
+    "rod",
+    "global continuation",
+    "Ball P10"
+  ],
+  "summary": "Can rigorous local and global bifurcation theories be developed for 3D nonlinear elastostatics under mixed displacement–traction boundary conditions?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 10, Section 2.7, p. 18.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

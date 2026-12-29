@@ -1,0 +1,31 @@
+{
+  "id": "AI4Solid-0013",
+  "title": "Morrey\u2019s Problem for 3 \u00d7 3 Matrices",
+  "field": "Calculus of variations",
+  "category": "Conjecture",
+  "dimension": "3D",
+  "tags": [
+    "Morrey33",
+    "\u4e09\u7ef4 Morrey",
+    "\u5404\u5411\u540c\u6027",
+    "compressible",
+    "incompressible",
+    "Lean 4",
+    "Morrey 3D",
+    "rank-one convexity",
+    "quasiconvexity",
+    "Cassese",
+    "14D",
+    "3x3",
+    "3\u00d73",
+    "\u0160ver\u00e1k",
+    "Sverak"
+  ],
+  "summary": "Does rank-one convexity imply quasiconvexity on three by three matrices? Can counterexamples satisfy the constraints of isotropic elasticity?",
+  "origin": "Morrey\u2019s problem \u00b7 \u0160ver\u00e1k\u2019s general counterexample and Song\u2019s isotropic elasticity branch",
+  "version": "2.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:23:45.378337+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

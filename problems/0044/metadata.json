@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0044",
+  "title": "Symmetry Breaking in a Screened Polar Shell",
+  "field": "Shell mechanics",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "spherical shell",
+    "polar order",
+    "symmetry breaking",
+    "Frank energy",
+    "spiral texture",
+    "physics-commons",
+    "PC-90351"
+  ],
+  "summary": "Does the restriction to axial symmetry cost less than order epsilon in the minimum energy?",
+  "origin": "Adapted from Physics Commons · PC-90351. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

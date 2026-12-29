@@ -1,0 +1,26 @@
+{
+  "id": "AI4Solid-0010",
+  "title": "Crystallization from Atomistic Energy Minimization",
+  "field": "Atomistic mechanics",
+  "category": "Conjecture family",
+  "dimension": "3D",
+  "tags": [
+    "\u6676\u4f53\u8d77\u6e90",
+    "discrete geometry",
+    "energy minimization",
+    "FCC",
+    "HCP",
+    "Lennard-Jones",
+    "1D",
+    "one-dimensional",
+    "\u4e00\u7ef4\u7ed3\u6676",
+    "Lennard-Jones chain"
+  ],
+  "summary": "When do unconstrained ground states of interacting atoms develop periodic order in the bulk?",
+  "origin": "AI4Solid benchmark within the crystallization conjectures surveyed by Blanc and Lewin.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:17:01.895588+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

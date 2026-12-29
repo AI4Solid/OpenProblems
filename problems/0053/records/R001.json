@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0053-R001",
+  "problem_id": "AI4Solid-0053",
+  "problem_version": "1.0.0",
+  "published": "2026-12-26",
+  "authors": "Yohtaro Soga",
+  "title": "Counting fitted waiting times in a Maxwell spectrum",
+  "links": {
+    "Physics Commons #9743 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9743"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9743",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "gawakkyu0603-bit"
+}

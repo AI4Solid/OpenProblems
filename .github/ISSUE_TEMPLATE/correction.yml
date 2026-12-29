@@ -1,0 +1,58 @@
+name: "Report a correction"
+description: "Correct a problem, attribution, link or research record."
+title: "[OPSM correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public metadata only. Registration does not certify results. Do not include private information."
+  - type: input
+    id: target
+    attributes:
+      label: "Problem or record ID"
+      description: "Example: AI4Solid-0004-R001"
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: "Affected field"
+      options:
+        - "Statement"
+        - "Attribution"
+        - "Title"
+        - "Date"
+        - "Source link"
+        - "Reported status"
+        - "Duplicate"
+        - "Withdrawal"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: "Current entry"
+      description: "Identify the exact passage or value."
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: "Proposed correction"
+      description: "Explain the change. Register a scientific objection as research progress."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Supporting source"
+      description: "Public HTTPS URL or DOI if available."
+    validations:
+      required: false
+  - type: input
+    id: submitter
+    attributes:
+      label: "Submitted by"
+      description: "Name or GitHub handle. This may differ from the authors."
+    validations:
+      required: true

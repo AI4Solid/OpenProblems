@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0043",
+  "title": "Strict Energy Gap for Weak Limits of Homeomorphisms",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "Lavrentiev gap",
+    "Sobolev homeomorphisms",
+    "nonlinear elasticity",
+    "relaxation",
+    "non-interpenetration",
+    "physics-commons",
+    "PC-90199"
+  ],
+  "summary": "Can a bounded-energy weak limit beat every homeomorphism at fixed boundary data?",
+  "origin": "Adapted from Physics Commons · PC-90199. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

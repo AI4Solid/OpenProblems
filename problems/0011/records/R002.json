@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0011-R002",
+  "problem_id": "AI4Solid-0011",
+  "problem_version": "1.0.0",
+  "authors": "Sergio Conti, Camillo De Lellis and László Székelyhidi Jr.",
+  "title": "h-Principle and Rigidity for C^{1,α} Isometric Embeddings",
+  "published": "2009-05-04",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/0905.0370"
+  },
+  "type": "Rigidity and flexibility",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:17:01.901588+00:00"
+}

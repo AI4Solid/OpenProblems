@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0033",
+  "title": "Solitary Compression Waves in a Hertzian Dimer Chain",
+  "field": "Nonlinear elastodynamics",
+  "category": "Open research",
+  "dimension": "1D",
+  "tags": [
+    "Hertzian contact",
+    "granular chain",
+    "solitary waves",
+    "dimer",
+    "nonlinear lattice",
+    "physics-commons",
+    "PC-844"
+  ],
+  "summary": "Is there at least one unequal mass ratio admitting an exactly localized traveling wave?",
+  "origin": "Adapted from Physics Commons · PC-844. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

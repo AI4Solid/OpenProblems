@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0002",
+  "title": "Ericksen\u2019s Problem: Universal Deformations in Incompressible Elasticity",
+  "version": "1.0.0",
+  "language": "en",
+  "tags": [
+    "nonlinear elasticity",
+    "incompressibility",
+    "universal deformations"
+  ],
+  "problem": "problem.md",
+  "references": "references.md",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "summary": "Do six classical families exhaust all local universal deformations of an incompressible isotropic solid?",
+  "origin": "J. L. Ericksen (1954) \u00b7 ssong26 via LeanSolid Community \u00b7 AI4Solid AI-Ready Problems",
+  "dimension": "3D"
+}

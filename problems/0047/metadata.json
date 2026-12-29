@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0047",
+  "title": "The h⁵⁄³ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball",
+  "field": "Shell mechanics",
+  "category": "Conjecture",
+  "dimension": "3D",
+  "tags": [
+    "crumpling",
+    "thin elastic sheet",
+    "Foppl-von Karman",
+    "energy scaling",
+    "d-cone",
+    "physics-commons",
+    "PC-90690"
+  ],
+  "summary": "Does confinement to all sufficiently small fixed radii force energy at least c(R) h⁵⁄³?",
+  "origin": "Adapted from Physics Commons · PC-90690. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

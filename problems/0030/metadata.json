@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0030",
+  "title": "Transformation-Invariant Elastodynamic Cloaking and Realizable Metamaterial Tensors",
+  "field": "Elastodynamics",
+  "category": "Research programme",
+  "dimension": "3D",
+  "tags": [
+    "elastic cloaking",
+    "metamaterials",
+    "Willis equations",
+    "G-closure",
+    "transformation elastodynamics"
+  ],
+  "summary": "Which classes of Willis/transformation-invariant elastodynamic tensors can be realized physically by composite metamaterials to achieve broadband elastic cloaking?",
+  "origin": "Formulated from Graeme W. Milton, M. Briane & J. R. Willis (2006), Milton (2007, arXiv:0706.2202), and Milton (2021, doi.org/10.1098/rsta.2020.0115).",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

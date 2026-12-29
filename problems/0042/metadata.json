@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0042",
+  "title": "A Three-Dimensional Signorini–Coulomb Step at Arbitrary Friction",
+  "field": "Contact mechanics",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "Signorini-Coulomb",
+    "frictional contact",
+    "existence",
+    "linear elasticity",
+    "quasi-variational inequality",
+    "physics-commons",
+    "PC-90176"
+  ],
+  "summary": "Does the incremental contact problem on a flat disk always admit a displacement and a compatible pressure?",
+  "origin": "Adapted from Physics Commons · PC-90176. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

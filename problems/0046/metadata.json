@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0046",
+  "title": "Logarithmic Cost of an Edge Dislocation in a Thin Annulus",
+  "field": "Dislocation mechanics",
+  "category": "Conjecture",
+  "dimension": "2D",
+  "tags": [
+    "edge dislocation",
+    "buckling",
+    "thin sheet",
+    "non-Euclidean elasticity",
+    "logarithmic scaling",
+    "physics-commons",
+    "PC-90416"
+  ],
+  "summary": "Does a three-dimensional free annulus retain a logarithmic bending penalty after buckling?",
+  "origin": "Adapted from Physics Commons · PC-90416. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

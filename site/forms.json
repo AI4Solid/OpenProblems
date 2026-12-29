@@ -1,0 +1,265 @@
+{
+  "problem": {
+    "name": "Propose a problem",
+    "description": "Introduce a solid mechanics question and credit its origin.",
+    "fields": [
+      {
+        "id": "title",
+        "label": "Problem title",
+        "description": "",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "field",
+        "label": "Field",
+        "description": "For example, nonlinear elasticity",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "category",
+        "label": "Problem class",
+        "description": "",
+        "type": [
+          "Open research",
+          "Conjecture",
+          "Conjecture family",
+          "Problem family",
+          "Research programme",
+          "Foundational theory",
+          "Newly posed",
+          "Classical"
+        ],
+        "required": true
+      },
+      {
+        "id": "dimension",
+        "label": "Dimension",
+        "description": "",
+        "type": [
+          "3D",
+          "2D",
+          "1D",
+          "General"
+        ],
+        "required": true
+      },
+      {
+        "id": "summary",
+        "label": "One-sentence question",
+        "description": "",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "statement",
+        "label": "Problem statement",
+        "description": "Include assumptions, loading, boundary conditions and the precise target. Use LaTeX for equations.",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "id": "origin",
+        "label": "Origin and attribution",
+        "description": "Credit the proposer, original literature and where you found the question.",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "id": "source",
+        "label": "Primary source",
+        "description": "Public HTTPS URL or DOI. For a newly posed question, enter Original.",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "submitter",
+        "label": "Submitted by",
+        "description": "Name or GitHub handle. This may differ from the authors.",
+        "type": "input",
+        "required": true
+      }
+    ]
+  },
+  "progress": {
+    "name": "Register research progress",
+    "description": "Link a paper, proof, computation or experiment to an existing problem.",
+    "fields": [
+      {
+        "id": "problem",
+        "label": "Problem ID",
+        "description": "Example: AI4Solid-0004",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "version",
+        "label": "Problem version",
+        "description": "Use the version shown on the problem page, e.g. 1.0.0.",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "title",
+        "label": "Contribution title",
+        "description": "",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "authors",
+        "label": "Authors",
+        "description": "Credit all authors in publication order.",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "published",
+        "label": "Publication date",
+        "description": "YYYY-MM-DD or YYYY for historical work.",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "type",
+        "label": "Contribution type",
+        "description": "",
+        "type": [
+          "Partial result",
+          "Full solution claimed",
+          "Special case",
+          "Counterexample",
+          "Numerical evidence",
+          "Experimental evidence",
+          "Formal statement",
+          "Formal proof",
+          "Objection",
+          "Correction",
+          "Other"
+        ],
+        "required": true
+      },
+      {
+        "id": "source",
+        "label": "Primary source",
+        "description": "Public HTTPS URL or DOI.",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "additional",
+        "label": "Additional links",
+        "description": "One HTTPS URL or DOI per line for the same work.",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "id": "publication",
+        "label": "Publication status",
+        "description": "",
+        "type": [
+          "Not reported",
+          "Preprint",
+          "Under review",
+          "Accepted",
+          "Published",
+          "Withdrawn",
+          "Retracted",
+          "Software or data"
+        ],
+        "required": true
+      },
+      {
+        "id": "peer",
+        "label": "Peer review",
+        "description": "Only report an explicit statement.",
+        "type": [
+          "Not reported",
+          "Peer-reviewed",
+          "Not peer-reviewed"
+        ],
+        "required": true
+      },
+      {
+        "id": "formal",
+        "label": "Formal verification",
+        "description": "Give system, scope and author claim, e.g. Lean 4, Theorem 1. Leave blank if unspecified.",
+        "type": "input",
+        "required": false
+      },
+      {
+        "id": "evidence",
+        "label": "Evidence for status",
+        "description": "Cite a public source for peer review or formal verification.",
+        "type": "input",
+        "required": false
+      },
+      {
+        "id": "submitter",
+        "label": "Submitted by",
+        "description": "Name or GitHub handle. This may differ from the authors.",
+        "type": "input",
+        "required": true
+      }
+    ]
+  },
+  "correction": {
+    "name": "Report a correction",
+    "description": "Correct a problem, attribution, link or research record.",
+    "fields": [
+      {
+        "id": "target",
+        "label": "Problem or record ID",
+        "description": "Example: AI4Solid-0004-R001",
+        "type": "input",
+        "required": true
+      },
+      {
+        "id": "part",
+        "label": "Affected field",
+        "description": "",
+        "type": [
+          "Statement",
+          "Attribution",
+          "Title",
+          "Date",
+          "Source link",
+          "Reported status",
+          "Duplicate",
+          "Withdrawal",
+          "Other"
+        ],
+        "required": true
+      },
+      {
+        "id": "before",
+        "label": "Current entry",
+        "description": "Identify the exact passage or value.",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "id": "after",
+        "label": "Proposed correction",
+        "description": "Explain the change. Register a scientific objection as research progress.",
+        "type": "textarea",
+        "required": true
+      },
+      {
+        "id": "source",
+        "label": "Supporting source",
+        "description": "Public HTTPS URL or DOI if available.",
+        "type": "input",
+        "required": false
+      },
+      {
+        "id": "submitter",
+        "label": "Submitted by",
+        "description": "Name or GitHub handle. This may differ from the authors.",
+        "type": "input",
+        "required": true
+      }
+    ]
+  }
+}

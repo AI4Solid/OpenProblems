@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0042-R003",
+  "problem_id": "AI4Solid-0042",
+  "problem_version": "1.0.0",
+  "published": "2024",
+  "authors": "Patrick Ballard and Flaviana Iurlano",
+  "title": "Existence Results for the Time-incremental Elastic Contact Problem with Coulomb Friction in 2D",
+  "links": {
+    "DOI": "https://doi.org/10.1142/S0218202524500477",
+    "arXiv": "https://arxiv.org/abs/2303.16298"
+  },
+  "type": "Special case",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:25.020592+00:00"
+}

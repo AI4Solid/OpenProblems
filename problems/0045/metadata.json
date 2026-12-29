@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0045",
+  "title": "Optimal Crack History for Shielding in an Annulus",
+  "field": "Fracture mechanics",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "antiplane shear",
+    "mode III fracture",
+    "crack shielding",
+    "screw dislocation",
+    "Griffith energy",
+    "physics-commons",
+    "PC-90397"
+  ],
+  "summary": "Does a path with one change of slope maximize leading crack-tip shielding?",
+  "origin": "Adapted from Physics Commons · PC-90397. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

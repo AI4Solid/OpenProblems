@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0001",
+  "title": "Eshelby\u2019s Ellipsoidal Inclusion Problem",
+  "version": "1.0.0",
+  "language": "en",
+  "tags": [
+    "linear elasticity",
+    "eigenstrain",
+    "inclusion"
+  ],
+  "problem": "problem.md",
+  "references": "references.md",
+  "field": "Linear elasticity",
+  "category": "Classical",
+  "summary": "Does uniform eigenstrain produce uniform strain throughout an ellipsoidal inclusion?",
+  "origin": "J. D. Eshelby (1957, 1959) \u00b7 AI4Solid AI-Ready Problems",
+  "dimension": "3D"
+}

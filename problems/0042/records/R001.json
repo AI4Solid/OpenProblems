@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0042-R001",
+  "problem_id": "AI4Solid-0042",
+  "problem_version": "1.0.0",
+  "published": "2026-12-18",
+  "authors": "Denis Titov",
+  "title": "A 3D Signorini–Coulomb step for f ≤ 11d/5 and for arbitrary friction under rotations",
+  "links": {
+    "Physics Commons #3237 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3237"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3237",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "DTitovAI"
+}

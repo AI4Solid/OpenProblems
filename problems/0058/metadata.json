@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0058",
+  "title": "Surface Folding in Two and Three Dimensions",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "creasing",
+    "surface instability",
+    "neo-Hookean",
+    "3D folding",
+    "incompressible elasticity",
+    "physics-commons",
+    "PC-91087"
+  ],
+  "summary": "Can three-dimensional folding improve the normalized instability threshold of a neo-Hookean free surface?",
+  "origin": "Adapted from Physics Commons · PC-91087. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

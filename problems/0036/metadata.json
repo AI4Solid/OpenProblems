@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0036",
+  "title": "Predictive Variable-Amplitude Fatigue Crack Growth Under Periodic Overloads and Underloads",
+  "field": "Fracture mechanics",
+  "category": "Benchmark synopsis",
+  "dimension": "2D",
+  "tags": [
+    "fatigue",
+    "crack growth",
+    "variable amplitude",
+    "crack closure",
+    "overload retardation",
+    "physics-commons",
+    "PC-90017"
+  ],
+  "summary": "Can a single calibrated fracture-mechanics model predict thin-sheet fatigue crack growth under periodic overloads and compressive underloads without spectrum-specific refitting?",
+  "origin": "Adapted from Physics Commons · PC-90017. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

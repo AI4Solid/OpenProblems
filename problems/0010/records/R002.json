@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0010-R002",
+  "problem_id": "AI4Solid-0010",
+  "problem_version": "1.0.0",
+  "authors": "W. J. Ventevogel",
+  "title": "On the configuration of a one-dimensional system of interacting particles with minimum potential energy per particle",
+  "published": "1978",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0378-4371(78)90136-X"
+  },
+  "type": "One-dimensional pair interactions",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:33:34.275897+00:00"
+}

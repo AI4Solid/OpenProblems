@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0035-R001",
+  "problem_id": "AI4Solid-0035",
+  "problem_version": "1.0.0",
+  "published": "2026-12-15",
+  "authors": "Y. Sultan Abylkairov",
+  "title": "Negative result: the record 0.25747934 is the best of all 15,033,173 mirror-symmetric designs, and no better asymmetric design was found",
+  "links": {
+    "Physics Commons #1239 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1239"
+  },
+  "type": "Other",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1239",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "sultan11th"
+}

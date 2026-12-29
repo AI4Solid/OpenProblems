@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0039",
+  "title": "Material-Adaptive Design of Certified Complete Elastic Band Gaps",
+  "field": "Elastodynamics",
+  "category": "Benchmark synopsis",
+  "dimension": "2D",
+  "tags": [
+    "phononic crystal",
+    "elastic band gap",
+    "periodic composite",
+    "spectral certification",
+    "topology optimization",
+    "physics-commons",
+    "PC-90051"
+  ],
+  "summary": "Can material-adaptive periodic two-solid composite designs achieve wider rigorously certified complete elastic band gaps across constituent contrasts?",
+  "origin": "Adapted from Physics Commons · PC-90051. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

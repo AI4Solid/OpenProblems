@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0015",
+  "title": "Sharp Geometric Rigidity Constants with Fixed Boundary",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "General",
+  "tags": [
+    "\u51e0\u4f55\u521a\u6027",
+    "\u6700\u4f18\u5e38\u6570",
+    "geometric rigidity",
+    "orientation preserving",
+    "Lean 4",
+    "Robert V. Kohn",
+    "Korn",
+    "FJM",
+    "John"
+  ],
+  "summary": "What is the optimal squared-gradient rigidity constant when a deformation fixes the boundary?",
+  "origin": "Fixed-boundary problem posed by Song (2026) in the tradition of John and Kohn",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:23:45.382321+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

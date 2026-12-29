@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0029-R002",
+  "problem_id": "AI4Solid-0029",
+  "problem_version": "1.0.0",
+  "published": "2006",
+  "authors": "Gero Friesecke, Richard D. James and Stefan Müller",
+  "title": "A hierarchy of plate models derived from nonlinear elasticity by Γ-convergence",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00205-005-0400-7"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

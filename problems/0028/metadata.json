@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0028",
+  "title": "Attainment vs. Non-Attainment of Minimum Energy in Elastic Crystals",
+  "field": "Phase transformations",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "attainment",
+    "microstructure",
+    "elastic crystals",
+    "convex integration",
+    "differential inclusion",
+    "Ball P17"
+  ],
+  "summary": "For free-energy functions of elastic crystals, which boundary conditions lead to attainment of the energy minimum and which force non-attainment?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 17, Section 4.2, p. 31.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

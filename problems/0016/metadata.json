@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0016",
+  "title": "Existence of Energy Minimizers for Quasiconvex Elastostatics with Blow-Up",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "quasiconvexity",
+    "polyconvexity",
+    "calculus of variations",
+    "direct method",
+    "determinant constraint",
+    "Ball P01"
+  ],
+  "summary": "Do global energy minimizers exist for quasiconvex stored-energy functions that blow up as det Dy approaches zero?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 1, Section 2.2, p. 6.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

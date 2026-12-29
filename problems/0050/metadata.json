@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0050",
+  "title": "Six-Frequency Identifiability of Two-Layer Love Waves",
+  "field": "Inverse problems",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "Love waves",
+    "elastic wave inversion",
+    "seismology",
+    "layered half-space",
+    "uniqueness",
+    "physics-commons",
+    "PC-90966"
+  ],
+  "summary": "Can distinct two-layer profiles have identical fundamental Love-wave speeds at six distinct positive frequencies?",
+  "origin": "Adapted from Physics Commons · PC-90966. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

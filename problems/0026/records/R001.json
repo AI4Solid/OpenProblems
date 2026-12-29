@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0026-R001",
+  "problem_id": "AI4Solid-0026",
+  "problem_version": "1.0.0",
+  "published": "2002",
+  "authors": "Gero Friesecke and Florian Theil",
+  "title": "Validity and failure of the Cauchy-Born hypothesis in a two-dimensional mass-spring lattice",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00332-002-0495-z"
+  },
+  "type": "Special case",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

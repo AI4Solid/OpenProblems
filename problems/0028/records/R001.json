@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0028-R001",
+  "problem_id": "AI4Solid-0028",
+  "problem_version": "1.0.0",
+  "published": "2007",
+  "authors": "Sergio Conti, Georg Dolzmann and Bernd Kirchheim",
+  "title": "Existence of Lipschitz minimizers for the three-well problem in solid-solid phase transitions",
+  "links": {
+    "DOI": "https://doi.org/10.1016/j.anihpc.2006.10.002"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

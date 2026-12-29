@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0006-R002",
+  "problem_id": "AI4Solid-0006",
+  "problem_version": "1.1.0",
+  "published": "2014",
+  "authors": "Xuecheng Wang",
+  "title": "Global existence for the 2D incompressible isotropic elastodynamics for small initial data",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/1407.0453"
+  },
+  "type": "Special case",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

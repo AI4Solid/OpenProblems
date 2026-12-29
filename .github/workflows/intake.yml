@@ -1,0 +1,15 @@
+name: Check registration
+on:
+  issues:
+    types: [opened, edited, reopened]
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node forms.cjs --check
+      - run: node intake.cjs --event

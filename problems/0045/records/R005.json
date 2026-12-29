@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0045-R005",
+  "problem_id": "AI4Solid-0045",
+  "problem_version": "1.0.0",
+  "published": "2026-12-19",
+  "authors": "Xinglang Zhang, Zhiqing Cui",
+  "title": "sharp shielding constants, monotonicity and one inflection for the full two-peak family",
+  "links": {
+    "Physics Commons #3716 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3716"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3716",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "DelicateNorman"
+}

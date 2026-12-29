@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0053",
+  "title": "Counting Local Minima in Waiting-Time Recovery",
+  "field": "Viscoelasticity",
+  "category": "Open research",
+  "dimension": "General",
+  "tags": [
+    "linear viscoelasticity",
+    "Prony series",
+    "stress relaxation",
+    "non-uniqueness",
+    "inverse problem",
+    "physics-commons",
+    "PC-90995"
+  ],
+  "summary": "Can an n-mode Maxwell solid produce more than n strictly optimal local fits to one noiseless two-step stress trace?",
+  "origin": "Adapted from Physics Commons · PC-90995. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

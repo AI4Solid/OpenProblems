@@ -1,0 +1,17 @@
+{
+  "id": "AI4Solid-0003",
+  "title": "T-Stress and Path Stability of Pressurized Cracks",
+  "tags": [
+    "fracture mechanics",
+    "plane strain",
+    "Abaqus",
+    "fluid lag"
+  ],
+  "version": "1.0.0",
+  "language": "en",
+  "field": "Fracture mechanics",
+  "category": "Open research",
+  "summary": "Which stress coefficient controls path stability when pressure reaches the moving crack tip?",
+  "origin": "ssong26 via LeanSolid Community \u00b7 loaded-face debate in Engineering Fracture Mechanics",
+  "dimension": "2D"
+}

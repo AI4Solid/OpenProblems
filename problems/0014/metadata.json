@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0014",
+  "title": "Critical Strain for Creasing of a Neo-Hookean Half-Plane",
+  "field": "Material instability",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "折痕",
+    "起皱",
+    "crease",
+    "sulcus",
+    "plane strain",
+    "PC-90136",
+    "Lean 4"
+  ],
+  "summary": "At what compressive strain can an incompressible half-plane lower its energy by forming a localized surface crease?",
+  "origin": "Physics Commons PC-90136 · adapted from Song’s half-plane formulation",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:23:45.380320+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

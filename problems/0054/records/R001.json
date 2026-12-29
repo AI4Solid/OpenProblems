@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0054-R001",
+  "problem_id": "AI4Solid-0054",
+  "problem_version": "1.0.0",
+  "published": "2026-12-26",
+  "authors": "Qingyun Qian",
+  "title": "Sharp peak-stretch recovery by localized estimates for area-preserving graphical flow",
+  "links": {
+    "Physics Commons #9866 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9866"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9866",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "QingyunQian"
+}

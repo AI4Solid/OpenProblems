@@ -1,0 +1,80 @@
+name: "Propose a problem"
+description: "Introduce a solid mechanics question and credit its origin."
+title: "[OPSM problem] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public metadata only. Registration does not certify results. Do not include private information."
+  - type: input
+    id: work_title
+    attributes:
+      label: "Problem title"
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: "Field"
+      description: "For example, nonlinear elasticity"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Problem class"
+      options:
+        - "Open research"
+        - "Conjecture"
+        - "Conjecture family"
+        - "Problem family"
+        - "Research programme"
+        - "Foundational theory"
+        - "Newly posed"
+        - "Classical"
+    validations:
+      required: true
+  - type: dropdown
+    id: dimension
+    attributes:
+      label: "Dimension"
+      options:
+        - "3D"
+        - "2D"
+        - "1D"
+        - "General"
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: "One-sentence question"
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: "Problem statement"
+      description: "Include assumptions, loading, boundary conditions and the precise target. Use LaTeX for equations."
+    validations:
+      required: true
+  - type: textarea
+    id: origin
+    attributes:
+      label: "Origin and attribution"
+      description: "Credit the proposer, original literature and where you found the question."
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Primary source"
+      description: "Public HTTPS URL or DOI. For a newly posed question, enter Original."
+    validations:
+      required: true
+  - type: input
+    id: submitter
+    attributes:
+      label: "Submitted by"
+      description: "Name or GitHub handle. This may differ from the authors."
+    validations:
+      required: true

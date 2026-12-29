@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0025",
+  "title": "Rigorous Criteria for Dynamic Stability and Instability of Elastic Equilibria",
+  "field": "Elastodynamics",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "dynamic stability",
+    "energy criterion",
+    "Lyapunov stability",
+    "potential well",
+    "local minimizers",
+    "Ball P14"
+  ],
+  "summary": "Which notions of local energy minimization rigorously guarantee dynamic stability (or instability) of equilibria in nonlinear elasticity?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 14, Section 3.3, p. 26.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

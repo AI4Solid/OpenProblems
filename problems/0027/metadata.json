@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0027",
+  "title": "Quasiconvexification of Multi-Well Energy Sets in Martensitic Crystals",
+  "field": "Phase transformations",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "quasiconvex hull",
+    "martensite",
+    "microstructure",
+    "multi-well energy",
+    "Young measures",
+    "Ball P16"
+  ],
+  "summary": "What is the exact quasiconvexification K(θ)ᑫᶜ of the multi-well energy-minimizing gradient set for crystalline phase transformations at θ ≤ the critical temperature?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 16, Section 4.2, p. 31.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

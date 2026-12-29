@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0039-R003",
+  "problem_id": "AI4Solid-0039",
+  "problem_version": "1.0.0",
+  "published": "2026-12-23",
+  "authors": "Yue Ma",
+  "title": "Certified complete gap of 246/553 = 44.48% for epoxy / tungsten carbide",
+  "links": {
+    "Physics Commons #5325 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5325"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5325",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "yuema137"
+}

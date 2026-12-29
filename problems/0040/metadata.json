@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0040",
+  "title": "Uniform Certified Elastic Band-Gap Guarantees Over Continuous Material Families",
+  "field": "Elastodynamics",
+  "category": "Benchmark synopsis",
+  "dimension": "2D",
+  "tags": [
+    "phononic crystal",
+    "elastic band gap",
+    "robust design",
+    "spectral certification",
+    "periodic composite",
+    "physics-commons",
+    "PC-90061"
+  ],
+  "summary": "Can a material-dependent periodic design guarantee a positive complete relative band gap across benchmark M?",
+  "origin": "Adapted from Physics Commons · PC-90061. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

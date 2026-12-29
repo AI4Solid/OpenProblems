@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0057",
+  "title": "Mean-Stress Compatibility of a Sliding Hookean Knot",
+  "field": "Nonlinear elastodynamics",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "Hookean string",
+    "traveling loop",
+    "closed curve",
+    "nonlinear wave",
+    "mean stress",
+    "physics-commons",
+    "PC-91069"
+  ],
+  "summary": "Can one oscillation mode on a nontrivial sliding knot satisfy the second-order mean equation?",
+  "origin": "Adapted from Physics Commons · PC-91069. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

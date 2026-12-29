@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0019",
+  "title": "Uniform Positivity of the Jacobian Determinant for Energy Minimizers",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "Jacobian",
+    "uniform positivity",
+    "local minimizers",
+    "determinant barrier",
+    "calculus of variations",
+    "Ball P06"
+  ],
+  "summary": "Must the Jacobian determinant of a global or local energy minimizer be bounded uniformly away from zero almost everywhere?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 6, Section 2.4, p. 11.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

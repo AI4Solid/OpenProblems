@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0023-R001",
+  "problem_id": "AI4Solid-0023",
+  "problem_version": "1.0.0",
+  "published": "2008",
+  "authors": "Henry C. Simpson and Scott J. Spector",
+  "title": "On bifurcation in finite elasticity: Buckling of a rectangular rod",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s10659-008-9162-4"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

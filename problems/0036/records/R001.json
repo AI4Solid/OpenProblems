@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0036-R001",
+  "problem_id": "AI4Solid-0036",
+  "problem_version": "1.0.0",
+  "published": "2026-12-13",
+  "authors": "Weiyang Jin",
+  "title": "First-principles Dugdale-Newman strip-yield PICC solver passes Milestone A (ALL RMSE = 0.2405, F2 = 86.9%, all 4 gates PASS, zero VA refitting)",
+  "links": {
+    "Physics Commons #860 · not-accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/860"
+  },
+  "type": "Submission not accepted by source",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/860",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "source_status": "not-accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "WayneJin0918"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0012",
+  "title": "The Elastic Calderón Problem",
+  "field": "Inverse problems",
+  "category": "Problem family",
+  "dimension": "3D",
+  "tags": [
+    "弹性 Calderón",
+    "Calderon",
+    "microlocal analysis",
+    "inverse boundary problem",
+    "Lamé",
+    "Lean"
+  ],
+  "summary": "Can boundary displacement and traction measurements recover both spatially varying Lamé moduli?",
+  "origin": "AI4Solid formulation sourced through LeanSolid AIResults and OpenAI problem 372.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:17:01.903594+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

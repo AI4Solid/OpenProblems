@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0059",
+  "title": "Stability of Defect Population Recovery from Three Amplitudes",
+  "field": "Inverse problems",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "acoustic spectroscopy",
+    "defect coupling tensor",
+    "elastic strain",
+    "inverse problem",
+    "two-level defects",
+    "physics-commons",
+    "PC-91089"
+  ],
+  "summary": "Determine the sharp recovery exponent for even distributions of elastic coupling tensors.",
+  "origin": "Adapted from Physics Commons · PC-91089. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

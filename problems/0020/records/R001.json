@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0020-R001",
+  "problem_id": "AI4Solid-0020",
+  "problem_version": "1.0.0",
+  "published": "2017",
+  "authors": "Aaron Z. Palmer and Timothy J. Healey",
+  "title": "Injectivity and self-contact in second-gradient nonlinear elasticity",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00526-017-1212-y"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0054",
+  "title": "Area-Preserving Smoothing with a Free Surface",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "incompressible elasticity",
+    "free surface",
+    "smoothing",
+    "area-preserving",
+    "peak stretch",
+    "physics-commons",
+    "PC-91011"
+  ],
+  "summary": "Can smoothing preserve the limiting peak stretch despite possible surface self-contact?",
+  "origin": "Adapted from Physics Commons · PC-91011. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

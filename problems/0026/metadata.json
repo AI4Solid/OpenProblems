@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0026",
+  "title": "Derivation of Continuum Elasticity from Atomistic Models",
+  "field": "Atomistic mechanics",
+  "category": "Research programme",
+  "dimension": "3D",
+  "tags": [
+    "atomistic-to-continuum",
+    "Cauchy-Born rule",
+    "crystallization",
+    "Gamma-convergence",
+    "quasicontinuum",
+    "Ball P15"
+  ],
+  "summary": "Can continuum nonlinear elasticity (both its governing energy/equations and its function space) be rigorously derived from atomistic models?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 15, Section 4.1, p. 27.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

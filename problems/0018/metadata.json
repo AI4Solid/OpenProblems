@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0018",
+  "title": "Lavrentiev Phenomenon Under Continuity-Guaranteeing Growth Conditions",
+  "field": "Nonlinear elasticity",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "Lavrentiev phenomenon",
+    "calculus of variations",
+    "Sobolev spaces",
+    "continuity",
+    "numerical computation",
+    "Ball P04"
+  ],
+  "summary": "Can the Lavrentiev energy gap occur in nonlinear elastostatics when growth conditions ensure all finite-energy deformations are continuous?",
+  "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 4, Section 2.3, p. 8.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

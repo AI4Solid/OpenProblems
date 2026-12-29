@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0014-R001",
+  "problem_id": "AI4Solid-0014",
+  "problem_version": "1.0.0",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "Rigorous two-sided bounds on the critical strain for creasing of a neo-Hookean half-plane",
+  "published": "2026-12-25",
+  "links": {
+    "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25632411",
+    "GitHub": "https://github.com/ssong26/Crease_Bounds",
+    "Physics Commons #7718": "https://github.com/OpenRSI-Foundation/physics-commons/issues/7718"
+  },
+  "type": "Partial result",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Lean 4 · conditional 6% estimate only (author-reported)",
+  "evidence": "https://doi.org/10.5281/zenodo.25632411",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:23:45.381320+00:00"
+}

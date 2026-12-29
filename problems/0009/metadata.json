@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0009",
+  "title": "Crack Nucleation and Evolution in Brittle Fracture",
+  "field": "Fracture mechanics",
+  "category": "Research programme",
+  "dimension": "3D",
+  "tags": [
+    "断裂",
+    "Griffith",
+    "geometric measure theory",
+    "free discontinuity",
+    "GSBD",
+    "Ball P11"
+  ],
+  "summary": "Can a continuum fracture model select when a crack nucleates and how its surface evolves under loading?",
+  "origin": "AI4Solid formulation following the variational programme of Francfort and Marigo.",
+  "version": "1.1.0",
+  "language": "en",
+  "registered": "2026-12-29T02:16:17.041715+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

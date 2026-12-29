@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0027-R001",
+  "problem_id": "AI4Solid-0027",
+  "problem_version": "1.0.0",
+  "published": "2003",
+  "authors": "Georg Dolzmann and Bernd Kirchheim",
+  "title": "Liquid-like behavior of shape memory alloys",
+  "links": {
+    "DOI": "https://doi.org/10.1016/S1631-073X(03)00082-7"
+  },
+  "type": "Related result",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00"
+}

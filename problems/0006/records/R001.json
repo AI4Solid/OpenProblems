@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0006-R001",
+  "problem_id": "AI4Solid-0006",
+  "problem_version": "1.0.0",
+  "authors": "Sophia Demoulini, David Stuart and Athanasios Tzavaras",
+  "title": "Weak-strong uniqueness of dissipative measure-valued solutions for polyconvex elastodynamics",
+  "published": "2011-09-29",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/1109.6686",
+    "Journal (2012)": "https://doi.org/10.1007/s00205-012-0523-6"
+  },
+  "type": "Weak–strong uniqueness",
+  "publication": "Preprint (2011) · Published (2012)",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:16:17.033686+00:00"
+}

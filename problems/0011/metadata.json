@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0011",
+  "title": "Thin Shells and Isometric Embeddings",
+  "field": "Shell mechanics",
+  "category": "Conjecture family",
+  "dimension": "2D",
+  "tags": [
+    "薄壳与等距嵌入",
+    "differential geometry",
+    "convex integration",
+    "dimension reduction",
+    "3D"
+  ],
+  "summary": "Which isometric deformations can arise as low-energy limits of elastic shells as thickness vanishes?",
+  "origin": "AI4Solid synthesis of geometric rigidity and variational shell theories.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T02:17:01.900591+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

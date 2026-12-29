@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0045-R007",
+  "problem_id": "AI4Solid-0045",
+  "problem_version": "1.0.0",
+  "published": "2026-12-24",
+  "authors": "Xinyi Bai",
+  "title": "yes: the single-turn tent P uniquely maximizes B(p) up to reflection (effective local bound on 0 < d <= 1/64 plus 261-leaf global exclusion)",
+  "links": {
+    "Physics Commons #6340 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6340"
+  },
+  "type": "Full solution claimed",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6340",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "wwwbxy123"
+}

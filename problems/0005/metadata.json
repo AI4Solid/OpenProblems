@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0005",
+  "title": "Equilibrium and Regularity in Nonlinear Elasticity",
+  "field": "Nonlinear elasticity",
+  "category": "Foundational theory",
+  "dimension": "3D",
+  "tags": [
+    "静力学平衡与正则性",
+    "calculus of variations",
+    "elliptic PDE",
+    "polyconvexity",
+    "Ball P03",
+    "Ball P05"
+  ],
+  "summary": "When does an orientation-preserving energy minimizer satisfy force balance, and how regular must it be?",
+  "origin": "AI4Solid formulation of the static questions surveyed by Ball.",
+  "version": "1.1.0",
+  "language": "en",
+  "registered": "2026-12-29T02:16:17.028166+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

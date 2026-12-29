@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0032-R001",
+  "problem_id": "AI4Solid-0032",
+  "problem_version": "1.0.0",
+  "published": "2025-02-14",
+  "authors": "Filip Rindler and Paolo Bonicatto",
+  "title": "On the homogenization problem for elasto-plasticity driven by dislocation motion",
+  "links": {
+    "OWR 2024 · p. 2151": "https://doi.org/10.4171/OWR/2024/37"
+  },
+  "type": "Related workshop contribution",
+  "publication": "Published",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T05:43:10.723817+00:00",
+  "event_year": "2024"
+}

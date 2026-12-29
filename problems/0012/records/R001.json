@@ -1,0 +1,20 @@
+{
+  "id": "AI4Solid-0012-R001",
+  "problem_id": "AI4Solid-0012",
+  "problem_version": "1.0.0",
+  "authors": "OpenAI",
+  "title": "Global Uniqueness for the Smooth Isotropic Elasticity Inverse Problem",
+  "published": "2026-09-24",
+  "links": {
+    "Preprint": "https://github.com/openai/math/tree/main/preprints/Global-Uniqueness-for-the-Smooth-Isotropic-Elasticity-Inverse-Problem-September-24-2026",
+    "Lean scope": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/372.md"
+  },
+  "type": "Full-data solution (author claimed)",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Lean · 3D smooth isotropic full data (author-reported)",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:17:01.904590+00:00",
+  "evidence": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/372.md"
+}

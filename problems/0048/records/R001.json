@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0048-R001",
+  "problem_id": "AI4Solid-0048",
+  "problem_version": "1.0.0",
+  "published": "2026-12-24",
+  "authors": "Xinyi Bai",
+  "title": "Milestone 1 (Part 1 of the Task): existence of the solid phase for all E_c > 0 and vector Fröhlich–Spencer dual-field delocalization (partial result)",
+  "links": {
+    "Physics Commons #6410 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6410"
+  },
+  "type": "Physics Commons contribution",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6410",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "wwwbxy123"
+}

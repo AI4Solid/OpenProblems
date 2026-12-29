@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0005-R001",
+  "problem_id": "AI4Solid-0005",
+  "problem_version": "1.0.0",
+  "authors": "Jonathan J. Bevan",
+  "title": "A condition for the Holder regularity of strong local minimizers of a nonlinear elastic energy in two dimensions",
+  "published": "2015-09-28",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/1509.08245"
+  },
+  "type": "Planar regularity criterion",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-29T02:16:17.030240+00:00"
+}

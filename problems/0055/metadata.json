@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0055",
+  "title": "Outer-Scale Uniqueness for Near-Optimal Radial Pad Loads",
+  "field": "Contact mechanics",
+  "category": "Open research",
+  "dimension": "2D",
+  "tags": [
+    "friction limit surface",
+    "Coulomb friction",
+    "inverse problem",
+    "circular pad",
+    "rigid-body sliding",
+    "physics-commons",
+    "PC-91043"
+  ],
+  "summary": "Do all near-optimal contact loads have the same rescaled outer distribution?",
+  "origin": "Adapted from Physics Commons · PC-91043. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

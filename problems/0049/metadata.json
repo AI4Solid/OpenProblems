@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0049",
+  "title": "Cutoff of Odd Guided Waves Under Strip Widening",
+  "field": "Plate mechanics",
+  "category": "Open research",
+  "dimension": "3D",
+  "tags": [
+    "fluid-structure interaction",
+    "elastic plate",
+    "guided waves",
+    "Kirchhoff-Love plate",
+    "trapped mode",
+    "physics-commons",
+    "PC-90963"
+  ],
+  "summary": "Can widening a floating strip destroy all odd subthreshold guided modes at fixed material parameters?",
+  "origin": "Adapted from Physics Commons · PC-90963. Source decisions refer to submissions only.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

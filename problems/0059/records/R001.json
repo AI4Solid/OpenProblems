@@ -1,0 +1,22 @@
+{
+  "id": "AI4Solid-0059-R001",
+  "problem_id": "AI4Solid-0059",
+  "problem_version": "1.0.0",
+  "published": "2026-12-29",
+  "authors": "Yue Ma",
+  "title": "A strict gain over scalar inversion for three acoustic amplitudes",
+  "links": {
+    "Physics Commons #12490 · needs-review": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12490"
+  },
+  "type": "Submission pending source review",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12490",
+  "registered": "2026-12-29T05:43:25.020592+00:00",
+  "source_status": "needs-review",
+  "source_status_scope": "Physics Commons issue label at audit, not peer review",
+  "source_submitter": "yuema137"
+}
