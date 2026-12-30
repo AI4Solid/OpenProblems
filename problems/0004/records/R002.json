@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0004-R002",
+  "problem_id": "AI4Solid-0004",
+  "problem_version": "1.0.0",
+  "published": "2026-12-30",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: estimates in the open range",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
+    "Physics Commons #15357 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357"
+  },
+  "type": "Partial result",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Lean 4 · Theorems 1.1 to 1.4 and Lemma 5.1 (author-reported)",
+  "evidence": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357",
+  "registered": "2026-12-30T15:01:30+00:00",
+  "source_status": "submitted",
+  "source_status_scope": "Physics Commons issue without a decision at registration, not peer review",
+  "source_submitter": "ssong26"
+}
