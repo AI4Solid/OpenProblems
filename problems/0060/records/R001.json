@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0060-R001",
+  "problem_id": "AI4Solid-0060",
+  "problem_version": "1.0.0",
+  "published": "1963",
+  "authors": "Zvi Hashin and Shmuel Shtrikman",
+  "title": "A variational approach to the theory of the elastic behaviour of multiphase materials",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0022-5096(63)90060-7"
+  },
+  "type": "Separate bounds on bulk and shear moduli",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

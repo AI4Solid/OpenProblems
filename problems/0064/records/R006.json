@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0064-R006",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "2026-12-22",
+  "authors": "Philipp Bogdan",
+  "title": "On fourteen problems in the theory of composites",
+  "links": {
+    "arXiv · v3": "https://arxiv.org/abs/2611.29402v3",
+    "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+  },
+  "type": "Structural result · 3D question left open",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Lean 4 · the structural description, not a solution (author-reported)",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

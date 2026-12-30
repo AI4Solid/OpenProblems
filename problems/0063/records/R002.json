@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0063-R002",
+  "problem_id": "AI4Solid-0063",
+  "problem_version": "1.0.0",
+  "published": "1987",
+  "authors": "Stefan Müller",
+  "title": "Homogenization of nonconvex integral functionals and cellular elastic materials",
+  "links": {
+    "DOI": "https://doi.org/10.1007/BF00284506"
+  },
+  "type": "Effective energy at finite strain",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

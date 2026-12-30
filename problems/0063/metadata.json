@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0063",
+  "title": "Compression and Shear Bounds for Composites at Finite Strain",
+  "field": "Homogenization & composites",
+  "category": "Research programme",
+  "dimension": "General",
+  "tags": [
+    "homogenization",
+    "finite strain",
+    "hyperelasticity",
+    "nonlinear composites",
+    "auxetic materials"
+  ],
+  "summary": "Which bounds couple the compressive and shear response of a composite when the deformations are not infinitesimal?",
+  "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 12, Section 4.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-30T23:16:00+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

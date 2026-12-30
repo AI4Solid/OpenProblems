@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0060-R003",
+  "problem_id": "AI4Solid-0060",
+  "problem_version": "1.0.0",
+  "published": "1993",
+  "authors": "A. V. Cherkaev and L. V. Gibiansky",
+  "title": "Coupled estimates for the bulk and shear moduli of a two-dimensional isotropic elastic composite",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0022-5096(93)90006-2"
+  },
+  "type": "Coupled bounds · 2D",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

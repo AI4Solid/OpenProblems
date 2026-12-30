@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0061-R002",
+  "problem_id": "AI4Solid-0061",
+  "problem_version": "1.0.0",
+  "published": "2017",
+  "authors": "Graeme W. Milton, Marc Briane and Davit Harutyunyan",
+  "title": "On the possible effective elasticity tensors of 2-dimensional and 3-dimensional printed materials",
+  "links": {
+    "DOI": "https://doi.org/10.2140/memocs.2017.5.41"
+  },
+  "type": "Partial characterization · voids",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

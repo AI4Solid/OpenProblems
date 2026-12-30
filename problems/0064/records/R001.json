@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0064-R001",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "1952",
+  "authors": "R. Hill",
+  "title": "The Elastic Behaviour of a Crystalline Aggregate",
+  "links": {
+    "DOI": "https://doi.org/10.1088/0370-1298/65/5/307"
+  },
+  "type": "Voigt and Reuss bounds",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

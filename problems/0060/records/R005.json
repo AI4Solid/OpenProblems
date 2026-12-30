@@ -1,0 +1,20 @@
+{
+  "id": "AI4Solid-0060-R005",
+  "problem_id": "AI4Solid-0060",
+  "problem_version": "1.0.0",
+  "published": "2026-12-22",
+  "authors": "Philipp Bogdan",
+  "title": "Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions",
+  "links": {
+    "Paper C · PDF": "https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf",
+    "Overview · arXiv v3": "https://arxiv.org/abs/2611.29402v3",
+    "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+  },
+  "type": "Limit cases claimed · void or rigid phase",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Lean 4 · the void and rigid cases, not two finite phases (author-reported)",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

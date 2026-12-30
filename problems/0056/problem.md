@@ -15,3 +15,7 @@ Take the closure over all cells and geometries. Require only the limiting effect
 Indexed as **PC-91062** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062), citing `arXiv:2008.03394`, `arXiv:2611.29402v3`, `arXiv:2612.35862v1`, and `doi.org/10.1088/0022-3727/21/1/013`.
 
 [Full source statement · PC-91062](https://openrsi.foundation/openrsi-physics/commons/p/PC-091062/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.
+
+## Related problem
+
+This is a special case of [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html).

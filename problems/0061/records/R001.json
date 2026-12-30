@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0061-R001",
+  "problem_id": "AI4Solid-0061",
+  "problem_version": "1.0.0",
+  "published": "1995",
+  "authors": "G. W. Milton and A. V. Cherkaev",
+  "title": "Which Elasticity Tensors are Realizable?",
+  "links": {
+    "DOI": "https://doi.org/10.1115/1.2804743"
+  },
+  "type": "Extreme limit · one compliant and one stiff phase",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

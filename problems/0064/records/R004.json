@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0064-R004",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "1996",
+  "authors": "Marco Avellaneda, Andrej V. Cherkaev, Leonid V. Gibiansky, Graeme W. Milton and Mark Rudelson",
+  "title": "A complete characterization of the possible bulk and shear moduli of planar polycrystals",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0022-5096(96)00018-X"
+  },
+  "type": "Planar analogue · orthotropic crystals",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

@@ -2634,7 +2634,7 @@
         "registered": "2026-12-30T21:36:03+00:00"
       }
     ],
-    "body": "# AI4Solid-0056 · Maximum Shear Modulus at Minimum Bulk Modulus\r\n\r\n## Question\r\n\r\nWhat is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?\r\n\r\n## Mathematical formulation and target\r\n\r\nIn three dimensions mix $(K,\\mu)=(1,1)$ and $(2,2)$ equally by volume. Use $E:C E=K(\\operatorname{tr}E)^2+2\\mu|\\operatorname{dev}E|^2$ for symmetric strain. On each periodic cell define the effective quadratic form by minimizing the cell average of $(E+e(v)):C(x)(E+e(v))$ over periodic $H^1$ vector fields with $e(v)=\\operatorname{sym}\\nabla v$.\r\n\r\nTake the closure over all cells and geometries. Require only the limiting effective tensor to be isotropic. At $K_*=24/17$ establish a sharp upper bound on $\\mu_*$ and exhibit a realization or sequence approaching it.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91062** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062), citing `arXiv:2008.03394`, `arXiv:2611.29402v3`, `arXiv:2612.35862v1`, and `doi.org/10.1088/0022-3727/21/1/013`.\r\n\r\n[Full source statement · PC-91062](https://openrsi.foundation/openrsi-physics/commons/p/PC-091062/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
+    "body": "# AI4Solid-0056 · Maximum Shear Modulus at Minimum Bulk Modulus\r\n\r\n## Question\r\n\r\nWhat is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?\r\n\r\n## Mathematical formulation and target\r\n\r\nIn three dimensions mix $(K,\\mu)=(1,1)$ and $(2,2)$ equally by volume. Use $E:C E=K(\\operatorname{tr}E)^2+2\\mu|\\operatorname{dev}E|^2$ for symmetric strain. On each periodic cell define the effective quadratic form by minimizing the cell average of $(E+e(v)):C(x)(E+e(v))$ over periodic $H^1$ vector fields with $e(v)=\\operatorname{sym}\\nabla v$.\r\n\r\nTake the closure over all cells and geometries. Require only the limiting effective tensor to be isotropic. At $K_*=24/17$ establish a sharp upper bound on $\\mu_*$ and exhibit a realization or sequence approaching it.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91062** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062), citing `arXiv:2008.03394`, `arXiv:2611.29402v3`, `arXiv:2612.35862v1`, and `doi.org/10.1088/0022-3727/21/1/013`.\r\n\r\n[Full source statement · PC-91062](https://openrsi.foundation/openrsi-physics/commons/p/PC-091062/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n\n## Related problem\n\nThis is a special case of [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html).\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91062](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\r\n2. [arXiv:2611.29402](https://arxiv.org/abs/2611.29402)\r\n3. [arXiv:2612.35862](https://arxiv.org/abs/2612.35862)\r\n4. [doi.org/10.1088/0022-3727/21/1/013](https://doi.org/10.1088/0022-3727/21/1/013)\r\n"
   },
   {
@@ -4318,6 +4318,558 @@
     ],
     "body": "# AI4Solid-0040 · Uniform Certified Elastic Band-Gap Guarantees Over Continuous Material Families\r\n\r\n## Question\r\n\r\n**Benchmark synopsis.** The linked source specifies the complete data and assessment rules.\r\n\r\nFor a prescribed continuous parameter family $\\mathcal{M}$ of two-solid isotropic linear elastic material pairs $(\\rho_1, \\lambda_1, \\mu_1; \\rho_2, \\lambda_2, \\mu_2)$, construct a periodic unit-cell design rule (fixed or explicitly parametrized over $\\mathcal{M}$) and prove a certified positive uniform lower bound on the relative complete elastic band-gap width holding simultaneously for every material pair in $\\mathcal{M}$.\r\n\r\n## Physical setting and assumptions\r\n\r\nCompanion to `PC-90051`. Each material pair in $\\mathcal{M}$ defines a lossless, periodic, two-phase linear elastic medium with piecewise-constant density and stiffness tensors. Unlike point-by-point optimization, the design rule must remain valid and certified uniformly across an entire continuum of density and stiffness contrasts.\r\n\r\n## Mathematical formulation\r\n\r\nLet $g(D; m)$ denote the relative complete elastic band-gap width of unit-cell geometry $D$ evaluated on material pair $m \\in \\mathcal{M}$ across the full Bloch–Floquet spectrum ($\\mathbf{k} \\in \\mathcal{B}$). The goal is to find an admissible design map $m \\mapsto D(m)$ maximizing a rigorously certified lower bound\r\n$$\r\n\\inf_{m \\in \\mathcal{M}} g(D(m); m) \\ge \\gamma > 0.\r\n$$\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nFull Bloch–Floquet quasi-periodicity on the unit cell $Y$, with continuity of displacement and normal traction across internal phase interfaces.\r\n\r\n## Target and scope\r\n\r\nCertify a positive uniform gap-width guarantee $\\gamma$ over the continuous family $\\mathcal{M}$ using rigorous spectral enclosure / perturbation / interval-arithmetic or analytical arguments (avoiding uncertified finite-mesh sampling).\r\n\r\nFor benchmark M the independent ranges for $\\rho_B/\\rho_A,E_B/E_A,\\nu_A,\\nu_B$ are $[10,14],[75,105],[0.34,0.39],[0.32,0.37]$. The geometry, band index and interval may vary by parameter subregion. Certify a common positive lower bound for relative width $2(b-a)/(b+a)$ over all materials and wave vectors.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90061** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90061), companion to `PC-90051`.\r\n\r\n[Full source statement · PC-90061](https://openrsi.foundation/openrsi-physics/commons/p/PC-090061/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90061](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90061) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [doi.org/10.1038/srep43407](https://doi.org/10.1038/srep43407)\r\n2. [arXiv:2610.31999](https://arxiv.org/abs/2610.31999)\r\n3. [arXiv:1801.02561](https://arxiv.org/abs/1801.02561)\r\n"
+  },
+  {
+    "id": "AI4Solid-0060",
+    "title": "Bulk and Shear Moduli of Isotropic Two-Phase Composites",
+    "field": "Homogenization & composites",
+    "category": "Open research",
+    "dimension": "General",
+    "tags": [
+      "homogenization",
+      "effective moduli",
+      "Hashin-Shtrikman bounds",
+      "translation method",
+      "linear elasticity"
+    ],
+    "summary": "Which pairs of effective bulk and shear moduli can isotropic mixtures of two given elastic phases attain?",
+    "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 14, Section 4.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-30T23:16:00+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0060",
+    "records": [
+      {
+        "id": "AI4Solid-0060-R005",
+        "problem_id": "AI4Solid-0060",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Philipp Bogdan",
+        "title": "Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions",
+        "links": {
+          "Paper C · PDF": "https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf",
+          "Overview · arXiv v3": "https://arxiv.org/abs/2611.29402v3",
+          "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+        },
+        "type": "Limit cases claimed · void or rigid phase",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · the void and rigid cases, not two finite phases (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0060-R004",
+        "problem_id": "AI4Solid-0060",
+        "problem_version": "1.0.0",
+        "published": "2026-12-21",
+        "authors": "Christian Kern",
+        "title": "Limits to the Elastic Moduli of Three-Dimensional Composites",
+        "links": {
+          "arXiv": "https://arxiv.org/abs/2612.35862"
+        },
+        "type": "Tighter bounds claimed · 3D",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0060-R003",
+        "problem_id": "AI4Solid-0060",
+        "problem_version": "1.0.0",
+        "published": "1993",
+        "authors": "A. V. Cherkaev and L. V. Gibiansky",
+        "title": "Coupled estimates for the bulk and shear moduli of a two-dimensional isotropic elastic composite",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(93)90006-2"
+        },
+        "type": "Coupled bounds · 2D",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0060-R002",
+        "problem_id": "AI4Solid-0060",
+        "problem_version": "1.0.0",
+        "published": "1988",
+        "authors": "J. G. Berryman and G. W. Milton",
+        "title": "Microgeometry of random composites and porous media",
+        "links": {
+          "DOI": "https://doi.org/10.1088/0022-3727/21/1/013"
+        },
+        "type": "Coupled bounds · 3D",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0060-R001",
+        "problem_id": "AI4Solid-0060",
+        "problem_version": "1.0.0",
+        "published": "1963",
+        "authors": "Zvi Hashin and Shmuel Shtrikman",
+        "title": "A variational approach to the theory of the elastic behaviour of multiphase materials",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(63)90060-7"
+        },
+        "type": "Separate bounds on bulk and shear moduli",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites\n\n## Question\n\nTwo isotropic elastic phases are mixed in fixed proportions. Which pairs $(K_*,\\mu_*)$ can the isotropic composites attain?\n\n## Mathematical formulation\n\nLet $d\\in\\{2,3\\}$. For a symmetric strain $E$ write $\\operatorname{dev}E=E-\\tfrac1d(\\operatorname{tr}E)I$. An isotropic material with bulk modulus $K$ and shear modulus $\\mu$ stores\n$$\nE:C E=K(\\operatorname{tr}E)^2+2\\mu\\,|\\operatorname{dev}E|^2 .\n$$\n\nFix two phases $(K_1,\\mu_1)$ and $(K_2,\\mu_2)$ with positive finite moduli and a volume fraction $f\\in(0,1)$ of phase 1. For a periodic arrangement $C(x)$ of the two phases, the effective tensor $C_*$ is defined by\n$$\nE:C_*E=\\inf_{v\\in H^1_{\\rm per}}\\Big\\langle (E+e(v)):C(x)(E+e(v))\\Big\\rangle,\\qquad e(v)=\\operatorname{sym}\\nabla v ,\n$$\nwhere the brackets denote the cell average.\n\nLet $G_f$ be the closure of all such tensors over all cells and arrangements with fraction $f$. Define\n$$\nP_f=\\{(K_*,\\mu_*):\\ \\text{the isotropic tensor with moduli }K_*,\\mu_*\\ \\text{belongs to }G_f\\}.\n$$\n\n## Target and scope\n\n1. Determine $P_f$ in the $(K_*,\\mu_*)$ plane for every pair of phases and every $f$, for $d=3$ and for $d=2$.\n2. For each boundary point give a microstructure or a sequence of microstructures that approaches it. A bound without a matching construction is a partial result.\n\nFixing $f$ is our choice, since Milton's statement does not prescribe a fraction. The set for free proportions follows by taking the union over $f$.\n\n## Relation to existing work and open status\n\nHashin and Shtrikman (1963) bounded each modulus separately. Coupled bounds were given by Cherkaev and Gibiansky (1993) for $d=2$ and by Berryman and Milton (1988) for $d=3$. Milton (2021) calls these the tightest known at that time and expects that they are not optimal. Kern (2026) reports tighter bounds for $d=3$. Bogdan (2026) claims the answer when one phase is void or rigid and leaves two finite phases open.\n\nThe formulation is by AI4Solid. Milton states the question more briefly, and the choices made here are marked as ours. Later records are author claims and have not been verified by this registry.\n\n## Related problems\n\n- [AI4Solid-0056 · Maximum Shear Modulus at Minimum Bulk Modulus](../0056/index.html) asks for one boundary point of $P_f$ for one pair of phases.\n- [AI4Solid-0061 · Elasticity Tensors of a Solid with Voids or Rigid Inclusions](../0061/index.html) drops isotropy of the composite when one phase is void or rigid.\n",
+    "refs": "## Origin and attribution\n\n- **Original proposer:** Graeme W. Milton (University of Utah), Problem 14 in *Some open problems in the theory of composites* (2021), Section 4.\n- **Formulation:** AI4Solid.\n\n## References\n\n1. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\n2. Z. Hashin and S. Shtrikman (1963). A variational approach to the theory of the elastic behaviour of multiphase materials. *J. Mech. Phys. Solids*, 11:127–140. [DOI](https://doi.org/10.1016/0022-5096(63)90060-7)\n3. J. G. Berryman and G. W. Milton (1988). Microgeometry of random composites and porous media. *J. Phys. D*, 21:87–94. [DOI](https://doi.org/10.1088/0022-3727/21/1/013)\n4. A. V. Cherkaev and L. V. Gibiansky (1993). Coupled estimates for the bulk and shear moduli of a two-dimensional isotropic elastic composite. *J. Mech. Phys. Solids*, 41:937–980. [DOI](https://doi.org/10.1016/0022-5096(93)90006-2)\n5. P. Bogdan (2026). On fourteen problems in the theory of composites. [arXiv:2611.29402v3](https://arxiv.org/abs/2611.29402v3)\n6. P. Bogdan (2026). Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions. [PDF](https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf)\n7. C. Kern (2026). Limits to the elastic moduli of three-dimensional composites. [arXiv:2612.35862](https://arxiv.org/abs/2612.35862)\n"
+  },
+  {
+    "id": "AI4Solid-0061",
+    "title": "Elasticity Tensors of a Solid with Voids or Rigid Inclusions",
+    "field": "Homogenization & composites",
+    "category": "Open research",
+    "dimension": "General",
+    "tags": [
+      "homogenization",
+      "G-closure",
+      "voids",
+      "rigid inclusions",
+      "linear elasticity"
+    ],
+    "summary": "Which effective elasticity tensors, isotropic or not, can one elastic solid produce with voids or with rigid inclusions?",
+    "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 8, Section 4.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-30T23:16:00+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0061",
+    "records": [
+      {
+        "id": "AI4Solid-0061-R004",
+        "problem_id": "AI4Solid-0061",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Philipp Bogdan",
+        "title": "Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions",
+        "links": {
+          "Paper C · PDF": "https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf",
+          "Overview · arXiv v3": "https://arxiv.org/abs/2611.29402v3",
+          "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+        },
+        "type": "Full solution claimed",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · the matrix-inequality characterization, on every prescribed lattice (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0061-R002",
+        "problem_id": "AI4Solid-0061",
+        "problem_version": "1.0.0",
+        "published": "2017",
+        "authors": "Graeme W. Milton, Marc Briane and Davit Harutyunyan",
+        "title": "On the possible effective elasticity tensors of 2-dimensional and 3-dimensional printed materials",
+        "links": {
+          "DOI": "https://doi.org/10.2140/memocs.2017.5.41"
+        },
+        "type": "Partial characterization · voids",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0061-R003",
+        "problem_id": "AI4Solid-0061",
+        "problem_version": "1.0.0",
+        "published": "2017",
+        "authors": "Graeme W. Milton, Davit Harutyunyan and Marc Briane",
+        "title": "Towards a complete characterization of the effective elasticity tensors of mixtures of an elastic phase and an almost rigid phase",
+        "links": {
+          "DOI": "https://doi.org/10.2140/memocs.2017.5.95"
+        },
+        "type": "Partial characterization · almost rigid phase",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0061-R001",
+        "problem_id": "AI4Solid-0061",
+        "problem_version": "1.0.0",
+        "published": "1995",
+        "authors": "G. W. Milton and A. V. Cherkaev",
+        "title": "Which Elasticity Tensors are Realizable?",
+        "links": {
+          "DOI": "https://doi.org/10.1115/1.2804743"
+        },
+        "type": "Extreme limit · one compliant and one stiff phase",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0061 · Elasticity Tensors of a Solid with Voids or Rigid Inclusions\n\n## Question\n\nOne isotropic elastic solid is combined with voids, or with perfectly rigid inclusions. Which effective elasticity tensors can result when the composite may be anisotropic?\n\n## Mathematical formulation\n\nLet $d\\in\\{2,3\\}$. For a symmetric strain $E$ write $\\operatorname{dev}E=E-\\tfrac1d(\\operatorname{tr}E)I$. An isotropic material with bulk modulus $K$ and shear modulus $\\mu$ stores\n$$\nE:C E=K(\\operatorname{tr}E)^2+2\\mu\\,|\\operatorname{dev}E|^2 .\n$$\n\nFix a solid with moduli $K,\\mu>0$ and a solid fraction $f\\in(0,1)$. In a periodic cell put $C(x)=C$ in the solid and $C(x)=0$ in the voids. Then the effective tensor $C_*$ is defined by\n$$\nE:C_*E=\\inf_{v\\in H^1_{\\rm per}}\\Big\\langle (E+e(v)):C(x)(E+e(v))\\Big\\rangle,\\qquad e(v)=\\operatorname{sym}\\nabla v ,\n$$\nwhere the brackets denote the cell average.\n\nLet $G_f^{\\rm void}$ be the closure of all tensors $C_*$ over all cells and arrangements with solid fraction $f$. For rigid inclusions admit only fields with $E+e(v)=0$ in the inclusions, and let $G_f^{\\rm rigid}$ be the closure of the corresponding compliance tensors $C_*^{-1}$.\n\n## Target and scope\n\nCharacterize $G_f^{\\rm void}$ and $G_f^{\\rm rigid}$ completely for $d=2$ and $d=3$: give a condition on a tensor that can be checked and is both necessary and sufficient, and exhibit microstructures that approach every admissible tensor.\n\nThe tensor space has dimension 6 for $d=2$ and 21 for $d=3$. The mixture of two phases with finite moduli is a harder question and is not required here.\n\n## Relation to existing work and open status\n\nMilton and Cherkaev (1995) showed that every positive definite elasticity tensor can be realized when one phase is arbitrarily compliant and the other arbitrarily stiff. Milton, Briane and Harutyunyan (2017) and Milton, Harutyunyan and Briane (2017) obtained partial characterizations for the void and the almost rigid case. Bogdan (2026) claims a complete characterization at every fraction for $d=2$ and $d=3$.\n\nThe formulation is by AI4Solid. Milton states the question more briefly, and the choices made here are marked as ours. Later records are author claims and have not been verified by this registry.\n\n## Related problems\n\n- [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html)\n- [AI4Solid-0062 · Shear Stiffness of Porous Solids with Vanishing Bulk Modulus](../0062/index.html)\n",
+    "refs": "## Origin and attribution\n\n- **Original proposer:** Graeme W. Milton (University of Utah), Problem 8 in *Some open problems in the theory of composites* (2021), Section 4.\n- **Formulation:** AI4Solid.\n\n## References\n\n1. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\n2. G. W. Milton and A. V. Cherkaev (1995). Which elasticity tensors are realizable? *J. Eng. Mater. Technol.*, 117:483–493. [DOI](https://doi.org/10.1115/1.2804743)\n3. G. W. Milton, M. Briane and D. Harutyunyan (2017). On the possible effective elasticity tensors of 2-dimensional and 3-dimensional printed materials. *Math. Mech. Complex Syst.*, 5:41–94. [DOI](https://doi.org/10.2140/memocs.2017.5.41)\n4. G. W. Milton, D. Harutyunyan and M. Briane (2017). Towards a complete characterization of the effective elasticity tensors of mixtures of an elastic phase and an almost rigid phase. *Math. Mech. Complex Syst.*, 5:95–113. [DOI](https://doi.org/10.2140/memocs.2017.5.95)\n5. P. Bogdan (2026). On fourteen problems in the theory of composites. [arXiv:2611.29402v3](https://arxiv.org/abs/2611.29402v3)\n6. P. Bogdan (2026). Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions. [PDF](https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf)\n"
+  },
+  {
+    "id": "AI4Solid-0062",
+    "title": "Shear Stiffness of Porous Solids with Vanishing Bulk Modulus",
+    "field": "Homogenization & composites",
+    "category": "Open research",
+    "dimension": "General",
+    "tags": [
+      "homogenization",
+      "auxetic materials",
+      "voids",
+      "effective moduli",
+      "linear elasticity"
+    ],
+    "summary": "How much of its shear modulus can a solid keep when voids make its bulk modulus vanish?",
+    "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problems 9, 10 and 11, Section 4.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-30T23:16:00+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0062",
+    "records": [
+      {
+        "id": "AI4Solid-0062-R004",
+        "problem_id": "AI4Solid-0062",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Philipp Bogdan",
+        "title": "Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions",
+        "links": {
+          "Paper C · PDF": "https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf",
+          "Overview · arXiv v3": "https://arxiv.org/abs/2611.29402v3",
+          "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+        },
+        "type": "Full solution claimed",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · the limiting sequence, the supremum and planar examples (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0062-R003",
+        "problem_id": "AI4Solid-0062",
+        "problem_version": "1.0.0",
+        "published": "2026-10-08",
+        "authors": "Chun-Teh Chen",
+        "title": "A hinged honeycomb with zero bulk modulus retaining more than four-fifths of its constituent's shear modulus",
+        "links": {
+          "arXiv": "https://arxiv.org/abs/2610.11280"
+        },
+        "type": "Construction claimed · 2D, more than 0.8528μ",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0062-R002",
+        "problem_id": "AI4Solid-0062",
+        "problem_version": "1.0.0",
+        "published": "1996",
+        "authors": "Marco Avellaneda, Andrej V. Cherkaev, Leonid V. Gibiansky, Graeme W. Milton and Mark Rudelson",
+        "title": "A complete characterization of the possible bulk and shear moduli of planar polycrystals",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(96)00018-X"
+        },
+        "type": "Related result · used for the value 4μ/5",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0062-R001",
+        "problem_id": "AI4Solid-0062",
+        "problem_version": "1.0.0",
+        "published": "1992",
+        "authors": "Graeme W. Milton",
+        "title": "Composite materials with Poisson’s ratios close to −1",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(92)90063-8"
+        },
+        "type": "Original construction · Poisson ratio near −1",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0062 · Shear Stiffness of Porous Solids with Vanishing Bulk Modulus\n\n## Question\n\nHow much of its shear modulus can an elastic solid keep when voids are arranged so that its effective bulk modulus vanishes?\n\n## Mathematical formulation\n\nLet $d\\in\\{2,3\\}$. For a symmetric strain $E$ write $\\operatorname{dev}E=E-\\tfrac1d(\\operatorname{tr}E)I$. An isotropic material with bulk modulus $K$ and shear modulus $\\mu$ stores\n$$\nE:C E=K(\\operatorname{tr}E)^2+2\\mu\\,|\\operatorname{dev}E|^2 .\n$$\n\nTake one solid with moduli $K,\\mu>0$ and voids with $C(x)=0$. The solid fraction is free. For a periodic cell the effective tensor $C_*$ is defined by\n$$\nE:C_*E=\\inf_{v\\in H^1_{\\rm per}}\\Big\\langle (E+e(v)):C(x)(E+e(v))\\Big\\rangle,\\qquad e(v)=\\operatorname{sym}\\nabla v ,\n$$\nwhere the brackets denote the cell average. Let $Q$ be the closure of the set of pairs $(K_*,\\mu_*)$ over all cells whose effective tensor is isotropic. The elementary bounds are\n$$\n0\\le K_*\\le K,\\qquad 0\\le\\mu_*\\le\\mu .\n$$\nA small ratio $K_*/\\mu_*$ corresponds to a Poisson ratio close to its lower limit. Here the shear modulus must also stay large, which many mechanisms with rotating parts do not provide.\n\n## Target and scope\n\n1. For $c>0$ determine\n$$\n\\sup_{(K_*,\\mu_*)\\in Q}\\,(\\mu_*-cK_*).\n$$\nIn particular decide whether the limit pair $(0,\\mu)$ belongs to the closure $Q$, for $d=2$ and $d=3$.\n2. Find isotropic microstructures that attain or approach the supremum.\n3. For $d=2$ and an incompressible solid, determine the supremum of $\\mu_*$ among composites with $K_*=0$. Milton's construction gives $4\\mu/5$.\n\nAll statements concern linear elasticity. Microstructures of this kind may contain thin parts that deform strongly, so the linear result need not describe finite strains. See [AI4Solid-0063](../0063/index.html).\n\n## Relation to existing work and open status\n\nMilton (1992) constructed composites with Poisson ratio close to $-1$. The value $4\\mu/5$ in Milton (2021) uses the planar polycrystal results of Avellaneda and coauthors (1996). Chen (2026) reports a planar honeycomb that keeps more than $0.8528\\mu$ at zero bulk modulus. Bogdan (2026) claims that the supremum of $\\mu_*-cK_*$ equals $\\mu$ for every $c>0$ and is not attained, and that the largest planar shear modulus at $K_*=0$ for an incompressible solid is also $\\mu$, as a supremum.\n\nThe formulation is by AI4Solid. Milton states the question more briefly, and the choices made here are marked as ours. Later records are author claims and have not been verified by this registry.\n\n## Related problems\n\n- [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html)\n- [AI4Solid-0061 · Elasticity Tensors of a Solid with Voids or Rigid Inclusions](../0061/index.html)\n",
+    "refs": "## Origin and attribution\n\n- **Original proposer:** Graeme W. Milton (University of Utah), Problems 9, 10 and 11 in *Some open problems in the theory of composites* (2021), Section 4.\n- **Formulation:** AI4Solid.\n\n## References\n\n1. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\n2. G. W. Milton (1992). Composite materials with Poisson's ratios close to −1. *J. Mech. Phys. Solids*, 40:1105–1137. [DOI](https://doi.org/10.1016/0022-5096(92)90063-8)\n3. M. Avellaneda, A. V. Cherkaev, L. V. Gibiansky, G. W. Milton and M. Rudelson (1996). A complete characterization of the possible bulk and shear moduli of planar polycrystals. *J. Mech. Phys. Solids*, 44:1179–1218. [DOI](https://doi.org/10.1016/0022-5096(96)00018-X)\n4. P. Bogdan (2026). On fourteen problems in the theory of composites. [arXiv:2611.29402v3](https://arxiv.org/abs/2611.29402v3)\n5. P. Bogdan (2026). Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions. [PDF](https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf)\n6. C.-T. Chen (2026). A hinged honeycomb with zero bulk modulus retaining more than four-fifths of its constituent's shear modulus. [arXiv:2610.11280](https://arxiv.org/abs/2610.11280)\n"
+  },
+  {
+    "id": "AI4Solid-0063",
+    "title": "Compression and Shear Bounds for Composites at Finite Strain",
+    "field": "Homogenization & composites",
+    "category": "Research programme",
+    "dimension": "General",
+    "tags": [
+      "homogenization",
+      "finite strain",
+      "hyperelasticity",
+      "nonlinear composites",
+      "auxetic materials"
+    ],
+    "summary": "Which bounds couple the compressive and shear response of a composite when the deformations are not infinitesimal?",
+    "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 12, Section 4.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-30T23:16:00+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0063",
+    "records": [
+      {
+        "id": "AI4Solid-0063-R004",
+        "problem_id": "AI4Solid-0063",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Philipp Bogdan",
+        "title": "On fourteen problems in the theory of composites",
+        "links": {
+          "arXiv · v3": "https://arxiv.org/abs/2611.29402v3",
+          "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+        },
+        "type": "Special case claimed · two constructed pairs of phases",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · the bound for two constructed pairs of phases, not the general question (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0063-R003",
+        "problem_id": "AI4Solid-0063",
+        "problem_version": "1.0.0",
+        "published": "2002",
+        "authors": "Pedro Ponte Castañeda",
+        "title": "Second-order homogenization estimates for nonlinear composites incorporating field fluctuations: I—theory",
+        "links": {
+          "DOI": "https://doi.org/10.1016/S0022-5096(01)00099-0"
+        },
+        "type": "Estimates for nonlinear composites",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0063-R002",
+        "problem_id": "AI4Solid-0063",
+        "problem_version": "1.0.0",
+        "published": "1987",
+        "authors": "Stefan Müller",
+        "title": "Homogenization of nonconvex integral functionals and cellular elastic materials",
+        "links": {
+          "DOI": "https://doi.org/10.1007/BF00284506"
+        },
+        "type": "Effective energy at finite strain",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0063-R001",
+        "problem_id": "AI4Solid-0063",
+        "problem_version": "1.0.0",
+        "published": "1978",
+        "authors": "R. W. Ogden",
+        "title": "Extremum principles in non-linear elasticity and their application to composites—I",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0020-7683(78)90037-9"
+        },
+        "type": "Bounds from extremum principles",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0063 · Compression and Shear Bounds for Composites at Finite Strain\n\n## Question\n\nWhich bounds couple the resistance of a composite to compression and to shear when the deformations are not infinitesimal?\n\n## Mathematical formulation\n\nLet $d\\in\\{2,3\\}$. Take two hyperelastic phases with stored energies $W_1,W_2\\ge0$ that are frame-indifferent and isotropic, vanish at $F=I$, and tend to infinity as $\\det F\\to0^+$. A periodic layout $\\chi$ of unit period with fraction $f$ of phase 1 gives an energy density $W_\\chi(x,F)$. Its effective energy admits patterns that are larger than one cell:\n$$\n\\overline W_\\chi(F)=\\inf_{k\\in\\mathbb N}\\ \\inf_{\\varphi\\ \\text{periodic on }(0,k)^d}\\ \\frac1{k^d}\\int_{(0,k)^d}W_\\chi(x,F+\\nabla\\varphi)\\,dx .\n$$\nFor a volume ratio $J>0$ and a shear $\\gamma$ define\n$$\n\\Phi_\\chi(J)=\\overline W_\\chi\\big(J^{1/d}I\\big),\\qquad\n\\Psi_\\chi(J,\\gamma)=\\overline W_\\chi\\big(J^{1/d}(I+\\gamma\\,e_1\\otimes e_2)\\big).\n$$\nThis choice of energies and of the two test deformations is ours. Milton asks for bounds of this kind without fixing a model.\n\n## Target and scope\n\n1. For given $W_1,W_2$ and $f$, find sharp inequalities between $\\Phi_\\chi(J)$ and $\\Psi_\\chi(J,\\gamma)$ that hold for every layout $\\chi$ with isotropic effective energy. Give layouts that approach equality.\n2. Decide whether a composite can have little resistance to a finite compression and still keep a shear stiffness comparable to that of its phases. This is the finite-strain version of [AI4Solid-0062](../0062/index.html).\n3. Check that the bounds reduce to bounds on $(K_*,\\mu_*)$ for small strains.\n\nState whether voids, self-contact and loss of injectivity are allowed. An estimate for one family of layouts is not a bound for all layouts.\n\n## Relation to existing work and open status\n\nOgden (1978) derived bounds for nonlinear elastic composites from extremum principles. Müller (1987) justified the effective energy with patterns over many cells and showed that one cell may not suffice. Ponte Castañeda (2002) developed second-order estimates, which are approximations and in general not bounds. Bogdan (2026) reports one sharp bound for two constructed pairs of phases and states that the general question stays open.\n\nThe formulation is by AI4Solid. Milton states the question more briefly, and the choices made here are marked as ours. Later records are author claims and have not been verified by this registry.\n",
+    "refs": "## Origin and attribution\n\n- **Original proposer:** Graeme W. Milton (University of Utah), Problem 12 in *Some open problems in the theory of composites* (2021), Section 4.\n- **Formulation:** AI4Solid.\n\n## References\n\n1. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\n2. R. W. Ogden (1978). Extremum principles in non-linear elasticity and their application to composites—I. *Int. J. Solids Struct.*, 14:265–282. [DOI](https://doi.org/10.1016/0020-7683(78)90037-9)\n3. S. Müller (1987). Homogenization of nonconvex integral functionals and cellular elastic materials. *Arch. Rational Mech. Anal.*, 99:189–212. [DOI](https://doi.org/10.1007/BF00284506)\n4. P. Ponte Castañeda (2002). Second-order homogenization estimates for nonlinear composites incorporating field fluctuations: I—theory. *J. Mech. Phys. Solids*, 50:737–757. [DOI](https://doi.org/10.1016/S0022-5096(01)00099-0)\n5. P. Bogdan (2026). On fourteen problems in the theory of composites. [arXiv:2611.29402v3](https://arxiv.org/abs/2611.29402v3)\n"
+  },
+  {
+    "id": "AI4Solid-0064",
+    "title": "Bulk and Shear Moduli of Isotropic Polycrystals in Three Dimensions",
+    "field": "Homogenization & composites",
+    "category": "Open research",
+    "dimension": "3D",
+    "tags": [
+      "homogenization",
+      "polycrystals",
+      "effective moduli",
+      "anisotropic elasticity",
+      "linear elasticity"
+    ],
+    "summary": "Which pairs of effective bulk and shear moduli can isotropic polycrystals of one crystal attain in three dimensions?",
+    "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 13, Section 4.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-30T23:16:00+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0064",
+    "records": [
+      {
+        "id": "AI4Solid-0064-R005",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Sungwoo Kang",
+        "title": "Every corner of the bounds on the bulk and shear moduli of planar polycrystals is attained",
+        "links": {
+          "Zenodo": "https://doi.org/10.5281/zenodo.25523381"
+        },
+        "type": "Planar analogue claimed · every crystal",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0064-R006",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "2026-12-22",
+        "authors": "Philipp Bogdan",
+        "title": "On fourteen problems in the theory of composites",
+        "links": {
+          "arXiv · v3": "https://arxiv.org/abs/2611.29402v3",
+          "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+        },
+        "type": "Structural result · 3D question left open",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · the structural description, not a solution (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0064-R004",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "1996",
+        "authors": "Marco Avellaneda, Andrej V. Cherkaev, Leonid V. Gibiansky, Graeme W. Milton and Mark Rudelson",
+        "title": "A complete characterization of the possible bulk and shear moduli of planar polycrystals",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(96)00018-X"
+        },
+        "type": "Planar analogue · orthotropic crystals",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0064-R003",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "1989",
+        "authors": "Marco Avellaneda and Graeme W. Milton",
+        "title": "Optimal Bounds on the Effective Bulk Modulus of Polycrystals",
+        "links": {
+          "DOI": "https://doi.org/10.1137/0149048"
+        },
+        "type": "Optimal bulk modulus bounds",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0064-R002",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "1962",
+        "authors": "Zvi Hashin and Shmuel Shtrikman",
+        "title": "A variational approach to the theory of the elastic behaviour of polycrystals",
+        "links": {
+          "DOI": "https://doi.org/10.1016/0022-5096(62)90005-4"
+        },
+        "type": "Shear bounds under additional assumptions",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      },
+      {
+        "id": "AI4Solid-0064-R001",
+        "problem_id": "AI4Solid-0064",
+        "problem_version": "1.0.0",
+        "published": "1952",
+        "authors": "R. Hill",
+        "title": "The Elastic Behaviour of a Crystalline Aggregate",
+        "links": {
+          "DOI": "https://doi.org/10.1088/0370-1298/65/5/307"
+        },
+        "type": "Voigt and Reuss bounds",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T23:16:00+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0064 · Bulk and Shear Moduli of Isotropic Polycrystals in Three Dimensions\n\n## Question\n\nA polycrystal consists of grains of one elastic crystal in different orientations. Which pairs $(K_*,\\mu_*)$ can an isotropic polycrystal have in three dimensions?\n\n## Mathematical formulation\n\nLet $C_0$ be a positive definite elasticity tensor on symmetric $3\\times3$ strains. For a rotation $R$ let $R\\cdot C_0$ be the tensor of the rotated crystal, so that $E:(R\\cdot C_0)E=(R^TER):C_0(R^TER)$. In a periodic cell put $C(x)=R(x)\\cdot C_0$ with a measurable field of rotations $R(x)\\in SO(3)$. Then the effective tensor $C_*$ is defined by\n$$\nE:C_*E=\\inf_{v\\in H^1_{\\rm per}}\\Big\\langle (E+e(v)):C(x)(E+e(v))\\Big\\rangle,\\qquad e(v)=\\operatorname{sym}\\nabla v ,\n$$\nwhere the brackets denote the cell average.\n\nLet $G(C_0)$ be the closure of these tensors over all cells and rotation fields. Let $P(C_0)$ be the set of pairs $(K_*,\\mu_*)$ for which the isotropic tensor\n$$\nE:C_*E=K_*(\\operatorname{tr}E)^2+2\\mu_*\\,|\\operatorname{dev}E|^2,\\qquad \\operatorname{dev}E=E-\\tfrac13(\\operatorname{tr}E)I\n$$\nbelongs to $G(C_0)$.\n\n## Target and scope\n\nDetermine $P(C_0)$ for every crystal $C_0$, or first for one symmetry class such as cubic crystals. Give sharp bounds on $\\mu_*$ at each admissible $K_*$ and polycrystals that approach them.\n\nNo assumption on the statistics of the grain orientations is allowed beyond isotropy of the effective tensor. All grain shapes and arrangements are admitted.\n\n## Relation to existing work and open status\n\nHill (1952) bounded both moduli by the Voigt and Reuss averages. Avellaneda and Milton (1989) showed that the bounds on $K_*$ are optimal. The tighter shear bounds of Hashin and Shtrikman (1962) use additional assumptions on the grain orientations, which Milton (2021) notes need not hold. In the plane, Avellaneda and coauthors (1996) determined the attainable pairs for orthotropic crystals, and Kang (2026) claims the result for every planar crystal. Bogdan (2026) lists the three-dimensional question as open. A closely related formulation, proposed by Xiaotian Li, is listed in Physics Commons as [PC-91524](https://openrsi.foundation/openrsi-physics/commons/p/PC-091524/).\n\nThe formulation is by AI4Solid. Milton states the question more briefly, and the choices made here are marked as ours. Later records are author claims and have not been verified by this registry.\n\n## Related problem\n\n[AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html)\n",
+    "refs": "## Origin and attribution\n\n- **Original proposer:** Graeme W. Milton (University of Utah), Problem 13 in *Some open problems in the theory of composites* (2021), Section 4.\n- **Formulation:** AI4Solid.\n\n## References\n\n1. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\n2. R. Hill (1952). The elastic behaviour of a crystalline aggregate. *Proc. Phys. Soc. A*, 65:349–354. [DOI](https://doi.org/10.1088/0370-1298/65/5/307)\n3. Z. Hashin and S. Shtrikman (1962). A variational approach to the theory of the elastic behaviour of polycrystals. *J. Mech. Phys. Solids*, 10:343–352. [DOI](https://doi.org/10.1016/0022-5096(62)90005-4)\n4. M. Avellaneda and G. W. Milton (1989). Optimal bounds on the effective bulk modulus of polycrystals. *SIAM J. Appl. Math.*, 49:824–837. [DOI](https://doi.org/10.1137/0149048)\n5. M. Avellaneda, A. V. Cherkaev, L. V. Gibiansky, G. W. Milton and M. Rudelson (1996). A complete characterization of the possible bulk and shear moduli of planar polycrystals. *J. Mech. Phys. Solids*, 44:1179–1218. [DOI](https://doi.org/10.1016/0022-5096(96)00018-X)\n6. P. Bogdan (2026). On fourteen problems in the theory of composites. [arXiv:2611.29402v3](https://arxiv.org/abs/2611.29402v3)\n7. S. Kang (2026). Every corner of the bounds on the bulk and shear moduli of planar polycrystals is attained. [DOI: 10.5281/zenodo.25523381](https://doi.org/10.5281/zenodo.25523381)\n"
   },
   {
     "id": "AI4Solid-0044",
@@ -6929,7 +7481,7 @@
       "transformation elastodynamics"
     ],
     "summary": "Which classes of Willis/transformation-invariant elastodynamic tensors can be realized physically by composite metamaterials to achieve broadband elastic cloaking?",
-    "origin": "Formulated from Graeme W. Milton, M. Briane & J. R. Willis (2006), Milton (2007, arXiv:0706.2202), and Milton (2021, doi.org/10.1098/rsta.2020.0115).",
+    "origin": "Formulated from Graeme W. Milton, M. Briane & J. R. Willis (2006) and Milton (2007, arXiv:0706.2202).",
     "version": "1.0.0",
     "language": "en",
     "registered": "2026-12-29T05:43:10.723817+00:00",
@@ -7029,8 +7581,8 @@
         "registered": "2026-12-30T21:36:03+00:00"
       }
     ],
-    "body": "# AI4Solid-0030 · Transformation-Invariant Elastodynamic Cloaking and Realizable Metamaterial Tensors\r\n\r\n## Question\r\n\r\nClassical Navier–Cauchy elastodynamics is not form-invariant under general curvilinear coordinate transformations. Which generalized constitutive classes (such as Willis equations coupling stress to velocity and momentum density to strain) can be rigorously realized as homogenized limits of physically admissible microstructures to achieve exact or approximate elastic wave cloaking?\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a bounded obstacle embedded inside an infinite linear elastic background medium subjected to incident time-harmonic elastic waves of frequency $\\omega$. Under a singular coordinate map collapsing a point (or small region) into a finite cloaked cavity, standard isotropic/anisotropic elasticity transforms into a medium with asymmetric stress–strain response, anisotropic mass density, and stress–velocity / momentum–strain Willis couplings.\r\n\r\n## Mathematical formulation\r\n\r\nWith time dependence $e^{-i\\omega t}$ let $v=-i\\omega u$ and let $p$ denote momentum density. In the absence of body forces use\r\n$$\r\n\\operatorname{div}\\sigma=-i\\omega p,\\quad\r\n\\sigma=C:\\nabla u+S v,\\quad p=T:\\nabla u+\\rho v .\r\n$$\r\nThe constitutive blocks may depend on frequency and on the transformation gauge. Specify reciprocity, passivity and the minor symmetries required in the chosen class. With zero coupling this reduces to $\\operatorname{div}\\sigma+\\omega^2\\rho u=0$.\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nTransmission continuity of displacement and traction across the cloak boundary, radiation condition at infinity, and positive-definite / passive homogenized constituent constraints inside the cloak shell.\r\n\r\n## Target and scope\r\n\r\n1. Characterize the full $G$-closure of realizable Willis effective tensors $(\\mathbb{C}_*, \\mathbf{S}_*, \\boldsymbol{\\rho}_*)$ obtainable from passive, locally resonant or conventional elastic constituents.\r\n2. Construct realizable cloaking microstructures minimizing scattering over prescribed frequency bands without unphysical infinite density or loss of passivity.\r\n\r\n## Relation to existing work and open status\r\n\r\nMilton, Briane & Willis (2006) showed classical elastodynamics fails transformation invariance except in special cases; Milton (2007) introduced modified elastodynamic metamaterials admitting transformation-invariant form; Milton (2021) surveys open composite and cloaking problems alongside 3D $G$-closure (cf. `PC-91062`).\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Primary proposers / survey authors:** Graeme W. Milton, Marc Briane, and John R. Willis.\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. G. W. Milton, M. Briane, and J. R. Willis (2006). On cloaking for elasticity and physical equations with a transformation invariant form. *New J. Phys.*, 8:248.\r\n2. G. W. Milton (2007). New metamaterials with macroscopic behavior outside that of continuum elastodynamics. *New J. Phys.*, 9(10):359. [DOI: 10.1088/1367-2630/9/10/359](https://doi.org/10.1088/1367-2630/9/10/359) · [arXiv:0706.2202](https://arxiv.org/abs/0706.2202).\r\n3. G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394).\r\n"
+    "body": "# AI4Solid-0030 · Transformation-Invariant Elastodynamic Cloaking and Realizable Metamaterial Tensors\r\n\r\n## Question\r\n\r\nClassical Navier–Cauchy elastodynamics is not form-invariant under general curvilinear coordinate transformations. Which generalized constitutive classes (such as Willis equations coupling stress to velocity and momentum density to strain) can be rigorously realized as homogenized limits of physically admissible microstructures to achieve exact or approximate elastic wave cloaking?\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a bounded obstacle embedded inside an infinite linear elastic background medium subjected to incident time-harmonic elastic waves of frequency $\\omega$. Under a singular coordinate map collapsing a point (or small region) into a finite cloaked cavity, standard isotropic/anisotropic elasticity transforms into a medium with asymmetric stress–strain response, anisotropic mass density, and stress–velocity / momentum–strain Willis couplings.\r\n\r\n## Mathematical formulation\r\n\r\nWith time dependence $e^{-i\\omega t}$ let $v=-i\\omega u$ and let $p$ denote momentum density. In the absence of body forces use\r\n$$\r\n\\operatorname{div}\\sigma=-i\\omega p,\\quad\r\n\\sigma=C:\\nabla u+S v,\\quad p=T:\\nabla u+\\rho v .\r\n$$\r\nThe constitutive blocks may depend on frequency and on the transformation gauge. Specify reciprocity, passivity and the minor symmetries required in the chosen class. With zero coupling this reduces to $\\operatorname{div}\\sigma+\\omega^2\\rho u=0$.\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nTransmission continuity of displacement and traction across the cloak boundary, radiation condition at infinity, and positive-definite / passive homogenized constituent constraints inside the cloak shell.\r\n\r\n## Target and scope\r\n\r\n1. Characterize the full $G$-closure of realizable Willis effective tensors $(\\mathbb{C}_*, \\mathbf{S}_*, \\boldsymbol{\\rho}_*)$ obtainable from passive, locally resonant or conventional elastic constituents.\r\n2. Construct realizable cloaking microstructures minimizing scattering over prescribed frequency bands without unphysical infinite density or loss of passivity.\r\n\r\n## Relation to existing work and open status\r\n\r\nMilton, Briane & Willis (2006) showed classical elastodynamics fails transformation invariance except in special cases; Milton (2007) introduced modified elastodynamic metamaterials admitting transformation-invariant form. Milton (2021) mentions cloaking as background; this question is not one of the numbered problems in that survey.\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Primary proposers / survey authors:** Graeme W. Milton, Marc Briane, and John R. Willis.\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. G. W. Milton, M. Briane, and J. R. Willis (2006). On cloaking for elasticity and physical equations with a transformation invariant form. *New J. Phys.*, 8:248.\r\n2. G. W. Milton (2007). New metamaterials with macroscopic behavior outside that of continuum elastodynamics. *New J. Phys.*, 9(10):359. [DOI: 10.1088/1367-2630/9/10/359](https://doi.org/10.1088/1367-2630/9/10/359) · [arXiv:0706.2202](https://arxiv.org/abs/0706.2202).\r\n3. Background: G. W. Milton (2021). Some open problems in the theory of composites. *Phil. Trans. R. Soc. A*, 379(2201):20200115. [DOI: 10.1098/rsta.2020.0115](https://doi.org/10.1098/rsta.2020.0115) · [arXiv:2008.03394](https://arxiv.org/abs/2008.03394).\r\n"
   },
   {
     "id": "AI4Solid-0020",

@@ -1,0 +1,20 @@
+{
+  "id": "AI4Solid-0062-R004",
+  "problem_id": "AI4Solid-0062",
+  "problem_version": "1.0.0",
+  "published": "2026-12-22",
+  "authors": "Philipp Bogdan",
+  "title": "Zero bulk modulus at almost full shear modulus: the complete G-closure of an elastic solid with voids or rigid inclusions",
+  "links": {
+    "Paper C · PDF": "https://github.com/philippbogdan/milton-composites/blob/main/papers/C/paper.pdf",
+    "Overview · arXiv v3": "https://arxiv.org/abs/2611.29402v3",
+    "GitHub · Lean 4": "https://github.com/philippbogdan/milton-composites"
+  },
+  "type": "Full solution claimed",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Lean 4 · the limiting sequence, the supremum and planar examples (author-reported)",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0061-R003",
+  "problem_id": "AI4Solid-0061",
+  "problem_version": "1.0.0",
+  "published": "2017",
+  "authors": "Graeme W. Milton, Davit Harutyunyan and Marc Briane",
+  "title": "Towards a complete characterization of the effective elasticity tensors of mixtures of an elastic phase and an almost rigid phase",
+  "links": {
+    "DOI": "https://doi.org/10.2140/memocs.2017.5.95"
+  },
+  "type": "Partial characterization · almost rigid phase",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0064-R002",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "1962",
+  "authors": "Zvi Hashin and Shmuel Shtrikman",
+  "title": "A variational approach to the theory of the elastic behaviour of polycrystals",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0022-5096(62)90005-4"
+  },
+  "type": "Shear bounds under additional assumptions",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

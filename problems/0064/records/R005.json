@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0064-R005",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "2026-12-22",
+  "authors": "Sungwoo Kang",
+  "title": "Every corner of the bounds on the bulk and shear moduli of planar polycrystals is attained",
+  "links": {
+    "Zenodo": "https://doi.org/10.5281/zenodo.25523381"
+  },
+  "type": "Planar analogue claimed · every crystal",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0060-R004",
+  "problem_id": "AI4Solid-0060",
+  "problem_version": "1.0.0",
+  "published": "2026-12-21",
+  "authors": "Christian Kern",
+  "title": "Limits to the Elastic Moduli of Three-Dimensional Composites",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2612.35862"
+  },
+  "type": "Tighter bounds claimed · 3D",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

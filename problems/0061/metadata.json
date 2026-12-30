@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0061",
+  "title": "Elasticity Tensors of a Solid with Voids or Rigid Inclusions",
+  "field": "Homogenization & composites",
+  "category": "Open research",
+  "dimension": "General",
+  "tags": [
+    "homogenization",
+    "G-closure",
+    "voids",
+    "rigid inclusions",
+    "linear elasticity"
+  ],
+  "summary": "Which effective elasticity tensors, isotropic or not, can one elastic solid produce with voids or with rigid inclusions?",
+  "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 8, Section 4.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-30T23:16:00+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

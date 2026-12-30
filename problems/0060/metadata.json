@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0060",
+  "title": "Bulk and Shear Moduli of Isotropic Two-Phase Composites",
+  "field": "Homogenization & composites",
+  "category": "Open research",
+  "dimension": "General",
+  "tags": [
+    "homogenization",
+    "effective moduli",
+    "Hashin-Shtrikman bounds",
+    "translation method",
+    "linear elasticity"
+  ],
+  "summary": "Which pairs of effective bulk and shear moduli can isotropic mixtures of two given elastic phases attain?",
+  "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problem 14, Section 4.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-30T23:16:00+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

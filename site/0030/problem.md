@@ -28,4 +28,4 @@ Transmission continuity of displacement and traction across the cloak boundary, 
 
 ## Relation to existing work and open status
 
-Milton, Briane & Willis (2006) showed classical elastodynamics fails transformation invariance except in special cases; Milton (2007) introduced modified elastodynamic metamaterials admitting transformation-invariant form; Milton (2021) surveys open composite and cloaking problems alongside 3D $G$-closure (cf. `PC-91062`).
+Milton, Briane & Willis (2006) showed classical elastodynamics fails transformation invariance except in special cases; Milton (2007) introduced modified elastodynamic metamaterials admitting transformation-invariant form. Milton (2021) mentions cloaking as background; this question is not one of the numbered problems in that survey.

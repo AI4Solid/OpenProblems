@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0063-R001",
+  "problem_id": "AI4Solid-0063",
+  "problem_version": "1.0.0",
+  "published": "1978",
+  "authors": "R. W. Ogden",
+  "title": "Extremum principles in non-linear elasticity and their application to composites—I",
+  "links": {
+    "DOI": "https://doi.org/10.1016/0020-7683(78)90037-9"
+  },
+  "type": "Bounds from extremum principles",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

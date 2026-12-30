@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0063-R003",
+  "problem_id": "AI4Solid-0063",
+  "problem_version": "1.0.0",
+  "published": "2002",
+  "authors": "Pedro Ponte Castañeda",
+  "title": "Second-order homogenization estimates for nonlinear composites incorporating field fluctuations: I—theory",
+  "links": {
+    "DOI": "https://doi.org/10.1016/S0022-5096(01)00099-0"
+  },
+  "type": "Estimates for nonlinear composites",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

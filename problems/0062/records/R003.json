@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0062-R003",
+  "problem_id": "AI4Solid-0062",
+  "problem_version": "1.0.0",
+  "published": "2026-10-08",
+  "authors": "Chun-Teh Chen",
+  "title": "A hinged honeycomb with zero bulk modulus retaining more than four-fifths of its constituent's shear modulus",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2610.11280"
+  },
+  "type": "Construction claimed · 2D, more than 0.8528μ",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}

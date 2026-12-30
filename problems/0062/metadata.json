@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0062",
+  "title": "Shear Stiffness of Porous Solids with Vanishing Bulk Modulus",
+  "field": "Homogenization & composites",
+  "category": "Open research",
+  "dimension": "General",
+  "tags": [
+    "homogenization",
+    "auxetic materials",
+    "voids",
+    "effective moduli",
+    "linear elasticity"
+  ],
+  "summary": "How much of its shear modulus can a solid keep when voids make its bulk modulus vanish?",
+  "origin": "Graeme W. Milton, \"Some open problems in the theory of composites\" (2021), Problems 9, 10 and 11, Section 4.",
+  "version": "1.0.0",
+  "language": "en",
+  "registered": "2026-12-30T23:16:00+00:00",
+  "method": "Curated",
+  "submitted_by": null
+}

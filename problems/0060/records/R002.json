@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0060-R002",
+  "problem_id": "AI4Solid-0060",
+  "problem_version": "1.0.0",
+  "published": "1988",
+  "authors": "J. G. Berryman and G. W. Milton",
+  "title": "Microgeometry of random composites and porous media",
+  "links": {
+    "DOI": "https://doi.org/10.1088/0022-3727/21/1/013"
+  },
+  "type": "Coupled bounds · 3D",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T23:16:00+00:00"
+}
