@@ -107,6 +107,103 @@
     "refs": "AI4Solid formulation of the planar Morrey problem.\r\n\r\n[C. B. Morrey Jr., Quasi-convexity and the lower semicontinuity of multiple integrals (1952)](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p05-p.pdf). Background for the variational condition.\r\n\r\nTerence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin (2017). [Two-by-two upper triangular matrices and Morrey’s conjecture](https://arxiv.org/abs/1708.07849).\r\n\r\nFlorian Gammer (2026). [Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem](https://arxiv.org/abs/2611.35338).\r\n\r\n[I.-D. Ghiba, R. J. Martin and P. Neff, Theorem 3.2](https://arxiv.org/abs/1609.01339) (preprint 2016, journal 2018).\r\n"
   },
   {
+    "id": "AI4Solid-0052",
+    "title": "Excess Bending of a Closed Wire in the Unit Disk",
+    "field": "Rod mechanics",
+    "category": "Open research",
+    "dimension": "2D",
+    "tags": [
+      "elastica",
+      "confined wire",
+      "bending energy",
+      "disk confinement",
+      "variational problem",
+      "physics-commons",
+      "PC-90989"
+    ],
+    "summary": "What is the limiting excess energy at fixed length offset from an integer number of unit circles?",
+    "origin": "Adapted from Physics Commons · PC-90989. Source decisions refer to submissions only.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:25.020592+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0052",
+    "records": [
+      {
+        "id": "AI4Solid-0052-R003",
+        "problem_id": "AI4Solid-0052",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "A double-reversal phase for a closed elastic wire in a disk",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Elastic_Wire_Reversal/tree/v1.0.0",
+          "Physics Commons #14639 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14639"
+        },
+        "type": "Finite-length result for n = 2 · does not concern the limit",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Lean 4 · some algebraic and arithmetic steps only, not the theorem (author-reported)",
+        "evidence": "https://github.com/ssong26/Elastic_Wire_Reversal/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14639",
+        "registered": "2026-12-30T04:12:14+00:00",
+        "source_status": "submitted",
+        "source_status_scope": "Physics Commons issue without a decision at registration, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0052-R001",
+        "problem_id": "AI4Solid-0052",
+        "problem_version": "1.0.0",
+        "published": "2026-12-26",
+        "authors": "Qingyun Qian",
+        "title": "Limiting excess energy equals min(e_1(d), 2(2pi - d)) for every phase d",
+        "links": {
+          "Physics Commons #9667 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9667"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9667",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label at audit, not peer review",
+        "source_submitter": "QingyunQian"
+      },
+      {
+        "id": "AI4Solid-0052-R002",
+        "problem_id": "AI4Solid-0052",
+        "problem_version": "1.0.0",
+        "published": "2026-12-26",
+        "authors": "Yohtaro Soga",
+        "title": "Exact finite-length comparisons for a closed elastic wire in a disk",
+        "links": {
+          "Physics Commons #9740 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9740"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9740",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label at audit, not peer review",
+        "source_submitter": "gawakkyu0603-bit"
+      }
+    ],
+    "body": "# AI4Solid-0052 · Excess Bending of a Closed Wire in the Unit Disk\r\n\r\n## Question\r\n\r\nWhat is the limiting excess energy at fixed length offset from an integer number of unit circles?\r\n\r\n## Mathematical formulation and target\r\n\r\nMinimize $\\int_0^L|\\gamma''|^2\\,ds$ over unit-speed periodic $W^{2,2}$ plane curves in the closed unit disk. Position and tangent match at the ends. Permit repeated arcs and crossings without a contact cost or winding constraint. Write $B(L)$ for the minimum. For $L=2\\pi n+d$ define $e_n(d)=B(L)-L$. Prove or refute, for each fixed $0\\le d\\le2\\pi$,\r\n$$\r\n\\lim_{n\\to\\infty}e_n(d)=\\min\\{e_1(d),2(2\\pi-d)\\}.\r\n$$\r\nHere $d$ is a length offset. Use the same immersed class in the definition of $e_1$.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90989** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90989), citing `arXiv:2609.10605`, `arXiv:1812.05045`, and `arXiv:1005.3668`.\r\n\r\n[Full source statement · PC-90989](https://openrsi.foundation/openrsi-physics/commons/p/PC-090989/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90989](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90989) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2609.10605](https://arxiv.org/abs/2609.10605)\r\n2. [arXiv:1812.05045](https://arxiv.org/abs/1812.05045)\r\n3. [arXiv:1005.3668](https://arxiv.org/abs/1005.3668)\r\n"
+  },
+  {
     "id": "AI4Solid-0042",
     "title": "A Three-Dimensional Signorini–Coulomb Step at Arbitrary Friction",
     "field": "Contact mechanics",
@@ -1352,78 +1449,6 @@
     ],
     "body": "# AI4Solid-0049 · Cutoff of Odd Guided Waves Under Strip Widening\r\n\r\n## Question\r\n\r\nCan widening a floating strip destroy all odd subthreshold guided modes at fixed material parameters?\r\n\r\n## Mathematical formulation and target\r\n\r\nIn units of inverse alongshore wavenumber take $I=(-a,a)$ and $w\\in L^2(\\mathbb R)$ with $w|_I\\in H^2(I)$, allowing jumps at the edges. Write $H$ for the whole-line multiplier $(1+k^2)^{-1/2}$. For $p>0$, $0<\\nu\\le1/2$, $0<\\eta<1$ polarize\r\n$$\r\nE(w)=\\|w\\|_2^2+p\\int_I((w''-\\nu w)^2+2(1-\\nu)(w')^2+(1-\\nu^2)w^2)\\,dx,\r\n$$\r\n$$\r\nM(w)=\\langle w,Hw\\rangle+p(1-\\eta)\\int_I w^2\\,dx.\r\n$$\r\nCan there be a nonzero odd solution of $E(w,v)=\\lambda M(w,v)$ for every admissible $v$ with $0<\\lambda<1$ at one half-width, but none at a larger half-width for the same parameters?\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90963** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90963), citing fluid–elastic strip studies (`doi.org/10.1093/qjmam/hby014`, `doi.org/10.1017/jfm.2021.335`, `doi.org/10.1017/S002211200300435X`).\r\n\r\n[Full source statement · PC-90963](https://openrsi.foundation/openrsi-physics/commons/p/PC-090963/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90963](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90963) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [doi.org/10.1093/qjmam/hby014](https://doi.org/10.1093/qjmam/hby014)\r\n2. [doi.org/10.1017/jfm.2021.335](https://doi.org/10.1017/jfm.2021.335)\r\n3. [doi.org/10.1017/S002211200300435X](https://doi.org/10.1017/S002211200300435X)\r\n"
-  },
-  {
-    "id": "AI4Solid-0052",
-    "title": "Excess Bending of a Closed Wire in the Unit Disk",
-    "field": "Rod mechanics",
-    "category": "Open research",
-    "dimension": "2D",
-    "tags": [
-      "elastica",
-      "confined wire",
-      "bending energy",
-      "disk confinement",
-      "variational problem",
-      "physics-commons",
-      "PC-90989"
-    ],
-    "summary": "What is the limiting excess energy at fixed length offset from an integer number of unit circles?",
-    "origin": "Adapted from Physics Commons · PC-90989. Source decisions refer to submissions only.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:25.020592+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0052",
-    "records": [
-      {
-        "id": "AI4Solid-0052-R001",
-        "problem_id": "AI4Solid-0052",
-        "problem_version": "1.0.0",
-        "published": "2026-12-26",
-        "authors": "Qingyun Qian",
-        "title": "Limiting excess energy equals min(e_1(d), 2(2pi - d)) for every phase d",
-        "links": {
-          "Physics Commons #9667 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9667"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9667",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons issue label at audit, not peer review",
-        "source_submitter": "QingyunQian"
-      },
-      {
-        "id": "AI4Solid-0052-R002",
-        "problem_id": "AI4Solid-0052",
-        "problem_version": "1.0.0",
-        "published": "2026-12-26",
-        "authors": "Yohtaro Soga",
-        "title": "Exact finite-length comparisons for a closed elastic wire in a disk",
-        "links": {
-          "Physics Commons #9740 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9740"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9740",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons issue label at audit, not peer review",
-        "source_submitter": "gawakkyu0603-bit"
-      }
-    ],
-    "body": "# AI4Solid-0052 · Excess Bending of a Closed Wire in the Unit Disk\r\n\r\n## Question\r\n\r\nWhat is the limiting excess energy at fixed length offset from an integer number of unit circles?\r\n\r\n## Mathematical formulation and target\r\n\r\nMinimize $\\int_0^L|\\gamma''|^2\\,ds$ over unit-speed periodic $W^{2,2}$ plane curves in the closed unit disk. Position and tangent match at the ends. Permit repeated arcs and crossings without a contact cost or winding constraint. Write $B(L)$ for the minimum. For $L=2\\pi n+d$ define $e_n(d)=B(L)-L$. Prove or refute, for each fixed $0\\le d\\le2\\pi$,\r\n$$\r\n\\lim_{n\\to\\infty}e_n(d)=\\min\\{e_1(d),2(2\\pi-d)\\}.\r\n$$\r\nHere $d$ is a length offset. Use the same immersed class in the definition of $e_1$.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90989** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90989), citing `arXiv:2609.10605`, `arXiv:1812.05045`, and `arXiv:1005.3668`.\r\n\r\n[Full source statement · PC-90989](https://openrsi.foundation/openrsi-physics/commons/p/PC-090989/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90989](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90989) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2609.10605](https://arxiv.org/abs/2609.10605)\r\n2. [arXiv:1812.05045](https://arxiv.org/abs/1812.05045)\r\n3. [arXiv:1005.3668](https://arxiv.org/abs/1005.3668)\r\n"
   },
   {
     "id": "AI4Solid-0054",
