@@ -846,7 +846,7 @@
           "GitHub · v1.0.0": "https://github.com/ssong26/Crumpled_Sheet_Energy/tree/v1.0.0",
           "Physics Commons #15448 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448"
         },
-        "type": "Proposed negative answer · under review",
+        "type": "Negative answer · AI-checked",
         "publication": "Preprint",
         "peer_review": "Not peer-reviewed",
         "formal_verification": "Lean 4 · upper bound for the two-dimensional energy without the injectivity constraint, by a different proof (author-reported)",
