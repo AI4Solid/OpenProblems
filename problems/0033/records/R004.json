@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0033-R004",
+  "problem_id": "AI4Solid-0033",
+  "problem_version": "1.0.0",
+  "published": "1994",
+  "authors": "Gero Friesecke and Jonathan A. D. Wattis",
+  "title": "Existence theorem for solitary waves on lattices",
+  "links": {
+    "DOI": "https://doi.org/10.1007/BF02099784"
+  },
+  "type": "Existence · monatomic lattices",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

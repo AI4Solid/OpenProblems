@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0042-R004",
+  "problem_id": "AI4Solid-0042",
+  "problem_version": "1.0.0",
+  "published": "1998",
+  "authors": "Christof Eck and Jiří Jarušek",
+  "title": "Existence results for the static contact problem with Coulomb friction",
+  "links": {
+    "DOI": "https://doi.org/10.1142/S0218202598000196"
+  },
+  "type": "Existence · small friction",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0017-R003",
+  "problem_id": "AI4Solid-0017",
+  "problem_version": "1.0.0",
+  "published": "2026",
+  "authors": "Dominik K. Klein, Karl A. Kalina, Rogelio Ortigosa, Jesús Martínez-Frutos, Markus Kästner and Oliver Weeger",
+  "title": "Polyconvex anisotropic hyperelasticity via group symmetrization",
+  "links": {
+    "DOI": "https://doi.org/10.1016/j.jmps.2026.106815"
+  },
+  "type": "Polyconvex bases · tetragonal and cubic groups",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

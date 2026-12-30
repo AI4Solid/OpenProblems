@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0034-R006",
+  "problem_id": "AI4Solid-0034",
+  "problem_version": "1.0.0",
+  "published": "2006",
+  "authors": "Robert Doney and Surajit Sen",
+  "title": "Decorated, Tapered, and Highly Nonlinear Granular Chain",
+  "links": {
+    "DOI": "https://doi.org/10.1103/PhysRevLett.97.155502"
+  },
+  "type": "Tapered and decorated chains",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0014-R003",
+  "problem_id": "AI4Solid-0014",
+  "problem_version": "1.0.0",
+  "published": "2009",
+  "authors": "Wei Hong, Xuanhe Zhao and Zhigang Suo",
+  "title": "Formation of creases on the surfaces of elastomers and gels",
+  "links": {
+    "DOI": "https://doi.org/10.1063/1.3211917"
+  },
+  "type": "Numerical crease threshold",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

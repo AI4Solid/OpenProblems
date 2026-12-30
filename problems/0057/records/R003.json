@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0057-R003",
+  "problem_id": "AI4Solid-0057",
+  "problem_version": "1.0.0",
+  "published": "1990",
+  "authors": "T. J. Healey and J. N. Papadopoulos",
+  "title": "Steady Axial Motions of Strings",
+  "links": {
+    "DOI": "https://doi.org/10.1115/1.2897094"
+  },
+  "type": "Steady axial motions",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0006-R006",
+  "problem_id": "AI4Solid-0006",
+  "problem_version": "1.1.0",
+  "published": "2016",
+  "authors": "Zhen Lei",
+  "title": "Global Well-Posedness of Incompressible Elastodynamics in Two Dimensions",
+  "links": {
+    "DOI": "https://doi.org/10.1002/cpa.21633"
+  },
+  "type": "Global existence · small data, incompressible 2D",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

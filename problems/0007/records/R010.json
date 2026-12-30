@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0007-R010",
+  "problem_id": "AI4Solid-0007",
+  "problem_version": "1.0.0",
+  "published": "2022",
+  "authors": "André Guerra and Jan Kristensen",
+  "title": "Automatic Quasiconvexity of Homogeneous Isotropic Rank-One Convex Integrands",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00205-022-01792-2"
+  },
+  "type": "Positive result · homogeneous isotropic class",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

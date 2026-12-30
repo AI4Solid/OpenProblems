@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0054-R003",
+  "problem_id": "AI4Solid-0054",
+  "problem_version": "1.0.0",
+  "published": "2014",
+  "authors": "Sara Daneri and Aldo Pratelli",
+  "title": "Smooth approximation of bi-Lipschitz orientation-preserving homeomorphisms",
+  "links": {
+    "DOI": "https://doi.org/10.1016/j.anihpc.2013.04.007"
+  },
+  "type": "Planar approximation theorem",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

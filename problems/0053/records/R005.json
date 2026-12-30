@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0053-R005",
+  "problem_id": "AI4Solid-0053",
+  "problem_version": "1.0.0",
+  "published": "2026",
+  "authors": "André Degro, José López-Molina, Arturo Moncho-Jordá and Joachim Dzubiella",
+  "title": "Memory Storage and Dissipation Select Maximal Kovacs Response",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2612.26056"
+  },
+  "type": "Related result · maximal Kovacs response",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0004-R009",
+  "problem_id": "AI4Solid-0004",
+  "problem_version": "1.0.0",
+  "published": "2026-12-29",
+  "authors": "Yue Ma",
+  "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #12993)",
+  "links": {
+    "Physics Commons #12993 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
+    "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-12993/"
+  },
+  "type": "Physics Commons contribution · connected fibers along the loading direction",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
+  "registered": "2026-12-30T21:36:03+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+  "source_submitter": "yuema137"
+}

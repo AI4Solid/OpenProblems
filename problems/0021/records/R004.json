@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0021-R004",
+  "problem_id": "AI4Solid-0021",
+  "problem_version": "1.0.0",
+  "published": "1984",
+  "authors": "R. J. Knops and C. A. Stuart",
+  "title": "Quasiconvexity and uniqueness of equilibrium solutions in nonlinear elasticity",
+  "links": {
+    "DOI": "https://doi.org/10.1007/BF00281557"
+  },
+  "type": "Uniqueness · affine boundary data, star-shaped domains",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0028-R003",
+  "problem_id": "AI4Solid-0028",
+  "problem_version": "1.0.0",
+  "published": "1992",
+  "authors": "J. M. Ball and R. D. James",
+  "title": "Proposed experimental tests of a theory of fine microstructure and the two-well problem",
+  "links": {
+    "DOI": "https://doi.org/10.1098/rsta.1992.0013"
+  },
+  "type": "Two-well problem",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

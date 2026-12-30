@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0041-R003",
+  "problem_id": "AI4Solid-0041",
+  "problem_version": "1.0.0",
+  "published": "2025",
+  "authors": "Janusz Ginster, L. Neubauer and Barbara Zwicknagl",
+  "title": "A scaling law for a model of epitaxially strained elastic films with dislocations",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s00205-025-02117-9"
+  },
+  "type": "Energy scaling law",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

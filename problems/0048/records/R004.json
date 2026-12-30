@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0048-R004",
+  "problem_id": "AI4Solid-0048",
+  "problem_version": "1.0.0",
+  "published": "1979",
+  "authors": "David R. Nelson and B. I. Halperin",
+  "title": "Dislocation-mediated melting in two dimensions",
+  "links": {
+    "DOI": "https://doi.org/10.1103/PhysRevB.19.2457"
+  },
+  "type": "Renormalization-group theory of melting",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

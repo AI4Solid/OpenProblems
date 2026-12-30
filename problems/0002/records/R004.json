@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0002-R004",
+  "problem_id": "AI4Solid-0002",
+  "problem_version": "1.0.0",
+  "published": "2026",
+  "authors": "John A. Evans",
+  "title": "Ericksen's problem for incompressible isotropic hyperelasticity",
+  "links": {
+    "Manuscript · GitHub": "https://github.com/johndtuesday/Ericksen_Classification"
+  },
+  "type": "Local classification claimed · six families",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Lean · classification at a marked point, with Morrey's regularity theorem as a hypothesis (author-reported)",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

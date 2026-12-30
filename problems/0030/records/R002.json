@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0030-R002",
+  "problem_id": "AI4Solid-0030",
+  "problem_version": "1.0.0",
+  "published": "2006",
+  "authors": "Graeme W. Milton, Marc Briane and John R. Willis",
+  "title": "On cloaking for elasticity and physical equations with a transformation invariant form",
+  "links": {
+    "DOI": "https://doi.org/10.1088/1367-2630/8/10/248"
+  },
+  "type": "Transformation theory · Willis equations",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

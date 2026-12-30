@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0004-R008",
+  "problem_id": "AI4Solid-0004",
+  "problem_version": "1.0.0",
+  "published": "2026-12-17",
+  "authors": "Xinglang Zhang, Zhiqing Cui",
+  "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #2398)",
+  "links": {
+    "Physics Commons #2398 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
+    "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-2398/"
+  },
+  "type": "Physics Commons contribution · stability near spheroids and generic ellipsoids",
+  "publication": "Not reported",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
+  "registered": "2026-12-30T21:36:03+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+  "source_submitter": "DelicateNorman"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0003-R006",
+  "problem_id": "AI4Solid-0003",
+  "problem_version": "1.0.0",
+  "published": "1999",
+  "authors": "J.-B. Leblond",
+  "title": "Crack paths in three-dimensional elastic solids. I: two-term expansion of the stress intensity factors—application to crack path stability in hydraulic fracturing",
+  "links": {
+    "DOI": "https://doi.org/10.1016/S0020-7683(97)00276-X"
+  },
+  "type": "Original T + p path stability criterion",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

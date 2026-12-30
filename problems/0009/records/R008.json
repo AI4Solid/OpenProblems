@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0009-R008",
+  "problem_id": "AI4Solid-0009",
+  "problem_version": "1.1.0",
+  "published": "2026-08-26",
+  "authors": "Oscar Lopez-Pamies, Farhad Kamarei, Gilles A. Francfort and Alessandro Giacomini",
+  "title": "Nucleation and propagation of brittle fracture as a constrained energy minimization problem",
+  "links": {
+    "arXiv": "https://arxiv.org/abs/2608.28326"
+  },
+  "type": "Related model · constrained minimization",
+  "publication": "Preprint",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

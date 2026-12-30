@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0054-R004",
+  "problem_id": "AI4Solid-0054",
+  "problem_version": "1.0.0",
+  "published": "2025",
+  "authors": "Stanislav Hencl",
+  "title": "Ball-Evans approximation problem: recent progress and open problems",
+  "links": {
+    "DOI": "https://doi.org/10.1007/s10958-025-07739-8"
+  },
+  "type": "Survey",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

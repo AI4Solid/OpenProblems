@@ -1,0 +1,19 @@
+{
+  "id": "AI4Solid-0012-R002",
+  "problem_id": "AI4Solid-0012",
+  "problem_version": "1.0.0",
+  "published": "1994",
+  "authors": "Gen Nakamura and Gunther Uhlmann",
+  "title": "Global uniqueness for an inverse boundary problem arising in elasticity",
+  "links": {
+    "DOI": "https://doi.org/10.1007/BF01231541",
+    "Erratum": "https://doi.org/10.1007/s00222-002-0276-1"
+  },
+  "type": "Partial result · see 2003 erratum",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}

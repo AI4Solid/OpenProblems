@@ -1,0 +1,18 @@
+{
+  "id": "AI4Solid-0005-R007",
+  "problem_id": "AI4Solid-0005",
+  "problem_version": "1.1.0",
+  "published": "2002",
+  "authors": "Vladimír Šverák and Xiaodong Yan",
+  "title": "Non-Lipschitz minimizers of smooth uniformly convex functionals",
+  "links": {
+    "DOI": "https://doi.org/10.1073/pnas.222494699"
+  },
+  "type": "Counterexample to full regularity · general functionals",
+  "publication": "Journal article",
+  "peer_review": "Not reported",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T21:36:03+00:00"
+}
