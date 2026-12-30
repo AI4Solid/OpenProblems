@@ -1,0 +1,26 @@
+{
+  "id": "AI4Solid-0047-R004",
+  "problem_id": "AI4Solid-0047",
+  "problem_version": "1.0.0",
+  "published": "2026-12-30",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "An upper bound h²⁻ᵋ for the energy of a crumpled elastic sheet",
+  "links": {
+    "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25799122",
+    "GitHub · v1.0.0": "https://github.com/ssong26/Crumpled_Sheet_Energy/tree/v1.0.0",
+    "Physics Commons #15448 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448"
+  },
+  "type": "Proposed negative answer · under review",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Lean 4 · upper bound for the two-dimensional energy without the injectivity constraint, by a different proof (author-reported)",
+  "evidence": "https://doi.org/10.5281/zenodo.25799122",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448",
+  "registered": "2026-12-30T18:06:00+00:00",
+  "source_status": "needs-review",
+  "source_status_scope": "Physics Commons issue label at registration, not peer review",
+  "source_submitter": "ssong26"
+}

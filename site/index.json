@@ -289,6 +289,122 @@
     "refs": "AI4Solid formulation of the planar Morrey problem.\r\n\r\n[C. B. Morrey Jr., Quasi-convexity and the lower semicontinuity of multiple integrals (1952)](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p05-p.pdf). Background for the variational condition.\r\n\r\nTerence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin (2017). [Two-by-two upper triangular matrices and Morrey’s conjecture](https://arxiv.org/abs/1708.07849).\r\n\r\nFlorian Gammer (2026). [Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem](https://arxiv.org/abs/2611.35338).\r\n\r\n[I.-D. Ghiba, R. J. Martin and P. Neff, Theorem 3.2](https://arxiv.org/abs/1609.01339) (preprint 2016, journal 2018).\r\n"
   },
   {
+    "id": "AI4Solid-0047",
+    "title": "The h⁵⁄³ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball",
+    "field": "Shell mechanics",
+    "category": "Conjecture",
+    "dimension": "3D",
+    "tags": [
+      "crumpling",
+      "thin elastic sheet",
+      "Foppl-von Karman",
+      "energy scaling",
+      "d-cone",
+      "physics-commons",
+      "PC-90690"
+    ],
+    "summary": "Does confinement to all sufficiently small fixed radii force energy at least c(R) h⁵⁄³?",
+    "origin": "Adapted from Physics Commons · PC-90690. Source decisions refer to submissions only.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:25.020592+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0047",
+    "records": [
+      {
+        "id": "AI4Solid-0047-R004",
+        "problem_id": "AI4Solid-0047",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "An upper bound h²⁻ᵋ for the energy of a crumpled elastic sheet",
+        "links": {
+          "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25799122",
+          "GitHub · v1.0.0": "https://github.com/ssong26/Crumpled_Sheet_Energy/tree/v1.0.0",
+          "Physics Commons #15448 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448"
+        },
+        "type": "Proposed negative answer · under review",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Lean 4 · upper bound for the two-dimensional energy without the injectivity constraint, by a different proof (author-reported)",
+        "evidence": "https://doi.org/10.5281/zenodo.25799122",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448",
+        "registered": "2026-12-30T18:06:00+00:00",
+        "source_status": "needs-review",
+        "source_status_scope": "Physics Commons issue label at registration, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0047-R002",
+        "problem_id": "AI4Solid-0047",
+        "problem_version": "1.0.0",
+        "published": "2026-12-29",
+        "authors": "Yue Ma",
+        "title": "A cubic concentration test for confinement of a disk",
+        "links": {
+          "Physics Commons #12622 · needs-review": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12622"
+        },
+        "type": "Submission pending source review",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12622",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "needs-review",
+        "source_status_scope": "Physics Commons issue label at audit, not peer review",
+        "source_submitter": "yuema137"
+      },
+      {
+        "id": "AI4Solid-0047-R001",
+        "problem_id": "AI4Solid-0047",
+        "problem_version": "1.0.0",
+        "published": "2026-12-23",
+        "authors": "Jacob Damböck",
+        "title": "Sharp rotational costs at half-radius confinement and a symmetry obstruction for all sheets",
+        "links": {
+          "Physics Commons #5942 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5942"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5942",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label at audit, not peer review",
+        "source_submitter": "misterjac"
+      },
+      {
+        "id": "AI4Solid-0047-R003",
+        "problem_id": "AI4Solid-0047",
+        "problem_version": "1.0.0",
+        "published": "2007",
+        "authors": "Sergio Conti and Francesco Maggi",
+        "title": "Confining thin elastic sheets and folding paper",
+        "links": {
+          "DOI": "https://doi.org/10.1007/s00205-007-0076-2"
+        },
+        "type": "Related result",
+        "publication": "Published",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T05:43:25.020592+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0047 · The $h⁵⁄³$ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball\r\n\r\n## Question\r\n\r\nProve that any deformation confining a thin elastic unit disk $B_1 \\subset \\mathbb{R}^2$ of thickness $h \\ll 1$ inside a three-dimensional ball of sufficiently small fixed radius $R$ requires elastic energy at least $c\\,h^{5/3}$ for a constant $c = c(R) > 0$ independent of $h$.\r\n\r\n## Physical setting and assumptions\r\n\r\nWhen a thin sheet (such as a piece of paper) is crumpled into a rigid spherical cavity smaller than its own radius, it resists stretching far more strongly than bending. Consequently, elastic energy localizes into networks of nearly isometric facets separated by sharp stretching ridges and point-like developable cones ($d$-cones). The famous Witten–Lobkovsky ridge scaling predicts an energy per ridge scaling as $h^{5/3}$, matching the upper bound obtained from origami-like folded constructions (Conti & Maggi 2008).\r\n\r\n## Mathematical formulation\r\n\r\nIn the geometrically exact Kirchhoff–membrane model for a map $u : B_1 \\to \\mathbb{R}^3$ in $W^{2,2}(B_1; \\mathbb{R}^3)$ (with thickness $h > 0$), consider the normalized energy\r\n$$\r\nE_h(u) = \\int_{B_1} \\Bigl(\\operatorname{dist}^2(\\nabla u,\\, O(2,3)) + h^2 |\\nabla^2 u|^2\\Bigr)\\,dx,\r\n$$\r\nsubject to the confinement constraint $|u(x)| \\le R$ for all $x \\in B_1$ (for $0<R\\le R_0$ with some $R_0\\in(0,1/2]$ independent of $h$).\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nAdmissible maps $u \\in W^{2,2}(B_1; \\mathbb{R}^3)$ satisfying the pointwise ball-confinement constraint $u(B_1) \\subset \\overline{B_R(0)} \\subset \\mathbb{R}^3$, with no additional boundary clamping required.\r\n\r\n## Target and scope\r\n\r\nProve the sharp lower bound\r\n$$\r\n\\inf_{u \\in W^{2,2}(B_1;\\mathbb{R}^3),\\; u(B_1)\\subset \\overline{B_R(0)}} E_h(u) \\;\\ge\\; c(R)\\,h^{5/3}\r\n$$\r\nfor every $0<h\\le1$, closing the scaling gap between the known $h^{5/3}$ upper bound and weaker known lower bounds in the confinement problem of Conti and Maggi (2008).\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90690** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690), citing `arXiv:2612.37296v1`, `arXiv:2612.00263v2`, `arXiv:2405.10097v2`, and `arXiv:2611.27844v1`.\r\n\r\n[Full source statement · PC-90690](https://openrsi.foundation/openrsi-physics/commons/p/PC-090690/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90690](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2612.37296](https://arxiv.org/abs/2612.37296)\r\n2. [arXiv:2612.00263](https://arxiv.org/abs/2612.00263)\r\n3. [arXiv:2405.10097](https://arxiv.org/abs/2405.10097)\r\n4. [arXiv:2611.27844](https://arxiv.org/abs/2611.27844)\r\n"
+  },
+  {
     "id": "AI4Solid-0052",
     "title": "Excess Bending of a Closed Wire in the Unit Disk",
     "field": "Rod mechanics",
@@ -569,96 +685,6 @@
     ],
     "body": "# AI4Solid-0046 · Logarithmic Cost of an Edge Dislocation in a Thin Annulus\r\n\r\n## Question\r\n\r\nDoes a three-dimensional free annulus retain a logarithmic bending penalty after buckling?\r\n\r\n## Mathematical formulation and target\r\n\r\nFix $0<\\beta<1$, take $\\epsilon=h^\\beta$ and $M=\\{\\epsilon<r<1,\\ 0<z<h\\}$ with $r^2=x^2+y^2$. Use $P=I+\\frac{\\epsilon}{2\\pi}e_1\\otimes(-y,x,0)/r^2$. Minimize over single-valued $W^{1,2}(M;\\mathbb R^3)$ maps without boundary or injectivity constraints:\r\n$$\r\nm=\\inf_f\\frac{\\int_M\\operatorname{dist}^2(DfP^{-1},SO(3))\\det P\\,dV}{\\int_M\\det P\\,dV}.\r\n$$\r\nProve $m\\ge c_\\beta h^2\\log(1/\\epsilon)$ for all sufficiently small $h$, or find one fixed exponent and a sequence with vanishing normalized ratio. A reduced two-dimensional energy alone does not settle this estimate.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90416** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90416), citing Kupferman–Maor–Padilla-Garza (`arXiv:2608.23134`) and related thin-sheet defect papers (`arXiv:1709.02728`, `arXiv:2511.18982`, `arXiv:2612.00263`).\r\n\r\n[Full source statement · PC-90416](https://openrsi.foundation/openrsi-physics/commons/p/PC-090416/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90416](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90416) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2608.23134](https://arxiv.org/abs/2608.23134)\r\n2. [arXiv:1709.02728](https://arxiv.org/abs/1709.02728)\r\n3. [arXiv:2511.18982](https://arxiv.org/abs/2511.18982)\r\n4. [arXiv:2612.00263](https://arxiv.org/abs/2612.00263)\r\n"
-  },
-  {
-    "id": "AI4Solid-0047",
-    "title": "The h⁵⁄³ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball",
-    "field": "Shell mechanics",
-    "category": "Conjecture",
-    "dimension": "3D",
-    "tags": [
-      "crumpling",
-      "thin elastic sheet",
-      "Foppl-von Karman",
-      "energy scaling",
-      "d-cone",
-      "physics-commons",
-      "PC-90690"
-    ],
-    "summary": "Does confinement to all sufficiently small fixed radii force energy at least c(R) h⁵⁄³?",
-    "origin": "Adapted from Physics Commons · PC-90690. Source decisions refer to submissions only.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:25.020592+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0047",
-    "records": [
-      {
-        "id": "AI4Solid-0047-R002",
-        "problem_id": "AI4Solid-0047",
-        "problem_version": "1.0.0",
-        "published": "2026-12-29",
-        "authors": "Yue Ma",
-        "title": "A cubic concentration test for confinement of a disk",
-        "links": {
-          "Physics Commons #12622 · needs-review": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12622"
-        },
-        "type": "Submission pending source review",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12622",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "needs-review",
-        "source_status_scope": "Physics Commons issue label at audit, not peer review",
-        "source_submitter": "yuema137"
-      },
-      {
-        "id": "AI4Solid-0047-R001",
-        "problem_id": "AI4Solid-0047",
-        "problem_version": "1.0.0",
-        "published": "2026-12-23",
-        "authors": "Jacob Damböck",
-        "title": "Sharp rotational costs at half-radius confinement and a symmetry obstruction for all sheets",
-        "links": {
-          "Physics Commons #5942 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5942"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5942",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons issue label at audit, not peer review",
-        "source_submitter": "misterjac"
-      },
-      {
-        "id": "AI4Solid-0047-R003",
-        "problem_id": "AI4Solid-0047",
-        "problem_version": "1.0.0",
-        "published": "2007",
-        "authors": "Sergio Conti and Francesco Maggi",
-        "title": "Confining thin elastic sheets and folding paper",
-        "links": {
-          "DOI": "https://doi.org/10.1007/s00205-007-0076-2"
-        },
-        "type": "Related result",
-        "publication": "Published",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T05:43:25.020592+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0047 · The $h⁵⁄³$ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball\r\n\r\n## Question\r\n\r\nProve that any deformation confining a thin elastic unit disk $B_1 \\subset \\mathbb{R}^2$ of thickness $h \\ll 1$ inside a three-dimensional ball of sufficiently small fixed radius $R$ requires elastic energy at least $c\\,h^{5/3}$ for a constant $c = c(R) > 0$ independent of $h$.\r\n\r\n## Physical setting and assumptions\r\n\r\nWhen a thin sheet (such as a piece of paper) is crumpled into a rigid spherical cavity smaller than its own radius, it resists stretching far more strongly than bending. Consequently, elastic energy localizes into networks of nearly isometric facets separated by sharp stretching ridges and point-like developable cones ($d$-cones). The famous Witten–Lobkovsky ridge scaling predicts an energy per ridge scaling as $h^{5/3}$, matching the upper bound obtained from origami-like folded constructions (Conti & Maggi 2008).\r\n\r\n## Mathematical formulation\r\n\r\nIn the geometrically exact Kirchhoff–membrane model for a map $u : B_1 \\to \\mathbb{R}^3$ in $W^{2,2}(B_1; \\mathbb{R}^3)$ (with thickness $h > 0$), consider the normalized energy\r\n$$\r\nE_h(u) = \\int_{B_1} \\Bigl(\\operatorname{dist}^2(\\nabla u,\\, O(2,3)) + h^2 |\\nabla^2 u|^2\\Bigr)\\,dx,\r\n$$\r\nsubject to the confinement constraint $|u(x)| \\le R$ for all $x \\in B_1$ (for $0<R\\le R_0$ with some $R_0\\in(0,1/2]$ independent of $h$).\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nAdmissible maps $u \\in W^{2,2}(B_1; \\mathbb{R}^3)$ satisfying the pointwise ball-confinement constraint $u(B_1) \\subset \\overline{B_R(0)} \\subset \\mathbb{R}^3$, with no additional boundary clamping required.\r\n\r\n## Target and scope\r\n\r\nProve the sharp lower bound\r\n$$\r\n\\inf_{u \\in W^{2,2}(B_1;\\mathbb{R}^3),\\; u(B_1)\\subset \\overline{B_R(0)}} E_h(u) \\;\\ge\\; c(R)\\,h^{5/3}\r\n$$\r\nfor every $0<h\\le1$, closing the scaling gap between the known $h^{5/3}$ upper bound and weaker known lower bounds in the confinement problem of Conti and Maggi (2008).\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90690** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690), citing `arXiv:2612.37296v1`, `arXiv:2612.00263v2`, `arXiv:2405.10097v2`, and `arXiv:2611.27844v1`.\r\n\r\n[Full source statement · PC-90690](https://openrsi.foundation/openrsi-physics/commons/p/PC-090690/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90690](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2612.37296](https://arxiv.org/abs/2612.37296)\r\n2. [arXiv:2612.00263](https://arxiv.org/abs/2612.00263)\r\n3. [arXiv:2405.10097](https://arxiv.org/abs/2405.10097)\r\n4. [arXiv:2611.27844](https://arxiv.org/abs/2611.27844)\r\n"
   },
   {
     "id": "AI4Solid-0048",
