@@ -140,7 +140,7 @@
         "title": "A double-reversal phase for a closed elastic wire in a disk",
         "links": {
           "GitHub · v1.0.0": "https://github.com/ssong26/Elastic_Wire_Reversal/tree/v1.0.0",
-          "Physics Commons #14639 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14639"
+          "Physics Commons #14639 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14639"
         },
         "type": "Finite-length result for n = 2 · does not concern the limit",
         "publication": "Preprint",
@@ -151,8 +151,8 @@
         "submitted_by": null,
         "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14639",
         "registered": "2026-12-30T04:12:14+00:00",
-        "source_status": "submitted",
-        "source_status_scope": "Physics Commons issue without a decision at registration, not peer review",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label, AI-checked, 2026-12-30, not peer review",
         "source_submitter": "ssong26"
       },
       {
