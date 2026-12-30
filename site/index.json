@@ -613,6 +613,125 @@
     "refs": "AI4Solid formulation of the planar Morrey problem.\r\n\r\n[C. B. Morrey Jr., Quasi-convexity and the lower semicontinuity of multiple integrals (1952)](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p05-p.pdf). Background for the variational condition.\r\n\r\nTerence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin (2017). [Two-by-two upper triangular matrices and Morrey’s conjecture](https://arxiv.org/abs/1708.07849).\r\n\r\nFlorian Gammer (2026). [Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem](https://arxiv.org/abs/2611.35338).\r\n\r\n[I.-D. Ghiba, R. J. Martin and P. Neff, Theorem 3.2](https://arxiv.org/abs/1609.01339) (preprint 2016, journal 2018).\r\n"
   },
   {
+    "id": "AI4Solid-0027",
+    "title": "Quasiconvexification of Multi-Well Energy Sets in Martensitic Crystals",
+    "field": "Phase transformations",
+    "category": "Open research",
+    "dimension": "3D",
+    "tags": [
+      "quasiconvex hull",
+      "martensite",
+      "microstructure",
+      "multi-well energy",
+      "Young measures",
+      "Ball P16"
+    ],
+    "summary": "What is the exact quasiconvexification K(θ)ᑫᶜ of the multi-well energy-minimizing gradient set for crystalline phase transformations at θ ≤ the critical temperature?",
+    "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 16, Section 4.2, p. 31.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:10.723817+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0027",
+    "records": [
+      {
+        "id": "AI4Solid-0027-R002",
+        "problem_id": "AI4Solid-0027",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "The quasiconvex and polyconvex hulls of the three cubic-to-tetragonal wells are different",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Cubic_Tetragonal_Hulls/tree/v1.0.0"
+        },
+        "type": "Partial result · the two hulls differ for all η₁ ≠ η₃ (computer-assisted); no explicit formula for the quasiconvex hull",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Lean 4 · main theorem and corollaries, assuming the Astala–Faraco zero–one law (author-reported)",
+        "evidence": "https://github.com/ssong26/Cubic_Tetragonal_Hulls/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:56:27+00:00"
+      },
+      {
+        "id": "AI4Solid-0027-R005",
+        "problem_id": "AI4Solid-0027",
+        "problem_version": "1.0.0",
+        "published": "2013",
+        "authors": "Michaël Peigney",
+        "title": "On the energy-minimizing strains in martensitic microstructures—Part 1: Geometrically nonlinear theory",
+        "links": {
+          "DOI": "https://doi.org/10.1016/j.jmps.2012.12.009"
+        },
+        "type": "Bounds on energy-minimizing strains",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0027-R001",
+        "problem_id": "AI4Solid-0027",
+        "problem_version": "1.0.0",
+        "published": "2003",
+        "authors": "Georg Dolzmann and Bernd Kirchheim",
+        "title": "Liquid-like behavior of shape memory alloys",
+        "links": {
+          "DOI": "https://doi.org/10.1016/S1631-073X(03)00082-7"
+        },
+        "type": "Related result",
+        "publication": "Published",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T05:43:10.723817+00:00"
+      },
+      {
+        "id": "AI4Solid-0027-R004",
+        "problem_id": "AI4Solid-0027",
+        "problem_version": "1.0.0",
+        "published": "2000",
+        "authors": "Georg Dolzmann, Bernd Kirchheim, Stefan Müller and Vladimír Šverák",
+        "title": "The two-well problem in three dimensions",
+        "links": {
+          "DOI": "https://doi.org/10.1007/PL00013455"
+        },
+        "type": "Two-well problem · 3D",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0027-R003",
+        "problem_id": "AI4Solid-0027",
+        "problem_version": "1.0.0",
+        "published": "1987",
+        "authors": "J. M. Ball and R. D. James",
+        "title": "Fine phase mixtures as minimizers of energy",
+        "links": {
+          "DOI": "https://doi.org/10.1007/BF00281246"
+        },
+        "type": "Original variational theory of martensite",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0027 · Quasiconvexification of Multi-Well Energy Sets in Martensitic Crystals\r\n\r\n## Question\r\n\r\nDetermine the quasiconvexification $K(\\theta)^{\\mathrm{qc}}$ of the energy-minimizing gradient set $K(\\theta)$ for diffusionless crystalline (austenite–martensite) phase transformations for temperatures $\\theta \\le \\theta_c$.\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a single crystal undergoing a diffusionless phase transformation at critical temperature $\\theta_c$, with cubic austenite symmetry group $\\mathcal{S} = P^{24}$ (the 24 rotations mapping a cube into itself). Taking undistorted austenite at $\\theta = \\theta_c$ as reference configuration, normalize the frame-indifferent, $P^{24}$-symmetric Helmholtz free energy $\\psi(A, \\theta)$ so that $\\min_{A \\in M^{3\\times 3}_+} \\psi(A, \\theta) = 0$.\r\n\r\nDefine the zero-energy gradient set $K(\\theta) = \\{A \\in M^{3\\times 3}_+ : \\psi(A, \\theta) = 0\\}$ by (4.1) in Ball (2002):\r\n$$\r\nK(\\theta) = \\begin{cases}\r\n\\alpha(\\theta)\\,\\mathrm{SO}(3), & \\theta > \\theta_c,\\\\\r\n\\mathrm{SO}(3) \\cup \\bigcup_{i=1}^N \\mathrm{SO}(3) U_i(\\theta_c), & \\theta = \\theta_c,\\\\\r\n\\bigcup_{i=1}^N \\mathrm{SO}(3) U_i(\\theta), & \\theta < \\theta_c,\r\n\\end{cases}\r\n$$\r\nwhere $U_i(\\theta) = Q^T U(\\theta) Q$ ($Q \\in P^{24}$) are the $N$ distinct martensitic variants (e.g., $N = 3$ for cubic-to-tetragonal, $N = 6$ for cubic-to-orthorhombic, $N = 12$ for cubic-to-monoclinic).\r\n\r\n## Mathematical formulation\r\n\r\nAssume $\\psi(A, \\theta) \\ge c_0 |A|^p - c_1$ ($c_0 > 0, p > 1$). Zero-energy microstructures correspond to sequences $y^{(j)}$ with $\\int_\\Omega \\psi(Dy^{(j)}, \\theta)\\,dx \\to 0$. Their macroscopic (weak limit) gradients are characterized by $Dy(x) \\in K(\\theta)^{\\mathrm{qc}}$ a.e., where the *quasiconvexification* of a compact set $K \\subset M^{3\\times 3}_+$ is\r\n$$\r\nK^{\\mathrm{qc}} = \\{A \\in M^{3\\times 3}_+ : \\inf_{\\mathcal{A}_A} I_\\theta(y) = 0\\} = \\{\\bar\\nu : \\nu \\text{ is a homogeneous } W^{1,\\infty} \\text{ gradient Young measure with } \\operatorname{supp}\\nu \\subset K\\},\r\n$$\r\nwith $\\mathcal{A}_A = \\{y \\in W^{1,1}(\\Omega; \\mathbb{R}^3) : y|_{\\partial\\Omega} = Ax\\}$. Comparing with the rank-one convex hull $K^{\\mathrm{rc}}$ and polyconvex hull $K^{\\mathrm{pc}}$ gives\r\n$$\r\nK^{\\mathrm{rc}} \\subset K^{\\mathrm{qc}} \\subset K^{\\mathrm{pc}}.\r\n$$\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nAffine boundary condition $y|_{\\partial\\Omega} = Ax$ on a bounded domain $\\Omega \\subset \\mathbb{R}^3$ (the set $K^{\\mathrm{qc}}$ is independent of $\\Omega$).\r\n\r\n## Target and scope\r\n\r\nCompute $K(\\theta)^{\\mathrm{qc}}$ explicitly for $\\theta \\le \\theta_c$—in particular, for the cubic-to-tetragonal transformation ($N = 3$, $U_1 = \\operatorname{diag}(\\eta_3, \\eta_1, \\eta_1)$ and its permutations), both for $\\theta < \\theta_c$ (three wells) and $\\theta = \\theta_c$ (austenite plus three martensite wells). Determine also whether $K(\\theta)^{\\mathrm{pc}} = K(\\theta)^{\\mathrm{qc}}$ in general.\r\n\r\n## Relation to existing work and open status\r\n\r\nFor $\\theta > \\theta_c$, $K(\\theta)^{\\mathrm{qc}} = K(\\theta)$ (Ball & James 1992). For two rank-one connected wells $K = \\mathrm{SO}(3) U \\cup \\mathrm{SO}(3) V$ (e.g., orthorhombic-to-monoclinic), Ball & James (1992) computed $K^{\\mathrm{qc}}$ explicitly by proving $K^{\\mathrm{pc}} \\subset K^{\\mathrm{rc}}$. For cubic-to-tetragonal at $\\theta < \\theta_c$, Friesecke (cited as personal communication in Ball 2002) announced a computation of $K(\\theta)^{\\mathrm{pc}}$, while equality with $K(\\theta)^{\\mathrm{qc}}$ remained open. Ball & Carstensen (1999) showed that for $\\theta < \\theta_c$, $\\mathbf{1}$ is rank-one connected to $K(\\theta)^{\\mathrm{qc}}$ iff it is rank-one connected to $K(\\theta)^{\\mathrm{pc}}$.\r\n\r\nThe historical account refers to Ball’s 2002 formulation. Later records are selected references; inclusion does not establish the current status of the full problem.\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Original proposer:** John M. Ball (University of Oxford), Problem 16 in *Some Open Problems in Elasticity* (2002), Section 4.2, p. 31.\r\n- **Discovery source:** Direct PDF from the author's Oxford webpage (`JMB 2002 re Marsden 60th.pdf`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. J. M. Ball (2002). *Some Open Problems in Elasticity*. In *Geometry, Mechanics, and Dynamics*, Springer, pp. 3–59. [Author PDF](https://people.maths.ox.ac.uk/ball/Articles%20in%20Conference%20Proceedings%20and%20Books/JMB%202002%20re%20Marsden%2060th.pdf).\r\n2. J. M. Ball and R. D. James (1992). Proposed experimental tests of a theory of fine microstructure, and the two-well problem. *Phil. Trans. Roy. Soc. London A*, 338:389–450.\r\n3. J. M. Ball and C. Carstensen (1999). Compatibility conditions for microstructures and the austenite-martensite transition. *Materials Science & Engineering A*, 273–275:231–236.\r\n4. D. Kinderlehrer and P. Pedregal (1991, 1994). Characterizations of Young measures generated by gradients. *Arch. Rational Mech. Anal.*, 115:329–365; *J. Geom. Anal.*, 4:59–90.\r\n5. S. Müller (1999). Variational methods for microstructure and phase transitions. *Lecture Notes in Math.* 1713, Springer, pp. 85–210.\r\n"
+  },
+  {
     "id": "AI4Solid-0034",
     "title": "Elastic Hertz Chain: Optimal Grading of 19 Beads",
     "field": "Impact mechanics",
@@ -7209,105 +7328,6 @@
     ],
     "body": "# AI4Solid-0026 · Derivation of Continuum Elasticity from Atomistic Models\r\n\r\n## Question\r\n\r\nEstablish the rigorous status of continuum nonlinear elasticity with respect to atomistic models: is it possible to derive continuum elasticity (its stored-energy function, governing equations, function space, and dynamics) from discrete atomistic descriptions?\r\n\r\n## Physical setting and assumptions\r\n\r\nAtomistic descriptions range from full quantum many-body theory to density-functional theory, Thomas–Fermi theory, and empirical interatomic potentials (for crystalline solids and cross-linked polymers). Let $N$ atoms interact in a bounded domain $\\Omega \\subset \\mathbb{R}^3$ (or $\\mathbb{R}^2$), with atomic positions $x_1, \\dots, x_N$ and discrete energy $E_N(x_1, \\dots, x_N)$ scaled appropriately as $N \\to \\infty$ (atomic spacing $\\varepsilon \\to 0$).\r\n\r\n## Mathematical formulation\r\n\r\nTwo main static strategies exist for crystals:\r\n1. **Cauchy–Born ansatz:** Assume atoms lie on a periodic reference lattice deformed smoothly by $y$, and pass to the scaling limit of $E_N$ to obtain a bulk energy\r\n$$\r\nI(y) = \\int_\\Omega W(Dy)\\,dx\r\n$$\r\n(plus possible surface corrections).\r\n2. **True discrete minimizers:** Study the $\\Gamma$-limit or thermodynamic limit of true minimizers (or statistical ensembles) of $E_N$ under prescribed boundary conditions, determining both the limiting functional (which may be a bulk energy or an $\\mathrm{SBV}$ fracture energy) and the appropriate continuum function space.\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nPrescribed macroscopic boundary displacements (e.g., linear data $y(x) = Ax$ on $\\partial\\Omega$), periodic conditions, or finite-temperature statistical ensembles (with or without constraints deterring dislocations).\r\n\r\n## Target and scope\r\n\r\n1. Solve the foundational *crystal problem* (why low-temperature ground states of many atoms are spatially periodic) and develop a statistical mechanics of crystal stability and instabilities.\r\n2. Determine when the Cauchy–Born rule holds or fails for true minimizers of realistic many-body and quantum atomistic models (noting that pair potentials force Cauchy relations $c_{ijkl} = c_{ikjl}$, which fail in real crystals).\r\n3. Deliver both the limiting continuum functional *and* the appropriate function space (critical because of the Lavrentiev phenomenon).\r\n4. Extend atomistic-to-continuum derivations to non-global minimizers, dynamic theories of elasticity, thin structures (films, rods, tubes), and concurrent discrete–continuum coupling methods (e.g., the quasicontinuum method).\r\n\r\nThis problem is related to `AI4Solid-0010` (*Crystallization from Atomistic Energy Minimization*), which focuses specifically on the unconstrained ground-state crystallization conjecture. Problem 15 in Ball (2002) is a broader multiscale research programme encompassing Cauchy–Born, statistical mechanics, fracture/$\\mathrm{SBV}$ limits, dynamics, and quasicontinuum matching.\r\n\r\n## Relation to existing work and open status\r\n\r\nBall (2002) cites Blanc–Le Bris–Lions (2001) (Cauchy–Born limit for two-body and Thomas–Fermi models), Friesecke–Theil (2002, preprint) (validity and failure of Cauchy–Born in a 2D mass-spring lattice), Penrose (2002) (2D rotatable-disk statistical ensemble), Braides–Gelli / Foccardi–Gelli ($\\Gamma$-limits yielding $\\mathrm{SBV}$ fracture functionals), Friesecke–James (2000) (thin films/nanotubes), and Tadmor–Ortiz–Phillips (1996) (quasicontinuum).\r\n\r\nThe historical account refers to Ball’s 2002 formulation. Later records are selected references; inclusion does not establish the current status of the full problem.\r\n\r\n## Related problem\r\n\r\n[AI4Solid-0010 · Crystallization from Atomistic Energy Minimization](../0010/index.html)\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Original proposer:** John M. Ball (University of Oxford), Problem 15 in *Some Open Problems in Elasticity* (2002), Section 4.1, p. 27.\r\n- **Discovery source:** Direct PDF from the author's Oxford webpage (`JMB 2002 re Marsden 60th.pdf`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. J. M. Ball (2002). *Some Open Problems in Elasticity*. In *Geometry, Mechanics, and Dynamics*, Springer, pp. 3–59. [Author PDF](https://people.maths.ox.ac.uk/ball/Articles%20in%20Conference%20Proceedings%20and%20Books/JMB%202002%20re%20Marsden%2060th.pdf).\r\n2. C. Radin (1987). Low temperature and the origin of crystalline symmetry. *Internat. J. Modern Phys. B*, 1:1157–1191.\r\n3. X. Blanc, C. Le Bris, and P.-L. Lions (2001). Convergence de modèles moléculaires vers des modèles de mécanique des milieux continus. *C. R. Acad. Sci. Paris Sér. I Math.*, 332:949–956.\r\n4. G. Friesecke and F. Theil (2002, cited as preprint in Ball 2002). Validity and failure of the Cauchy-Born hypothesis in a 2D mass-spring lattice.\r\n5. G. Friesecke and R. D. James (2000). A scheme for the passage from atomic to continuum theory for thin films, nanotubes and nanorods. *J. Mech. Phys. Solids*, 48:1519–1540.\r\n6. E. B. Tadmor, M. Ortiz, and R. Phillips (1996). Quasicontinuum analysis of defects in solids. *Phil. Mag. A*, 73:1529–1563.\r\n"
-  },
-  {
-    "id": "AI4Solid-0027",
-    "title": "Quasiconvexification of Multi-Well Energy Sets in Martensitic Crystals",
-    "field": "Phase transformations",
-    "category": "Open research",
-    "dimension": "3D",
-    "tags": [
-      "quasiconvex hull",
-      "martensite",
-      "microstructure",
-      "multi-well energy",
-      "Young measures",
-      "Ball P16"
-    ],
-    "summary": "What is the exact quasiconvexification K(θ)ᑫᶜ of the multi-well energy-minimizing gradient set for crystalline phase transformations at θ ≤ the critical temperature?",
-    "origin": "John M. Ball, \"Some Open Problems in Elasticity\" (2002), Problem 16, Section 4.2, p. 31.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:10.723817+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0027",
-    "records": [
-      {
-        "id": "AI4Solid-0027-R005",
-        "problem_id": "AI4Solid-0027",
-        "problem_version": "1.0.0",
-        "published": "2013",
-        "authors": "Michaël Peigney",
-        "title": "On the energy-minimizing strains in martensitic microstructures—Part 1: Geometrically nonlinear theory",
-        "links": {
-          "DOI": "https://doi.org/10.1016/j.jmps.2012.12.009"
-        },
-        "type": "Bounds on energy-minimizing strains",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0027-R001",
-        "problem_id": "AI4Solid-0027",
-        "problem_version": "1.0.0",
-        "published": "2003",
-        "authors": "Georg Dolzmann and Bernd Kirchheim",
-        "title": "Liquid-like behavior of shape memory alloys",
-        "links": {
-          "DOI": "https://doi.org/10.1016/S1631-073X(03)00082-7"
-        },
-        "type": "Related result",
-        "publication": "Published",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T05:43:10.723817+00:00"
-      },
-      {
-        "id": "AI4Solid-0027-R004",
-        "problem_id": "AI4Solid-0027",
-        "problem_version": "1.0.0",
-        "published": "2000",
-        "authors": "Georg Dolzmann, Bernd Kirchheim, Stefan Müller and Vladimír Šverák",
-        "title": "The two-well problem in three dimensions",
-        "links": {
-          "DOI": "https://doi.org/10.1007/PL00013455"
-        },
-        "type": "Two-well problem · 3D",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0027-R003",
-        "problem_id": "AI4Solid-0027",
-        "problem_version": "1.0.0",
-        "published": "1987",
-        "authors": "J. M. Ball and R. D. James",
-        "title": "Fine phase mixtures as minimizers of energy",
-        "links": {
-          "DOI": "https://doi.org/10.1007/BF00281246"
-        },
-        "type": "Original variational theory of martensite",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0027 · Quasiconvexification of Multi-Well Energy Sets in Martensitic Crystals\r\n\r\n## Question\r\n\r\nDetermine the quasiconvexification $K(\\theta)^{\\mathrm{qc}}$ of the energy-minimizing gradient set $K(\\theta)$ for diffusionless crystalline (austenite–martensite) phase transformations for temperatures $\\theta \\le \\theta_c$.\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a single crystal undergoing a diffusionless phase transformation at critical temperature $\\theta_c$, with cubic austenite symmetry group $\\mathcal{S} = P^{24}$ (the 24 rotations mapping a cube into itself). Taking undistorted austenite at $\\theta = \\theta_c$ as reference configuration, normalize the frame-indifferent, $P^{24}$-symmetric Helmholtz free energy $\\psi(A, \\theta)$ so that $\\min_{A \\in M^{3\\times 3}_+} \\psi(A, \\theta) = 0$.\r\n\r\nDefine the zero-energy gradient set $K(\\theta) = \\{A \\in M^{3\\times 3}_+ : \\psi(A, \\theta) = 0\\}$ by (4.1) in Ball (2002):\r\n$$\r\nK(\\theta) = \\begin{cases}\r\n\\alpha(\\theta)\\,\\mathrm{SO}(3), & \\theta > \\theta_c,\\\\\r\n\\mathrm{SO}(3) \\cup \\bigcup_{i=1}^N \\mathrm{SO}(3) U_i(\\theta_c), & \\theta = \\theta_c,\\\\\r\n\\bigcup_{i=1}^N \\mathrm{SO}(3) U_i(\\theta), & \\theta < \\theta_c,\r\n\\end{cases}\r\n$$\r\nwhere $U_i(\\theta) = Q^T U(\\theta) Q$ ($Q \\in P^{24}$) are the $N$ distinct martensitic variants (e.g., $N = 3$ for cubic-to-tetragonal, $N = 6$ for cubic-to-orthorhombic, $N = 12$ for cubic-to-monoclinic).\r\n\r\n## Mathematical formulation\r\n\r\nAssume $\\psi(A, \\theta) \\ge c_0 |A|^p - c_1$ ($c_0 > 0, p > 1$). Zero-energy microstructures correspond to sequences $y^{(j)}$ with $\\int_\\Omega \\psi(Dy^{(j)}, \\theta)\\,dx \\to 0$. Their macroscopic (weak limit) gradients are characterized by $Dy(x) \\in K(\\theta)^{\\mathrm{qc}}$ a.e., where the *quasiconvexification* of a compact set $K \\subset M^{3\\times 3}_+$ is\r\n$$\r\nK^{\\mathrm{qc}} = \\{A \\in M^{3\\times 3}_+ : \\inf_{\\mathcal{A}_A} I_\\theta(y) = 0\\} = \\{\\bar\\nu : \\nu \\text{ is a homogeneous } W^{1,\\infty} \\text{ gradient Young measure with } \\operatorname{supp}\\nu \\subset K\\},\r\n$$\r\nwith $\\mathcal{A}_A = \\{y \\in W^{1,1}(\\Omega; \\mathbb{R}^3) : y|_{\\partial\\Omega} = Ax\\}$. Comparing with the rank-one convex hull $K^{\\mathrm{rc}}$ and polyconvex hull $K^{\\mathrm{pc}}$ gives\r\n$$\r\nK^{\\mathrm{rc}} \\subset K^{\\mathrm{qc}} \\subset K^{\\mathrm{pc}}.\r\n$$\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nAffine boundary condition $y|_{\\partial\\Omega} = Ax$ on a bounded domain $\\Omega \\subset \\mathbb{R}^3$ (the set $K^{\\mathrm{qc}}$ is independent of $\\Omega$).\r\n\r\n## Target and scope\r\n\r\nCompute $K(\\theta)^{\\mathrm{qc}}$ explicitly for $\\theta \\le \\theta_c$—in particular, for the cubic-to-tetragonal transformation ($N = 3$, $U_1 = \\operatorname{diag}(\\eta_3, \\eta_1, \\eta_1)$ and its permutations), both for $\\theta < \\theta_c$ (three wells) and $\\theta = \\theta_c$ (austenite plus three martensite wells). Determine also whether $K(\\theta)^{\\mathrm{pc}} = K(\\theta)^{\\mathrm{qc}}$ in general.\r\n\r\n## Relation to existing work and open status\r\n\r\nFor $\\theta > \\theta_c$, $K(\\theta)^{\\mathrm{qc}} = K(\\theta)$ (Ball & James 1992). For two rank-one connected wells $K = \\mathrm{SO}(3) U \\cup \\mathrm{SO}(3) V$ (e.g., orthorhombic-to-monoclinic), Ball & James (1992) computed $K^{\\mathrm{qc}}$ explicitly by proving $K^{\\mathrm{pc}} \\subset K^{\\mathrm{rc}}$. For cubic-to-tetragonal at $\\theta < \\theta_c$, Friesecke (cited as personal communication in Ball 2002) announced a computation of $K(\\theta)^{\\mathrm{pc}}$, while equality with $K(\\theta)^{\\mathrm{qc}}$ remained open. Ball & Carstensen (1999) showed that for $\\theta < \\theta_c$, $\\mathbf{1}$ is rank-one connected to $K(\\theta)^{\\mathrm{qc}}$ iff it is rank-one connected to $K(\\theta)^{\\mathrm{pc}}$.\r\n\r\nThe historical account refers to Ball’s 2002 formulation. Later records are selected references; inclusion does not establish the current status of the full problem.\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Original proposer:** John M. Ball (University of Oxford), Problem 16 in *Some Open Problems in Elasticity* (2002), Section 4.2, p. 31.\r\n- **Discovery source:** Direct PDF from the author's Oxford webpage (`JMB 2002 re Marsden 60th.pdf`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. J. M. Ball (2002). *Some Open Problems in Elasticity*. In *Geometry, Mechanics, and Dynamics*, Springer, pp. 3–59. [Author PDF](https://people.maths.ox.ac.uk/ball/Articles%20in%20Conference%20Proceedings%20and%20Books/JMB%202002%20re%20Marsden%2060th.pdf).\r\n2. J. M. Ball and R. D. James (1992). Proposed experimental tests of a theory of fine microstructure, and the two-well problem. *Phil. Trans. Roy. Soc. London A*, 338:389–450.\r\n3. J. M. Ball and C. Carstensen (1999). Compatibility conditions for microstructures and the austenite-martensite transition. *Materials Science & Engineering A*, 273–275:231–236.\r\n4. D. Kinderlehrer and P. Pedregal (1991, 1994). Characterizations of Young measures generated by gradients. *Arch. Rational Mech. Anal.*, 115:329–365; *J. Geom. Anal.*, 4:59–90.\r\n5. S. Müller (1999). Variational methods for microstructure and phase transitions. *Lecture Notes in Math.* 1713, Springer, pp. 85–210.\r\n"
   },
   {
     "id": "AI4Solid-0023",
