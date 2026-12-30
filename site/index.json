@@ -1,5 +1,120 @@
 [
   {
+    "id": "AI4Solid-0003",
+    "title": "T-Stress and Path Stability of Pressurized Cracks",
+    "tags": [
+      "fracture mechanics",
+      "plane strain",
+      "Abaqus",
+      "fluid lag"
+    ],
+    "version": "1.0.0",
+    "language": "en",
+    "field": "Fracture mechanics",
+    "category": "Open research",
+    "summary": "Which stress coefficient controls path stability when pressure reaches the moving crack tip?",
+    "origin": "ssong26 via LeanSolid Community · loaded-face debate in Engineering Fracture Mechanics",
+    "dimension": "2D",
+    "n": "0003",
+    "records": [
+      {
+        "id": "AI4Solid-0003-R005",
+        "problem_id": "AI4Solid-0003",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "Which T-stress controls the path stability of a pressurized crack? A comment on the Abaqus T-stress discussion",
+        "links": {
+          "GitHub": "https://github.com/ssong26/Pressurized_Crack_T_Stress"
+        },
+        "type": "Comment · T + p governs path stability (criterion due to Leblond 1999)",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T15:55:47+00:00",
+        "responds_to": "AI4Solid-0003-R002"
+      },
+      {
+        "id": "AI4Solid-0003-R004",
+        "problem_id": "AI4Solid-0003",
+        "problem_version": "1.0.0",
+        "published": "2024",
+        "authors": "H. Zhang, W. Kong, Y. H. Liu and Y. J. Chao",
+        "title": "Modified Williams’ crack tip solution including crack face pressure",
+        "links": {
+          "DOI": "https://doi.org/10.1016/j.engfracmech.2023.109721"
+        },
+        "type": "Pressure field analysis",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T01:29:36.820516+00:00"
+      },
+      {
+        "id": "AI4Solid-0003-R003",
+        "problem_id": "AI4Solid-0003",
+        "problem_version": "1.0.0",
+        "published": "2023",
+        "authors": "J. A. Hurtado and K. Bose",
+        "title": "Comments on Wang and Dempsey’s note",
+        "links": {
+          "DOI": "https://doi.org/10.1016/j.engfracmech.2023.109590"
+        },
+        "type": "Response",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T01:29:36.820516+00:00",
+        "responds_to": "AI4Solid-0003-R002"
+      },
+      {
+        "id": "AI4Solid-0003-R002",
+        "problem_id": "AI4Solid-0003",
+        "problem_version": "1.0.0",
+        "published": "2022",
+        "authors": "X. Wang and J. P. Dempsey",
+        "title": "On the T-stress extraction method used by current version of Abaqus",
+        "links": {
+          "DOI": "https://doi.org/10.1016/j.engfracmech.2022.108881"
+        },
+        "type": "Extraction disputed",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T01:29:36.819521+00:00"
+      },
+      {
+        "id": "AI4Solid-0003-R001",
+        "problem_id": "AI4Solid-0003",
+        "problem_version": "1.0.0",
+        "published": "1980",
+        "authors": "B. Cotterell and J. R. Rice",
+        "title": "Slightly curved or kinked cracks",
+        "links": {
+          "DOI": "https://doi.org/10.1007/BF00012619"
+        },
+        "type": "Traction-free criterion",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T01:29:36.819521+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0003 · T-Stress and Path Stability of Pressurized Cracks\r\n\r\n## Question\r\n\r\nWhen a crack is opened by internal pressure, what quantity plays the role of the T-stress in the Cotterell–Rice criterion for the stability of straight Mode I growth? The question arises from a disagreement over the T-stress reported by Abaqus for cracks with loaded faces. The quantity extracted from the straight-crack stress field and the coefficient governing a perturbation of the crack path both need an explicit definition.\r\n\r\n## Technical statement\r\n\r\nStart with a straight crack in a homogeneous, isotropic, two-dimensional linear elastic solid in plane strain, with symmetric Mode I loading. Let $x$ point along the crack extension, $y$ be normal to the crack, and take tension as positive. Apply a prescribed uniform pressure $p>0$ to both crack faces, with zero shear traction. For the baseline propagation problem, assume the same pressure acts normal to the newly created faces up to the moving tip. Compare this with a case where a fluid lag leaves a finite traction-free segment behind the tip.\r\n\r\nLet $T_{xx}^{(0)}$ denote the constant coefficient of the physical stress $\\sigma_{xx}$ after removing the $K_I$ singular field. With pressure reaching the tip, the in-plane constant stress tensor of the straight-crack field is $\\operatorname{diag}(T_{xx}^{(0)},-p)$. The constant tangential stress in the field shifted by $pI$ is therefore $T_{xx}^{(0)}+p$. For the fully pressurized benchmark, this shift makes the face tractions zero on any orientation, provided the outer boundary data are transformed consistently.\r\n\r\nDerive the first-order change of $K_{II}$ for a small perturbation of the advancing crack path, including the traction on the perturbed faces, and impose local symmetry ($K_{II}=0$) at the advancing tip. Determine whether the sign governing growth or decay of the perturbation is that of $T_{xx}^{(0)}$, $T_{xx}^{(0)}+p$, or a quantity involving additional pressure or geometry terms. State the assumptions under which any single-coefficient criterion applies.\r\n\r\n## Benchmark requirements\r\n\r\nRelate the two reporting conventions to the actual path perturbation problem. A resolution should recover the original Cotterell–Rice result as $p\\to0$, show explicitly what changes if pressure stops short of the advancing tip, and check the prediction in a benchmark where the two reported coefficients have opposite signs. The pressurized edge crack used by Wang and Dempsey provides a starting point for that comparison.\r\n\r\n",
+    "refs": "Adapted from [ssong26’s community submission](https://github.com/AI4Solid/LeanSolid/blob/main/CommunityProblems/t-stress-for-pressurized-cracks.md).\r\n\r\n\r\n\r\n1. B. Cotterell and J. R. Rice (1980). [Slightly curved or kinked cracks](https://doi.org/10.1007/BF00012619). *International Journal of Fracture*, 16, 155–169.\r\n2. X. Wang and J. P. Dempsey (2022). [On the T-stress extraction method used by current version of Abaqus](https://doi.org/10.1016/j.engfracmech.2022.108881). *Engineering Fracture Mechanics*, 276, 108881.\r\n3. J. A. Hurtado and K. Bose (2023). [Comments on Wang and Dempsey’s note](https://doi.org/10.1016/j.engfracmech.2023.109590). *Engineering Fracture Mechanics*, 291, 109590.\r\n4. H. Zhang, W. Kong, Y. H. Liu, and Y. J. Chao (2024). [Modified Williams’ crack tip solution including crack face pressure](https://doi.org/10.1016/j.engfracmech.2023.109721). *Engineering Fracture Mechanics*, article 109721.\r\n5. Dassault Systèmes. [T-stress extraction](https://docs.software.vt.edu/abaqusv2026/English/SIMACAETHERefMap/simathe-c-tstress.htm). *Abaqus 2026 Theory Guide*.\r\n\r\n"
+  },
+  {
     "id": "AI4Solid-0004",
     "title": "Strong Eshelby Conjecture: Two Equal Principal Eigenstresses",
     "version": "1.0.0",
@@ -3053,101 +3168,6 @@
     ],
     "body": "# AI4Solid-0032 · Homogenization of Elasto-Plasticity Driven by Dislocation Motion\r\n\r\n## Question\r\n\r\nFormulate and rigorously justify macroscopic continuum laws for the evolution of continuous dislocation fields—and the resulting elasto-plastic deformation of crystalline solids—by homogenizing from discrete moving dislocation lines.\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a single crystal occupying a bounded Lipschitz domain $\\Omega \\subset \\mathbb{R}^3$. At the microscopic scale, plastic deformation arises from the motion of discrete dislocation lines carrying quantized Burgers vectors $b \\in \\mathcal{B} = \\{\\pm b_1, \\dots, \\pm b_m\\}$. At the macroscopic scale, the displacement gradient splits into elastic and plastic distortions, which in the geometrically linear regime reads\r\n$$\r\n\\nabla u = e + p,\r\n$$\r\nwhere the incompatibility $\\operatorname{curl} p$ encodes the dislocation density (Kröner tensor). Crucially, the classical Kröner tensor alone loses kinetic information needed to pass from discrete lines to continuous fields; Rindler and Bonicatto retain space-time slip trajectories represented as 2D integral/normal currents $S^b$ in $\\mathbb{R}^{1+3}$.\r\n\r\n## Mathematical formulation\r\n\r\nIn the geometrically linear, rate-independent single-crystal benchmark of Rindler and Bonicatto (OWR 37/2024), the geometrically necessary distortion $\\beta$ solves\r\n$$\r\n-\\operatorname{div}(\\mathbb{E}\\beta) = 0 \\text{ in } \\Omega, \\qquad \\operatorname{curl}\\beta = -\\operatorname{curl} p \\text{ in } \\Omega, \\qquad n^T \\mathbb{E}\\beta = 0 \\text{ on } \\partial\\Omega,\r\n$$\r\nleaving the free deformation $\\operatorname{fr}[\\nabla u - p] := \\nabla u - p - \\beta$. The total energy functional is\r\n$$\r\nE\\bigl(t, u, p, (T^b)_b\\bigr) = \\frac{1}{2}\\int_\\Omega |\\operatorname{fr}[\\nabla u - p]|_{\\mathbb{E}}^2\\,dx + \\frac{1}{2}\\sum_{b \\in \\mathcal{B}} M_{\\psi_b}(T^b) - \\int_\\Omega f(t)\\cdot u\\,dx,\r\n$$\r\ncoupled with the plastic flow formula $p_S(t) = p_0 + \\frac{1}{2}\\sum_{b\\in\\mathcal{B}} b \\otimes \\star p_*(S^b \\llcorner (0,t)\\times\\mathbb{R}^3)$ preserving $\\operatorname{curl} p(t) = \\alpha(t) = \\frac{1}{2}\\sum_{b\\in\\mathcal{B}} b \\otimes S^b(t)$.\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nMixed displacement–traction boundary conditions with time-dependent body/surface forcing $f(t)$; plastic distortion $p(t)$ is a bounded Radon measure whose curl is also a Radon measure, and dislocation trajectories are space-time integral/normal currents of bounded variation (no “Flat Mountain” jump singularities).\r\n\r\n## Target and scope\r\n\r\nExtend the rigorous discrete-to-field homogenization beyond the prototypical geometrically linear, rate-independent, single-crystal setting to encompass:\r\n- Finite (large-strain) multiplicative elasto-plasticity ($F = F_e F_p$);\r\n- Rate-dependent dislocation mobility laws, cross-slip, and dislocation reactions/nucleation;\r\n- Polycrystalline aggregates and work-hardening evolution laws (linking directly to [AI4Solid-0008](../0008/index.html)).\r\n\r\n## Relation to existing work and open status\r\n\r\nRindler and Bonicatto (OWR 37/2024, pp. 2151–2154) prove existence of Mielke–Theil energetic solutions to the limit continuum dislocation-field model in the small-strain, rate-independent single-crystal regime using space-time currents. Broader finite-strain and rate-dependent homogenization remains open.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** *Oberwolfach Report No. 37/2024* (*Calculus of Variations*, 11–16 August 2024), pp. 2151–2154. [DOI: 10.4171/OWR/2024/37](https://doi.org/10.4171/OWR/2024/37) (surveyed `2026-12-29`, UTC `2026-12-29T05:06:00+00:00`).\r\n- **Speaker / authors:** Filip Rindler (joint work with Paolo Bonicatto).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. F. Rindler (joint with P. Bonicatto) (2024). On the homogenization problem for elasto-plasticity driven by dislocation motion. *Oberwolfach Reports*, 37/2024, pp. 2151–2154. [DOI: 10.4171/OWR/2024/37](https://doi.org/10.4171/OWR/2024/37).\r\n2. P. Bonicatto, G. Del Nin, and F. Rindler (2022). Transport of currents and geometric Rademacher-type theorems. [arXiv:2207.03922](https://arxiv.org/abs/2207.03922).\r\n3. F. Rindler (2021/2023). Energetic solutions to rate-independent large-strain elasto-plastic evolutions driven by discrete dislocation flow. [arXiv:2109.14416](https://arxiv.org/abs/2109.14416).\r\n"
-  },
-  {
-    "id": "AI4Solid-0003",
-    "title": "T-Stress and Path Stability of Pressurized Cracks",
-    "tags": [
-      "fracture mechanics",
-      "plane strain",
-      "Abaqus",
-      "fluid lag"
-    ],
-    "version": "1.0.0",
-    "language": "en",
-    "field": "Fracture mechanics",
-    "category": "Open research",
-    "summary": "Which stress coefficient controls path stability when pressure reaches the moving crack tip?",
-    "origin": "ssong26 via LeanSolid Community · loaded-face debate in Engineering Fracture Mechanics",
-    "dimension": "2D",
-    "n": "0003",
-    "records": [
-      {
-        "id": "AI4Solid-0003-R004",
-        "problem_id": "AI4Solid-0003",
-        "problem_version": "1.0.0",
-        "published": "2024",
-        "authors": "H. Zhang, W. Kong, Y. H. Liu and Y. J. Chao",
-        "title": "Modified Williams’ crack tip solution including crack face pressure",
-        "links": {
-          "DOI": "https://doi.org/10.1016/j.engfracmech.2023.109721"
-        },
-        "type": "Pressure field analysis",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T01:29:36.820516+00:00"
-      },
-      {
-        "id": "AI4Solid-0003-R003",
-        "problem_id": "AI4Solid-0003",
-        "problem_version": "1.0.0",
-        "published": "2023",
-        "authors": "J. A. Hurtado and K. Bose",
-        "title": "Comments on Wang and Dempsey’s note",
-        "links": {
-          "DOI": "https://doi.org/10.1016/j.engfracmech.2023.109590"
-        },
-        "type": "Response",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T01:29:36.820516+00:00",
-        "responds_to": "AI4Solid-0003-R002"
-      },
-      {
-        "id": "AI4Solid-0003-R002",
-        "problem_id": "AI4Solid-0003",
-        "problem_version": "1.0.0",
-        "published": "2022",
-        "authors": "X. Wang and J. P. Dempsey",
-        "title": "On the T-stress extraction method used by current version of Abaqus",
-        "links": {
-          "DOI": "https://doi.org/10.1016/j.engfracmech.2022.108881"
-        },
-        "type": "Extraction disputed",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T01:29:36.819521+00:00"
-      },
-      {
-        "id": "AI4Solid-0003-R001",
-        "problem_id": "AI4Solid-0003",
-        "problem_version": "1.0.0",
-        "published": "1980",
-        "authors": "B. Cotterell and J. R. Rice",
-        "title": "Slightly curved or kinked cracks",
-        "links": {
-          "DOI": "https://doi.org/10.1007/BF00012619"
-        },
-        "type": "Traction-free criterion",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T01:29:36.819521+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0003 · T-Stress and Path Stability of Pressurized Cracks\r\n\r\n## Question\r\n\r\nWhen a crack is opened by internal pressure, what quantity plays the role of the T-stress in the Cotterell–Rice criterion for the stability of straight Mode I growth? The question arises from a disagreement over the T-stress reported by Abaqus for cracks with loaded faces. The quantity extracted from the straight-crack stress field and the coefficient governing a perturbation of the crack path both need an explicit definition.\r\n\r\n## Technical statement\r\n\r\nStart with a straight crack in a homogeneous, isotropic, two-dimensional linear elastic solid in plane strain, with symmetric Mode I loading. Let $x$ point along the crack extension, $y$ be normal to the crack, and take tension as positive. Apply a prescribed uniform pressure $p>0$ to both crack faces, with zero shear traction. For the baseline propagation problem, assume the same pressure acts normal to the newly created faces up to the moving tip. Compare this with a case where a fluid lag leaves a finite traction-free segment behind the tip.\r\n\r\nLet $T_{xx}^{(0)}$ denote the constant coefficient of the physical stress $\\sigma_{xx}$ after removing the $K_I$ singular field. With pressure reaching the tip, the in-plane constant stress tensor of the straight-crack field is $\\operatorname{diag}(T_{xx}^{(0)},-p)$. The constant tangential stress in the field shifted by $pI$ is therefore $T_{xx}^{(0)}+p$. For the fully pressurized benchmark, this shift makes the face tractions zero on any orientation, provided the outer boundary data are transformed consistently.\r\n\r\nDerive the first-order change of $K_{II}$ for a small perturbation of the advancing crack path, including the traction on the perturbed faces, and impose local symmetry ($K_{II}=0$) at the advancing tip. Determine whether the sign governing growth or decay of the perturbation is that of $T_{xx}^{(0)}$, $T_{xx}^{(0)}+p$, or a quantity involving additional pressure or geometry terms. State the assumptions under which any single-coefficient criterion applies.\r\n\r\n## Benchmark requirements\r\n\r\nRelate the two reporting conventions to the actual path perturbation problem. A resolution should recover the original Cotterell–Rice result as $p\\to0$, show explicitly what changes if pressure stops short of the advancing tip, and check the prediction in a benchmark where the two reported coefficients have opposite signs. The pressurized edge crack used by Wang and Dempsey provides a starting point for that comparison.\r\n\r\n",
-    "refs": "Adapted from [ssong26’s community submission](https://github.com/AI4Solid/LeanSolid/blob/main/CommunityProblems/t-stress-for-pressurized-cracks.md).\r\n\r\n\r\n\r\n1. B. Cotterell and J. R. Rice (1980). [Slightly curved or kinked cracks](https://doi.org/10.1007/BF00012619). *International Journal of Fracture*, 16, 155–169.\r\n2. X. Wang and J. P. Dempsey (2022). [On the T-stress extraction method used by current version of Abaqus](https://doi.org/10.1016/j.engfracmech.2022.108881). *Engineering Fracture Mechanics*, 276, 108881.\r\n3. J. A. Hurtado and K. Bose (2023). [Comments on Wang and Dempsey’s note](https://doi.org/10.1016/j.engfracmech.2023.109590). *Engineering Fracture Mechanics*, 291, 109590.\r\n4. H. Zhang, W. Kong, Y. H. Liu, and Y. J. Chao (2024). [Modified Williams’ crack tip solution including crack face pressure](https://doi.org/10.1016/j.engfracmech.2023.109721). *Engineering Fracture Mechanics*, article 109721.\r\n5. Dassault Systèmes. [T-stress extraction](https://docs.software.vt.edu/abaqusv2026/English/SIMACAETHERefMap/simathe-c-tstress.htm). *Abaqus 2026 Theory Guide*.\r\n\r\n"
   },
   {
     "id": "AI4Solid-0028",

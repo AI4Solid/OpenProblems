@@ -1,0 +1,20 @@
+{
+  "id": "AI4Solid-0003-R005",
+  "problem_id": "AI4Solid-0003",
+  "problem_version": "1.0.0",
+  "published": "2026-12-30",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "Which T-stress controls the path stability of a pressurized crack? A comment on the Abaqus T-stress discussion",
+  "links": {
+    "GitHub": "https://github.com/ssong26/Pressurized_Crack_T_Stress"
+  },
+  "type": "Comment · T + p governs path stability (criterion due to Leblond 1999)",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T15:55:47+00:00",
+  "responds_to": "AI4Solid-0003-R002"
+}
