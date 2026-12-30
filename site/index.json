@@ -844,7 +844,7 @@
         "links": {
           "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25799122",
           "GitHub · v1.0.0": "https://github.com/ssong26/Crumpled_Sheet_Energy/tree/v1.0.0",
-          "Physics Commons #15448 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448"
+          "Physics Commons #15448 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448"
         },
         "type": "Proposed negative answer · under review",
         "publication": "Preprint",
@@ -855,8 +855,8 @@
         "submitted_by": null,
         "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15448",
         "registered": "2026-12-30T18:06:00+00:00",
-        "source_status": "needs-review",
-        "source_status_scope": "Physics Commons issue label at registration, not peer review",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label, AI-checked, 2026-12-30, not peer review; scope: two-dimensional plate energy, self-intersection allowed; the maintainers compared the Lean statement with the problem, and the automatic build of the repository passed",
         "source_submitter": "ssong26"
       },
       {
