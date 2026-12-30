@@ -1,0 +1,21 @@
+{
+  "id": "AI4Solid-0007-R004",
+  "problem_id": "AI4Solid-0007",
+  "problem_version": "1.0.0",
+  "published": "2026-12-30",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "A family of isotropic quasiconvex functions on 2×2 matrices that are not polyconvex",
+  "links": {
+    "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25773131",
+    "GitHub · v1.0.0": "https://github.com/ssong26/S_delta_Quasiconvexity/tree/v1.0.0"
+  },
+  "type": "Quasiconvex examples · does not decide the question",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Lean 4 · quasiconvexity theorem (author-reported)",
+  "evidence": "https://doi.org/10.5281/zenodo.25773131",
+  "method": "Curated",
+  "submitted_by": null,
+  "registered": "2026-12-30T01:47:24+00:00"
+}

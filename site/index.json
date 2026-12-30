@@ -1,5 +1,112 @@
 [
   {
+    "id": "AI4Solid-0007",
+    "title": "Morrey’s Conjecture in Two by Two Matrices",
+    "field": "Calculus of variations",
+    "category": "Conjecture",
+    "dimension": "2D",
+    "tags": [
+      "二维 Morrey",
+      "rank-one convexity",
+      "quasiconvexity",
+      "harmonic analysis",
+      "complex analysis",
+      "2×2",
+      "incompressible",
+      "SL(2)",
+      "不可压缩",
+      "isotropic"
+    ],
+    "summary": "Does rank-one convexity imply quasiconvexity for every continuous real-valued integrand on two by two matrices?",
+    "origin": "AI4Solid formulation of the planar Morrey problem.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T02:16:17.035714+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0007",
+    "records": [
+      {
+        "id": "AI4Solid-0007-R004",
+        "problem_id": "AI4Solid-0007",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "A family of isotropic quasiconvex functions on 2×2 matrices that are not polyconvex",
+        "links": {
+          "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25773131",
+          "GitHub · v1.0.0": "https://github.com/ssong26/S_delta_Quasiconvexity/tree/v1.0.0"
+        },
+        "type": "Quasiconvex examples · does not decide the question",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Lean 4 · quasiconvexity theorem (author-reported)",
+        "evidence": "https://doi.org/10.5281/zenodo.25773131",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T01:47:24+00:00"
+      },
+      {
+        "id": "AI4Solid-0007-R002",
+        "problem_id": "AI4Solid-0007",
+        "problem_version": "1.0.0",
+        "authors": "Florian Gammer",
+        "title": "Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem",
+        "published": "2026-11-25",
+        "links": {
+          "arXiv": "https://arxiv.org/abs/2611.35338"
+        },
+        "type": "Polynomial reduction",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T02:16:17.037709+00:00"
+      },
+      {
+        "id": "AI4Solid-0007-R003",
+        "problem_id": "AI4Solid-0007",
+        "problem_version": "1.0.0",
+        "authors": "Ionel-Dumitrel Ghiba, Robert J. Martin and Patrizio Neff",
+        "title": "Rank-one convexity implies polyconvexity in isotropic planar incompressible elasticity",
+        "published": "2018",
+        "links": {
+          "Journal": "https://www.sciencedirect.com/science/article/pii/S0021782418300886",
+          "arXiv": "https://arxiv.org/abs/1609.01339"
+        },
+        "type": "Positive result · isotropic SL(2)",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T02:33:34.257870+00:00"
+      },
+      {
+        "id": "AI4Solid-0007-R001",
+        "problem_id": "AI4Solid-0007",
+        "problem_version": "1.0.0",
+        "authors": "Terence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin",
+        "title": "Two-by-two upper triangular matrices and Morrey’s conjecture",
+        "published": "2017-08-25",
+        "links": {
+          "arXiv": "https://arxiv.org/abs/1708.07849"
+        },
+        "type": "Restricted supports",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T02:16:17.037709+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0007 · Morrey’s Conjecture in Two by Two Matrices\r\n\r\n## Question\r\n\r\nDoes rank-one convexity imply quasiconvexity for every continuous real-valued integrand on two by two matrices?\r\n\r\n## Precise implication\r\n\r\nLet $f:\\mathbb R^{2\\times 2}\\to\\mathbb R$ be continuous. Suppose that for every $A$ and all $a,b\\in\\mathbb R^2$ the function $t\\mapsto f(A+t\\,a\\otimes b)$ is convex. For $Q=(0,1)^2$, prove or disprove\r\n$$\r\nf(A)\\le \\int_Q f(A+\\nabla\\varphi(x))\\,dx\r\n\\quad \\text{for all }\\varphi\\in C_c^\\infty(Q;\\mathbb R^2).\r\n$$\r\n\r\n## What would decide it?\r\n\r\nA negative answer requires both a proof of convexity along every rank-one line and a strict violation for an admissible test field. In elasticity this separates tests by simple layers from arbitrary compatible gradient fluctuations. The statement allows all real matrices, without a determinant constraint.\r\n\r\n## Scope of the records\r\n\r\nHarris, Kirchheim and Lin treat restricted supports of gradient Young measures. Gammer reports a reduction to a polynomial subclass. Neither entry supplies a general planar verdict. [Cassese’s rectangular examples](https://arxiv.org/abs/2608.03488) include a two by three construction, outside the dimensions fixed here.\r\n\r\n## A positive result for incompressible isotropic elasticity\r\n\r\nGhiba, Martin and Neff (Theorem 3.2) consider $W:SL(2)\\to\\mathbb R$ with $W(RFS)=W(F)$ for every pair of proper planar rotations. Rank-one convexity is tested only on segments lying in $SL(2)$. Under these assumptions,\r\n$$\r\n\\text{rank-one convexity}\\Longrightarrow\\text{polyconvexity}\r\n\\Longrightarrow\\text{quasiconvexity}.\r\n$$\r\nThe last implication applies to determinant-preserving tests, equivalently using the extension by $+\\infty$ off $SL(2)$. Both the domain and the symmetry assumptions matter. This does not settle the unrestricted two by two problem. Compare the [three-dimensional isotropic counterexamples](../0013/index.html).\r\n",
+    "refs": "AI4Solid formulation of the planar Morrey problem.\r\n\r\n[C. B. Morrey Jr., Quasi-convexity and the lower semicontinuity of multiple integrals (1952)](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p05-p.pdf). Background for the variational condition.\r\n\r\nTerence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin (2017). [Two-by-two upper triangular matrices and Morrey’s conjecture](https://arxiv.org/abs/1708.07849).\r\n\r\nFlorian Gammer (2026). [Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem](https://arxiv.org/abs/2611.35338).\r\n\r\n[I.-D. Ghiba, R. J. Martin and P. Neff, Theorem 3.2](https://arxiv.org/abs/1609.01339) (preprint 2016, journal 2018).\r\n"
+  },
+  {
     "id": "AI4Solid-0042",
     "title": "A Three-Dimensional Signorini–Coulomb Step at Arbitrary Friction",
     "field": "Contact mechanics",
@@ -2435,92 +2542,6 @@
     ],
     "body": "# AI4Solid-0036 · Predictive Variable-Amplitude Fatigue Crack Growth Under Periodic Overloads and Underloads\r\n\r\n## Question\r\n\r\n**Benchmark synopsis.** The linked source specifies the complete data and assessment rules.\r\n\r\nDevelop a physically grounded fatigue crack growth law—calibrated exclusively from baseline constant-amplitude data and monotonic/cyclic material properties—that quantitatively predicts crack propagation life and $a(N)$ curves in thin metallic sheets subjected to variable-amplitude spectra containing periodic tensile overloads and compressive underloads, without refitting parameters to the test spectrum.\r\n\r\n## Physical setting and assumptions\r\n\r\nConsider a center-cracked tension `M(T)` thin-sheet metallic specimen of width $W$, thickness $B$, and initial half-crack length $a_0$, characterized by yield strength $R_{p0.2}$, ultimate tensile strength $R_m$, and apparent fracture toughness. Under cyclic mode-I loading, crack-tip plasticity leaves a wake of residual plastic deformation that induces crack closure, while periodic tensile overloads retard subsequent growth and compressive underloads partially erase that retardation.\r\n\r\n## Mathematical formulation\r\n\r\nThe crack-growth rate per cycle $\\frac{da}{dN}$ is governed by a history-dependent evolution equation depending on the current half-crack length $a$, remote stress range $\\Delta S_i = S_{\\max,i} - S_{\\min,i}$, stress ratio $R_i = S_{\\min,i}/S_{\\max,i}$, geometry factor $Y(a/W)$, and internal state variables encoding the plastic-wake / residual-stress / crack-opening history (e.g., effective stress-intensity range $\\Delta K_{\\mathrm{eff}} = K_{\\max} - K_{\\mathrm{op}}$):\r\n$$\r\n\\frac{da}{dN} = F\\bigl(\\Delta K_{\\mathrm{eff}}(a, \\text{history}),\\, K_{\\max},\\, \\text{material parameters}\\bigr).\r\n$$\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nFar-field cyclic uniaxial tension–compression load history specified across both constant-amplitude baseline tests and mixed overload/underload spectra (`FCG-OLUL-3` benchmark). Model parameters are frozen prior to evaluating out-of-sample spectra.\r\n\r\n## Target and scope\r\n\r\nAchieve accurate blind predictions of fatigue crack growth trajectories $a(N)$ and cycles-to-failure across periodic overload and overload–underload sequences simultaneously, capturing both overload-induced retardation and underload-induced acceleration without ad hoc spectrum-dependent tuning.\r\n\r\nUse blocks of 2,500 baseline cycles followed by one spike, with the overload-only and overload–underload cases kept distinct. The source fixes 70 specimens and the scoring protocol. This is a synopsis, not a substitute for those inputs. [Issue 860](https://github.com/OpenRSI-Foundation/physics-commons/issues/860) carries the source label **not-accepted**. Its title states the submitter’s claim only.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90017** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90017), referencing classical NASA crack-closure reports (Elber/Newman) and modern fatigue literature (e.g., *Int. J. Fatigue* 2026, `doi.org/10.1016/j.ijfatigue.2026.109583`).\r\n\r\n[Full source statement · PC-90017](https://openrsi.foundation/openrsi-physics/commons/p/PC-090017/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90017](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90017) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [NASA NTRS 20040110410](https://ntrs.nasa.gov/citations/20040110410)\r\n2. [doi.org/10.1520/JAI19027](https://doi.org/10.1520/JAI19027)\r\n3. [doi.org/10.1115/1.3425362](https://doi.org/10.1115/1.3425362)\r\n4. [doi.org/10.1016/j.ijfatigue.2026.109583](https://doi.org/10.1016/j.ijfatigue.2026.109583)\r\n"
-  },
-  {
-    "id": "AI4Solid-0007",
-    "title": "Morrey’s Conjecture in Two by Two Matrices",
-    "field": "Calculus of variations",
-    "category": "Conjecture",
-    "dimension": "2D",
-    "tags": [
-      "二维 Morrey",
-      "rank-one convexity",
-      "quasiconvexity",
-      "harmonic analysis",
-      "complex analysis",
-      "2×2",
-      "incompressible",
-      "SL(2)",
-      "不可压缩",
-      "isotropic"
-    ],
-    "summary": "Does rank-one convexity imply quasiconvexity for every continuous real-valued integrand on two by two matrices?",
-    "origin": "AI4Solid formulation of the planar Morrey problem.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T02:16:17.035714+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0007",
-    "records": [
-      {
-        "id": "AI4Solid-0007-R002",
-        "problem_id": "AI4Solid-0007",
-        "problem_version": "1.0.0",
-        "authors": "Florian Gammer",
-        "title": "Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem",
-        "published": "2026-11-25",
-        "links": {
-          "arXiv": "https://arxiv.org/abs/2611.35338"
-        },
-        "type": "Polynomial reduction",
-        "publication": "Preprint",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T02:16:17.037709+00:00"
-      },
-      {
-        "id": "AI4Solid-0007-R003",
-        "problem_id": "AI4Solid-0007",
-        "problem_version": "1.0.0",
-        "authors": "Ionel-Dumitrel Ghiba, Robert J. Martin and Patrizio Neff",
-        "title": "Rank-one convexity implies polyconvexity in isotropic planar incompressible elasticity",
-        "published": "2018",
-        "links": {
-          "Journal": "https://www.sciencedirect.com/science/article/pii/S0021782418300886",
-          "arXiv": "https://arxiv.org/abs/1609.01339"
-        },
-        "type": "Positive result · isotropic SL(2)",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T02:33:34.257870+00:00"
-      },
-      {
-        "id": "AI4Solid-0007-R001",
-        "problem_id": "AI4Solid-0007",
-        "problem_version": "1.0.0",
-        "authors": "Terence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin",
-        "title": "Two-by-two upper triangular matrices and Morrey’s conjecture",
-        "published": "2017-08-25",
-        "links": {
-          "arXiv": "https://arxiv.org/abs/1708.07849"
-        },
-        "type": "Restricted supports",
-        "publication": "Preprint",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T02:16:17.037709+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0007 · Morrey’s Conjecture in Two by Two Matrices\r\n\r\n## Question\r\n\r\nDoes rank-one convexity imply quasiconvexity for every continuous real-valued integrand on two by two matrices?\r\n\r\n## Precise implication\r\n\r\nLet $f:\\mathbb R^{2\\times 2}\\to\\mathbb R$ be continuous. Suppose that for every $A$ and all $a,b\\in\\mathbb R^2$ the function $t\\mapsto f(A+t\\,a\\otimes b)$ is convex. For $Q=(0,1)^2$, prove or disprove\r\n$$\r\nf(A)\\le \\int_Q f(A+\\nabla\\varphi(x))\\,dx\r\n\\quad \\text{for all }\\varphi\\in C_c^\\infty(Q;\\mathbb R^2).\r\n$$\r\n\r\n## What would decide it?\r\n\r\nA negative answer requires both a proof of convexity along every rank-one line and a strict violation for an admissible test field. In elasticity this separates tests by simple layers from arbitrary compatible gradient fluctuations. The statement allows all real matrices, without a determinant constraint.\r\n\r\n## Scope of the records\r\n\r\nHarris, Kirchheim and Lin treat restricted supports of gradient Young measures. Gammer reports a reduction to a polynomial subclass. Neither entry supplies a general planar verdict. [Cassese’s rectangular examples](https://arxiv.org/abs/2608.03488) include a two by three construction, outside the dimensions fixed here.\r\n\r\n## A positive result for incompressible isotropic elasticity\r\n\r\nGhiba, Martin and Neff (Theorem 3.2) consider $W:SL(2)\\to\\mathbb R$ with $W(RFS)=W(F)$ for every pair of proper planar rotations. Rank-one convexity is tested only on segments lying in $SL(2)$. Under these assumptions,\r\n$$\r\n\\text{rank-one convexity}\\Longrightarrow\\text{polyconvexity}\r\n\\Longrightarrow\\text{quasiconvexity}.\r\n$$\r\nThe last implication applies to determinant-preserving tests, equivalently using the extension by $+\\infty$ off $SL(2)$. Both the domain and the symmetry assumptions matter. This does not settle the unrestricted two by two problem. Compare the [three-dimensional isotropic counterexamples](../0013/index.html).\r\n",
-    "refs": "AI4Solid formulation of the planar Morrey problem.\r\n\r\n[C. B. Morrey Jr., Quasi-convexity and the lower semicontinuity of multiple integrals (1952)](https://msp.org/pjm/1952/2-1/pjm-v2-n1-p05-p.pdf). Background for the variational condition.\r\n\r\nTerence L. J. Harris, Bernd Kirchheim and Chun-Chi Lin (2017). [Two-by-two upper triangular matrices and Morrey’s conjecture](https://arxiv.org/abs/1708.07849).\r\n\r\nFlorian Gammer (2026). [Sum-of-squares rank-one convexity: a semidefinite approach to Morrey’s problem](https://arxiv.org/abs/2611.35338).\r\n\r\n[I.-D. Ghiba, R. J. Martin and P. Neff, Theorem 3.2](https://arxiv.org/abs/1609.01339) (preprint 2016, journal 2018).\r\n"
   },
   {
     "id": "AI4Solid-0002",
