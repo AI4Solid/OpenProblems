@@ -8,7 +8,7 @@
   "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: estimates in the open range",
   "links": {
     "GitHub · v1.0.0": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
-    "Physics Commons #15357 · submitted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357"
+    "Physics Commons #15357 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357"
   },
   "type": "Partial result",
   "publication": "Preprint",
@@ -19,7 +19,7 @@
   "submitted_by": null,
   "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357",
   "registered": "2026-12-30T15:01:30+00:00",
-  "source_status": "submitted",
-  "source_status_scope": "Physics Commons issue without a decision at registration, not peer review",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label, AI-checked, 2026-12-30, not peer review",
   "source_submitter": "ssong26"
 }
