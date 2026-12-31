@@ -7,15 +7,16 @@
   "orcid": "0000-0002-4362-2657",
   "title": "Energy scaling of smooth non-Euclidean plates: upper bounds, and a metric without a power law",
   "links": {
-    "GitHub · v1.0.0": "https://github.com/ssong26/NonEuclidean_Plates/tree/v1.0.0",
-    "Paper (PDF) · v1.0.0": "https://github.com/ssong26/NonEuclidean_Plates/blob/v1.0.0/paper/nonEuclidean_plates.pdf"
+    "GitHub · v1.0.1": "https://github.com/ssong26/NonEuclidean_Plates/tree/v1.0.1",
+    "Paper (PDF) · v1.0.1": "https://github.com/ssong26/NonEuclidean_Plates/blob/v1.0.1/paper/nonEuclidean_plates.pdf"
   },
   "type": "Partial result · upper bounds for all smooth metrics, and one metric whose energy is not comparable to any power of h; sharp order and immersion criterion remain open",
   "publication": "Preprint",
   "peer_review": "Not peer-reviewed",
   "formal_verification": "Not reported",
-  "evidence": "https://github.com/ssong26/NonEuclidean_Plates/tree/v1.0.0",
+  "evidence": "https://github.com/ssong26/NonEuclidean_Plates/tree/v1.0.1",
   "method": "Curated",
   "submitted_by": null,
-  "registered": "2026-12-30T23:58:17+00:00"
+  "registered": "2026-12-30T23:58:17+00:00",
+  "updated": "2026-12-31T05:41:15+00:00"
 }
