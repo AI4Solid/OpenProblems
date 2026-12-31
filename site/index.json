@@ -1519,6 +1519,136 @@
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90989](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90989) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2609.10605](https://arxiv.org/abs/2609.10605)\r\n2. [arXiv:1812.05045](https://arxiv.org/abs/1812.05045)\r\n3. [arXiv:1005.3668](https://arxiv.org/abs/1005.3668)\r\n"
   },
   {
+    "id": "AI4Solid-0056",
+    "title": "Maximum Shear Modulus at Minimum Bulk Modulus",
+    "field": "Homogenization & composites",
+    "category": "Open research",
+    "dimension": "3D",
+    "tags": [
+      "homogenization",
+      "G-closure",
+      "Hashin-Shtrikman bounds",
+      "effective moduli",
+      "linear elasticity",
+      "physics-commons",
+      "PC-91062"
+    ],
+    "summary": "What is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?",
+    "origin": "Adapted from Physics Commons · PC-91062. Source decisions refer to submissions only.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:25.020592+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0056",
+    "records": [
+      {
+        "id": "AI4Solid-0056-R005",
+        "problem_id": "AI4Solid-0056",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "Bounds on the largest shear modulus of isotropic two-phase composites with minimal bulk modulus",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Extremal_Shear_Modulus/tree/v1.0.0",
+          "Physics Commons #15557 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15557"
+        },
+        "type": "Partial result · 1.4016272 ≤ M ≤ 1.4026026; a sharper upper bound, 1.4025836, is due to u9lyfish (see #15557); the exact value remains open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Extremal_Shear_Modulus/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15557",
+        "registered": "2026-12-31T00:03:00+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0056-R001",
+        "problem_id": "AI4Solid-0056",
+        "problem_version": "1.0.0",
+        "published": "2026-12-29",
+        "authors": "Yue Ma",
+        "title": "Orthogonal-axis iteration at the minimum bulk modulus",
+        "links": {
+          "Physics Commons #12553 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12553"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12553",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "yuema137"
+      },
+      {
+        "id": "AI4Solid-0056-R004",
+        "problem_id": "AI4Solid-0056",
+        "problem_version": "1.0.0",
+        "published": "2026",
+        "authors": "Christian Kern",
+        "title": "Limits to the Elastic Moduli of Three-Dimensional Composites",
+        "links": {
+          "arXiv": "https://arxiv.org/abs/2612.35862"
+        },
+        "type": "Limits on 3D composite moduli",
+        "publication": "Preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0056-R002",
+        "problem_id": "AI4Solid-0056",
+        "problem_version": "1.0.0",
+        "published": "2021",
+        "authors": "Graeme W. Milton",
+        "title": "Some open problems in the theory of composites",
+        "links": {
+          "DOI": "https://doi.org/10.1098/rsta.2020.0115",
+          "arXiv": "https://arxiv.org/abs/2008.03394"
+        },
+        "type": "Other",
+        "publication": "Published",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T05:43:25.020592+00:00"
+      },
+      {
+        "id": "AI4Solid-0056-R003",
+        "problem_id": "AI4Solid-0056",
+        "problem_version": "1.0.0",
+        "published": "1988",
+        "authors": "J. G. Berryman and G. W. Milton",
+        "title": "Microgeometry of random composites and porous media",
+        "links": {
+          "DOI": "https://doi.org/10.1088/0022-3727/21/1/013"
+        },
+        "type": "Bounds coupling bulk and shear moduli",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0056 · Maximum Shear Modulus at Minimum Bulk Modulus\r\n\r\n## Question\r\n\r\nWhat is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?\r\n\r\n## Mathematical formulation and target\r\n\r\nIn three dimensions mix $(K,\\mu)=(1,1)$ and $(2,2)$ equally by volume. Use $E:C E=K(\\operatorname{tr}E)^2+2\\mu|\\operatorname{dev}E|^2$ for symmetric strain. On each periodic cell define the effective quadratic form by minimizing the cell average of $(E+e(v)):C(x)(E+e(v))$ over periodic $H^1$ vector fields with $e(v)=\\operatorname{sym}\\nabla v$.\r\n\r\nTake the closure over all cells and geometries. Require only the limiting effective tensor to be isotropic. At $K_*=24/17$ establish a sharp upper bound on $\\mu_*$ and exhibit a realization or sequence approaching it.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91062** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062), citing `arXiv:2008.03394`, `arXiv:2611.29402v3`, `arXiv:2612.35862v1`, and `doi.org/10.1088/0022-3727/21/1/013`.\r\n\r\n[Full source statement · PC-91062](https://openrsi.foundation/openrsi-physics/commons/p/PC-091062/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n\n## Related problem\n\nThis is a special case of [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html).\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91062](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\r\n2. [arXiv:2611.29402](https://arxiv.org/abs/2611.29402)\r\n3. [arXiv:2612.35862](https://arxiv.org/abs/2612.35862)\r\n4. [doi.org/10.1088/0022-3727/21/1/013](https://doi.org/10.1088/0022-3727/21/1/013)\r\n"
+  },
+  {
     "id": "AI4Solid-0014",
     "title": "Critical Strain for Creasing of a Neo-Hookean Half-Plane",
     "field": "Material instability",
@@ -2687,111 +2817,6 @@
     ],
     "body": "# AI4Solid-0055 · Outer-Scale Uniqueness for Near-Optimal Radial Pad Loads\r\n\r\n## Question\r\n\r\nDo all near-optimal contact loads have the same rescaled outer distribution?\r\n\r\n## Mathematical formulation and target\r\n\r\nRepresent an axisymmetric pad load of unit total mass by a probability law $P$ of radius in $[0,R]$. At unit spin and translation speed $s$, average the sliding speed over angle:\r\n$$\r\nA(s,r)=\\frac1{2\\pi}\\int_0^{2\\pi}\\sqrt{s^2+r^2-2sr\\cos\\theta}\\,d\\theta,\\quad\r\nE(P)=\\sup_{s\\ge0}\\left|\\frac{\\int A(s,r)\\,dP(r)}{\\sqrt{1+s^2}}-1\\right|.\r\n$$\r\nWrite $E_R$ for its minimum. If $E(P_R)-E_R=o(R^{-3})$, must $R^3\\int\\psi(r/R)\\,dP_R(r)$ converge to a family-independent value for every continuous test on $[0,1]$ vanishing near zero? This concerns outer-scale asymptotics, not uniqueness of a finite-radius optimizer.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91043** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91043), citing `arXiv:physics/0210024`, `arXiv:2612.26550`, `doi.org/10.1016/0043-1648(91)90104-3`, and `arXiv:2308.01123`.\r\n\r\n[Full source statement · PC-91043](https://openrsi.foundation/openrsi-physics/commons/p/PC-091043/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91043](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91043) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:physics/0210024](https://arxiv.org/abs/physics/0210024)\r\n2. [arXiv:2612.26550](https://arxiv.org/abs/2612.26550)\r\n3. [doi.org/10.1016/0043-1648(91)90104-3](https://doi.org/10.1016/0043-1648(91)90104-3)\r\n4. [arXiv:2308.01123](https://arxiv.org/abs/2308.01123)\r\n"
-  },
-  {
-    "id": "AI4Solid-0056",
-    "title": "Maximum Shear Modulus at Minimum Bulk Modulus",
-    "field": "Homogenization & composites",
-    "category": "Open research",
-    "dimension": "3D",
-    "tags": [
-      "homogenization",
-      "G-closure",
-      "Hashin-Shtrikman bounds",
-      "effective moduli",
-      "linear elasticity",
-      "physics-commons",
-      "PC-91062"
-    ],
-    "summary": "What is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?",
-    "origin": "Adapted from Physics Commons · PC-91062. Source decisions refer to submissions only.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:25.020592+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0056",
-    "records": [
-      {
-        "id": "AI4Solid-0056-R001",
-        "problem_id": "AI4Solid-0056",
-        "problem_version": "1.0.0",
-        "published": "2026-12-29",
-        "authors": "Yue Ma",
-        "title": "Orthogonal-axis iteration at the minimum bulk modulus",
-        "links": {
-          "Physics Commons #12553 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12553"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12553",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "yuema137"
-      },
-      {
-        "id": "AI4Solid-0056-R004",
-        "problem_id": "AI4Solid-0056",
-        "problem_version": "1.0.0",
-        "published": "2026",
-        "authors": "Christian Kern",
-        "title": "Limits to the Elastic Moduli of Three-Dimensional Composites",
-        "links": {
-          "arXiv": "https://arxiv.org/abs/2612.35862"
-        },
-        "type": "Limits on 3D composite moduli",
-        "publication": "Preprint",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0056-R002",
-        "problem_id": "AI4Solid-0056",
-        "problem_version": "1.0.0",
-        "published": "2021",
-        "authors": "Graeme W. Milton",
-        "title": "Some open problems in the theory of composites",
-        "links": {
-          "DOI": "https://doi.org/10.1098/rsta.2020.0115",
-          "arXiv": "https://arxiv.org/abs/2008.03394"
-        },
-        "type": "Other",
-        "publication": "Published",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T05:43:25.020592+00:00"
-      },
-      {
-        "id": "AI4Solid-0056-R003",
-        "problem_id": "AI4Solid-0056",
-        "problem_version": "1.0.0",
-        "published": "1988",
-        "authors": "J. G. Berryman and G. W. Milton",
-        "title": "Microgeometry of random composites and porous media",
-        "links": {
-          "DOI": "https://doi.org/10.1088/0022-3727/21/1/013"
-        },
-        "type": "Bounds coupling bulk and shear moduli",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0056 · Maximum Shear Modulus at Minimum Bulk Modulus\r\n\r\n## Question\r\n\r\nWhat is the largest isotropic shear modulus at effective bulk modulus 24/17 for a half-and-half mixture?\r\n\r\n## Mathematical formulation and target\r\n\r\nIn three dimensions mix $(K,\\mu)=(1,1)$ and $(2,2)$ equally by volume. Use $E:C E=K(\\operatorname{tr}E)^2+2\\mu|\\operatorname{dev}E|^2$ for symmetric strain. On each periodic cell define the effective quadratic form by minimizing the cell average of $(E+e(v)):C(x)(E+e(v))$ over periodic $H^1$ vector fields with $e(v)=\\operatorname{sym}\\nabla v$.\r\n\r\nTake the closure over all cells and geometries. Require only the limiting effective tensor to be isotropic. At $K_*=24/17$ establish a sharp upper bound on $\\mu_*$ and exhibit a realization or sequence approaching it.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91062** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062), citing `arXiv:2008.03394`, `arXiv:2611.29402v3`, `arXiv:2612.35862v1`, and `doi.org/10.1088/0022-3727/21/1/013`.\r\n\r\n[Full source statement · PC-91062](https://openrsi.foundation/openrsi-physics/commons/p/PC-091062/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n\n## Related problem\n\nThis is a special case of [AI4Solid-0060 · Bulk and Shear Moduli of Isotropic Two-Phase Composites](../0060/index.html).\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91062](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91062) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2008.03394](https://arxiv.org/abs/2008.03394)\r\n2. [arXiv:2611.29402](https://arxiv.org/abs/2611.29402)\r\n3. [arXiv:2612.35862](https://arxiv.org/abs/2612.35862)\r\n4. [doi.org/10.1088/0022-3727/21/1/013](https://doi.org/10.1088/0022-3727/21/1/013)\r\n"
   },
   {
     "id": "AI4Solid-0057",

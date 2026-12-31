@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0056-R005",
+  "problem_id": "AI4Solid-0056",
+  "problem_version": "1.0.0",
+  "published": "2026-12-30",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "Bounds on the largest shear modulus of isotropic two-phase composites with minimal bulk modulus",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Extremal_Shear_Modulus/tree/v1.0.0",
+    "Physics Commons #15557 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15557"
+  },
+  "type": "Partial result · 1.4016272 ≤ M ≤ 1.4026026; a sharper upper bound, 1.4025836, is due to u9lyfish (see #15557); the exact value remains open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Extremal_Shear_Modulus/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15557",
+  "registered": "2026-12-31T00:03:00+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-30, not peer review",
+  "source_submitter": "ssong26"
+}
