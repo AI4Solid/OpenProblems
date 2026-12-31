@@ -154,6 +154,99 @@
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90966](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90966) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2302.08173](https://arxiv.org/abs/2302.08173)\r\n2. [arXiv:1908.10529](https://arxiv.org/abs/1908.10529)\r\n3. [arXiv:math/0012051](https://arxiv.org/abs/math/0012051)\r\n4. [arXiv:2612.37837](https://arxiv.org/abs/2612.37837)\r\n"
   },
   {
+    "id": "AI4Solid-0058",
+    "title": "Surface Folding in Two and Three Dimensions",
+    "field": "Nonlinear elasticity",
+    "category": "Open research",
+    "dimension": "3D",
+    "tags": [
+      "creasing",
+      "surface instability",
+      "neo-Hookean",
+      "3D folding",
+      "incompressible elasticity",
+      "physics-commons",
+      "PC-91087"
+    ],
+    "summary": "Can three-dimensional folding improve the normalized instability threshold of a neo-Hookean free surface?",
+    "origin": "Adapted from Physics Commons · PC-91087. Source decisions refer to submissions only.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:25.020592+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0058",
+    "records": [
+      {
+        "id": "AI4Solid-0058-R003",
+        "problem_id": "AI4Solid-0058",
+        "problem_version": "1.0.0",
+        "published": "2026-12-31",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "A finite-length crease and a lower bound for the three-dimensional folding constant of a compressed neo-Hookean half-space",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Finite_Length_Crease/tree/v1.0.0",
+          "Physics Commons #16080 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16080"
+        },
+        "type": "Partial result · A₃ > 0.1816 (computer-assisted); A₃ > A₂ if near-critical planar creases have small strain far away; whether A₃ = A₂ remains open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Finite_Length_Crease/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16080",
+        "registered": "2026-12-31T15:02:00+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-31, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0058-R001",
+        "problem_id": "AI4Solid-0058",
+        "problem_version": "1.0.0",
+        "published": "2026-12-29",
+        "authors": "Yue Ma",
+        "title": "A frequency-independent obstruction to three-dimensional crease gains",
+        "links": {
+          "Physics Commons #13021 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13021"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13021",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "yuema137"
+      },
+      {
+        "id": "AI4Solid-0058-R002",
+        "problem_id": "AI4Solid-0058",
+        "problem_version": "1.0.0",
+        "published": "2018",
+        "authors": "Pasquale Ciarletta",
+        "title": "Matched asymptotic solution for crease nucleation in soft solids",
+        "links": {
+          "DOI": "https://doi.org/10.1038/s41467-018-02979-6"
+        },
+        "type": "Asymptotic crease analysis",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0058 · Surface Folding in Two and Three Dimensions\r\n\r\n## Question\r\n\r\nCan three-dimensional folding improve the normalized instability threshold of a neo-Hookean free surface?\r\n\r\n## Mathematical formulation and target\r\n\r\nFor $d=2,3$ use $H_d=\\{x_d<0\\}$ and a smooth injective map $\\psi=x+u$ on its closure, smooth across the boundary, with compactly supported displacement and $\\det D\\psi=1$. Exclude the identity. Put\r\n$$\r\nA_d=\\sup_{\\psi}\\frac{-\\int_{H_d}(|\\nabla u_d|^2+2\\partial_d u_d)\\,dx}{\\sum_{i<d}\\int_{H_d}|\\nabla u_i|^2\\,dx}.\r\n$$\r\nApply tangential stretch $\\lambda$ in each surface direction and normal stretch $\\lambda^{1-d}$ after this map. With no surface energy, expansion of the squared Frobenius norm and integration of the tangential derivatives show that a negative energy difference is attainable exactly when $\\lambda^{2d}<A_d$.\r\n\r\nDecide whether $A_3=A_2$ or there is a strict gap. The critical stretches have different powers, so comparing them directly changes the question. See AI4Solid-0014 for the planar branch.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91087** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91087), citing Zenodo deposit `doi.org/10.5281/zenodo.25632411`, `physics-commons` issue #1698, and `github.com/ssong26/Crease_Bounds`.\r\n\r\n[Full source statement · PC-91087](https://openrsi.foundation/openrsi-physics/commons/p/PC-091087/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n\r\n## Related problem\r\n\r\n[AI4Solid-0014 · Critical Strain for Creasing of a Neo-Hookean Half-Plane](../0014/index.html)\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91087](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91087) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [doi.org/10.5281/zenodo.25632411](https://doi.org/10.5281/zenodo.25632411)\r\n2. [Physics Commons Issue #1698](https://github.com/OpenRSI-Foundation/physics-commons/issues/1698)\r\n3. [GitHub · ssong26/Crease_Bounds](https://github.com/ssong26/Crease_Bounds)\r\n"
+  },
+  {
     "id": "AI4Solid-0064",
     "title": "Bulk and Shear Moduli of Isotropic Polycrystals in Three Dimensions",
     "field": "Homogenization & composites",
@@ -3175,74 +3268,6 @@
     ],
     "body": "# AI4Solid-0057 · Mean-Stress Compatibility of a Sliding Hookean Knot\r\n\r\n## Question\r\n\r\nCan one oscillation mode on a nontrivial sliding knot satisfy the second-order mean equation?\r\n\r\n## Mathematical formulation and target\r\n\r\nSeek a periodic analytic embedded nontrivial knot $C$ of period $L>0$, $|C'|=\\nu>1$. Set $T=C'/\\nu$, $\\Pi=I-TT^\\top$ and $c=\\sqrt{1-1/\\nu}$. For some $\\omega>0$ seek a nonzero periodic complex $C^2$ vector $V$ and a constant real vector $D$ with $p=T\\cdot V'$ and\r\n$$\r\n-\\omega^2 V+2ic\\omega V'=\\nu^{-1}(Tp)',\\qquad\r\n\\Pi\\operatorname{Re}(\\overline p V')=\\Pi D .\r\n$$\r\nAll identities hold pointwise. The target is compatibility for the harmonic with sliding coordinate $s+ct$, without requiring a nonlinear periodic solution.\r\n\r\n## Source and scope\r\n\r\n\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91069](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91069) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2611.23582](https://arxiv.org/abs/2611.23582)\r\n2. [doi.org/10.1115/1.2897094](https://doi.org/10.1115/1.2897094)\r\n3. [doi.org/10.1007/bf00915277](https://doi.org/10.1007/bf00915277)\r\n"
-  },
-  {
-    "id": "AI4Solid-0058",
-    "title": "Surface Folding in Two and Three Dimensions",
-    "field": "Nonlinear elasticity",
-    "category": "Open research",
-    "dimension": "3D",
-    "tags": [
-      "creasing",
-      "surface instability",
-      "neo-Hookean",
-      "3D folding",
-      "incompressible elasticity",
-      "physics-commons",
-      "PC-91087"
-    ],
-    "summary": "Can three-dimensional folding improve the normalized instability threshold of a neo-Hookean free surface?",
-    "origin": "Adapted from Physics Commons · PC-91087. Source decisions refer to submissions only.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:25.020592+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0058",
-    "records": [
-      {
-        "id": "AI4Solid-0058-R001",
-        "problem_id": "AI4Solid-0058",
-        "problem_version": "1.0.0",
-        "published": "2026-12-29",
-        "authors": "Yue Ma",
-        "title": "A frequency-independent obstruction to three-dimensional crease gains",
-        "links": {
-          "Physics Commons #13021 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13021"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13021",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "yuema137"
-      },
-      {
-        "id": "AI4Solid-0058-R002",
-        "problem_id": "AI4Solid-0058",
-        "problem_version": "1.0.0",
-        "published": "2018",
-        "authors": "Pasquale Ciarletta",
-        "title": "Matched asymptotic solution for crease nucleation in soft solids",
-        "links": {
-          "DOI": "https://doi.org/10.1038/s41467-018-02979-6"
-        },
-        "type": "Asymptotic crease analysis",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0058 · Surface Folding in Two and Three Dimensions\r\n\r\n## Question\r\n\r\nCan three-dimensional folding improve the normalized instability threshold of a neo-Hookean free surface?\r\n\r\n## Mathematical formulation and target\r\n\r\nFor $d=2,3$ use $H_d=\\{x_d<0\\}$ and a smooth injective map $\\psi=x+u$ on its closure, smooth across the boundary, with compactly supported displacement and $\\det D\\psi=1$. Exclude the identity. Put\r\n$$\r\nA_d=\\sup_{\\psi}\\frac{-\\int_{H_d}(|\\nabla u_d|^2+2\\partial_d u_d)\\,dx}{\\sum_{i<d}\\int_{H_d}|\\nabla u_i|^2\\,dx}.\r\n$$\r\nApply tangential stretch $\\lambda$ in each surface direction and normal stretch $\\lambda^{1-d}$ after this map. With no surface energy, expansion of the squared Frobenius norm and integration of the tangential derivatives show that a negative energy difference is attainable exactly when $\\lambda^{2d}<A_d$.\r\n\r\nDecide whether $A_3=A_2$ or there is a strict gap. The critical stretches have different powers, so comparing them directly changes the question. See AI4Solid-0014 for the planar branch.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-91087** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91087), citing Zenodo deposit `doi.org/10.5281/zenodo.25632411`, `physics-commons` issue #1698, and `github.com/ssong26/Crease_Bounds`.\r\n\r\n[Full source statement · PC-91087](https://openrsi.foundation/openrsi-physics/commons/p/PC-091087/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n\r\n## Related problem\r\n\r\n[AI4Solid-0014 · Critical Strain for Creasing of a Neo-Hookean Half-Plane](../0014/index.html)\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-91087](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91087) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [doi.org/10.5281/zenodo.25632411](https://doi.org/10.5281/zenodo.25632411)\r\n2. [Physics Commons Issue #1698](https://github.com/OpenRSI-Foundation/physics-commons/issues/1698)\r\n3. [GitHub · ssong26/Crease_Bounds](https://github.com/ssong26/Crease_Bounds)\r\n"
   },
   {
     "id": "AI4Solid-0059",

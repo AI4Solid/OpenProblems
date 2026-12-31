@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0058-R003",
+  "problem_id": "AI4Solid-0058",
+  "problem_version": "1.0.0",
+  "published": "2026-12-31",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "A finite-length crease and a lower bound for the three-dimensional folding constant of a compressed neo-Hookean half-space",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Finite_Length_Crease/tree/v1.0.0",
+    "Physics Commons #16080 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16080"
+  },
+  "type": "Partial result · A₃ > 0.1816 (computer-assisted); A₃ > A₂ if near-critical planar creases have small strain far away; whether A₃ = A₂ remains open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Finite_Length_Crease/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16080",
+  "registered": "2026-12-31T15:02:00+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-31, not peer review",
+  "source_submitter": "ssong26"
+}
