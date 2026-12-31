@@ -875,7 +875,8 @@
         "title": "A family of isotropic quasiconvex functions on 2×2 matrices that are not polyconvex",
         "links": {
           "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25773131",
-          "GitHub · v1.0.0": "https://github.com/ssong26/S_delta_Quasiconvexity/tree/v1.0.0"
+          "GitHub · v1.0.0": "https://github.com/ssong26/S_delta_Quasiconvexity/tree/v1.0.0",
+          "Physics Commons #16542 · accepted (AI-checked)": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16542"
         },
         "type": "Quasiconvex examples · does not decide the question",
         "publication": "Preprint",
@@ -884,7 +885,11 @@
         "evidence": "https://doi.org/10.5281/zenodo.25773131",
         "method": "Curated",
         "submitted_by": null,
-        "registered": "2026-12-30T01:47:24+00:00"
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16542",
+        "registered": "2026-12-30T01:47:24+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label, partial result for PC-10310, AI-checked, 2026-12-31, not peer review",
+        "source_submitter": "ssong26"
       },
       {
         "id": "AI4Solid-0007-R005",
@@ -896,7 +901,8 @@
         "title": "Rank-one convex planar energies with a volumetric–isochoric split: polyconvexity and quasiconvexity",
         "links": {
           "Zenodo · v1.0.0": "https://doi.org/10.5281/zenodo.25809010",
-          "GitHub · v1.0.0": "https://github.com/ssong26/Planar_Split_Energy/tree/v1.0.0"
+          "GitHub · v1.0.0": "https://github.com/ssong26/Planar_Split_Energy/tree/v1.0.0",
+          "Physics Commons #16571 · accepted (AI-checked)": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16571"
         },
         "type": "Positive result for special classes · does not decide the question",
         "publication": "Preprint",
@@ -905,7 +911,11 @@
         "evidence": "https://doi.org/10.5281/zenodo.25809010",
         "method": "Curated",
         "submitted_by": null,
-        "registered": "2026-12-30T21:07:35+00:00"
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16571",
+        "registered": "2026-12-30T21:07:35+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label, partial result for PC-10310, AI-checked, 2026-12-31, not peer review",
+        "source_submitter": "ssong26"
       },
       {
         "id": "AI4Solid-0007-R002",
