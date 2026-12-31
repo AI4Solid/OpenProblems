@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0064-R009",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "2026-12-31",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "The exact largest shear modulus of isotropic polycrystals for some uniaxial crystals",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Uniaxial_Polycrystal_Largest_Shear/tree/v1.0.0",
+    "Physics Commons #16052 · under review": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16052"
+  },
+  "type": "Partial result · exact largest shear modulus, over all bulk moduli, for some uniaxial crystals; general crystals remain open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Uniaxial_Polycrystal_Largest_Shear/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16052",
+  "registered": "2026-12-31T12:37:43+00:00",
+  "source_submitter": "ssong26"
+}

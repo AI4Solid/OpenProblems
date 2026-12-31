@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0064-R007",
+  "problem_id": "AI4Solid-0064",
+  "problem_version": "1.0.0",
+  "published": "2026-12-31",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "Lower bounds for the shear modulus of isotropic polycrystals of a cubic crystal",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Cubic_Polycrystal_Shear/tree/v1.0.0",
+    "Physics Commons #15694 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15694"
+  },
+  "type": "Partial result · explicit two-sided bounds for the least shear modulus of cubic crystals; the exact least value remains open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Cubic_Polycrystal_Shear/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15694",
+  "registered": "2026-12-31T12:37:43+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-31, not peer review",
+  "source_submitter": "ssong26"
+}
