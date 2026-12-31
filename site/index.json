@@ -1,5 +1,159 @@
 [
   {
+    "id": "AI4Solid-0050",
+    "title": "Six-Frequency Identifiability of Two-Layer Love Waves",
+    "field": "Inverse problems",
+    "category": "Open research",
+    "dimension": "2D",
+    "tags": [
+      "Love waves",
+      "elastic wave inversion",
+      "seismology",
+      "layered half-space",
+      "uniqueness",
+      "physics-commons",
+      "PC-90966"
+    ],
+    "summary": "Can distinct two-layer profiles have identical fundamental Love-wave speeds at six distinct positive frequencies?",
+    "origin": "Adapted from Physics Commons · PC-90966. Source decisions refer to submissions only.",
+    "version": "1.0.0",
+    "language": "en",
+    "registered": "2026-12-29T05:43:25.020592+00:00",
+    "method": "Curated",
+    "submitted_by": null,
+    "n": "0050",
+    "records": [
+      {
+        "id": "AI4Solid-0050-R006",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2026-12-31",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "At most five coincidences of the fundamental Love-wave speeds of nearby two-layer profiles in an explicit parameter region",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Love_Wave_Coincidences/tree/v1.0.0",
+          "Physics Commons #16047": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16047"
+        },
+        "type": "Partial result · at most five coincidences for nearby profiles in an explicit parameter region (computer-assisted); distant pairs remain open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Love_Wave_Coincidences/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16047",
+        "registered": "2026-12-31T12:45:00+00:00",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0050-R005",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Zequn Xie",
+        "title": "Result on “Can two distinct two-layer seismic profiles have the same fundamental Love-wave speeds at six frequencies?” (submission #15360)",
+        "links": {
+          "Physics Commons #15360 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15360",
+          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-15360/"
+        },
+        "type": "Physics Commons contribution · local bound of five coincidences",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15360",
+        "registered": "2026-12-30T21:36:03+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "zqxie77"
+      },
+      {
+        "id": "AI4Solid-0050-R002",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2026-12-29",
+        "authors": "Yue Ma",
+        "title": "Explicit worst-case sampling bounds for two-layer fundamental Love waves",
+        "links": {
+          "Physics Commons #12469 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12469"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12469",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "yuema137"
+      },
+      {
+        "id": "AI4Solid-0050-R001",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2026-12-26",
+        "authors": "Xinglang Zhang, Zhiqing Cui",
+        "title": "Single-crossing criterion, two-frequency recovery and five coincidences at fixed lower thickness",
+        "links": {
+          "Physics Commons #9680 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9680"
+        },
+        "type": "Physics Commons contribution",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9680",
+        "registered": "2026-12-29T05:43:25.020592+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label at audit, not peer review",
+        "source_submitter": "DelicateNorman"
+      },
+      {
+        "id": "AI4Solid-0050-R004",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2024",
+        "authors": "Maarten V. de Hoop, Josselin Garnier, Alexei Iantchenko and Julien Ricaud",
+        "title": "Inverse problem for Love waves in a layered, elastic half-space",
+        "links": {
+          "DOI": "https://doi.org/10.1088/1361-6420/ad2781"
+        },
+        "type": "Inverse problem · layered half-space",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0050-R003",
+        "problem_id": "AI4Solid-0050",
+        "problem_version": "1.0.0",
+        "published": "2020",
+        "authors": "Maarten V. de Hoop, Alexei Iantchenko, Robert D. van der Hilst and Jian Zhai",
+        "title": "Semiclassical inverse spectral problem for seismic surface waves in isotropic media: part I. Love waves",
+        "links": {
+          "DOI": "https://doi.org/10.1088/1361-6420/ab8446"
+        },
+        "type": "Semiclassical recovery · Love waves",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0050 · Six-Frequency Identifiability of Two-Layer Love Waves\r\n\r\n## Question\r\n\r\nCan distinct two-layer profiles have identical fundamental Love-wave speeds at six distinct positive frequencies?\r\n\r\n## Mathematical formulation and target\r\n\r\nAt unit density specify shear moduli $0<a<b<1$ in successive layers of thickness $h,l>0$, above a half-space of modulus one. Thus $m(z)$ takes values $a,b,1$ and the corresponding speeds are their square roots. For each $\\omega>0$ select the wavenumber $k>0$ admitting a strictly positive square-integrable solution of\r\n$$\r\n-(mv')'+k^2mv=\\omega^2v,\\qquad v'(0)=0.\r\n$$\r\nMatch $v$ and $mv'$ across both interfaces. Determine whether two different quadruples can yield exactly the same $\\omega/k$ at six distinct finite frequencies chosen with the profiles. Tangencies count once. Use neither group speeds nor overtones.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90966** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90966), citing `arXiv:2302.08173`, `arXiv:1908.10529`, `arXiv:math/0012051`, and `arXiv:2612.37837`.\r\n\r\n[Full source statement · PC-90966](https://openrsi.foundation/openrsi-physics/commons/p/PC-090966/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
+    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90966](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90966) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2302.08173](https://arxiv.org/abs/2302.08173)\r\n2. [arXiv:1908.10529](https://arxiv.org/abs/1908.10529)\r\n3. [arXiv:math/0012051](https://arxiv.org/abs/math/0012051)\r\n4. [arXiv:2612.37837](https://arxiv.org/abs/2612.37837)\r\n"
+  },
+  {
     "id": "AI4Solid-0064",
     "title": "Bulk and Shear Moduli of Isotropic Polycrystals in Three Dimensions",
     "field": "Homogenization & composites",
@@ -1462,137 +1616,6 @@
     ],
     "body": "# AI4Solid-0047 · The $h⁵⁄³$ Lower Bound for Crumpling a Thin Elastic Disk in a Small Ball\r\n\r\n## Question\r\n\r\nProve that any deformation confining a thin elastic unit disk $B_1 \\subset \\mathbb{R}^2$ of thickness $h \\ll 1$ inside a three-dimensional ball of sufficiently small fixed radius $R$ requires elastic energy at least $c\\,h^{5/3}$ for a constant $c = c(R) > 0$ independent of $h$.\r\n\r\n## Physical setting and assumptions\r\n\r\nWhen a thin sheet (such as a piece of paper) is crumpled into a rigid spherical cavity smaller than its own radius, it resists stretching far more strongly than bending. Consequently, elastic energy localizes into networks of nearly isometric facets separated by sharp stretching ridges and point-like developable cones ($d$-cones). The famous Witten–Lobkovsky ridge scaling predicts an energy per ridge scaling as $h^{5/3}$, matching the upper bound obtained from origami-like folded constructions (Conti & Maggi 2008).\r\n\r\n## Mathematical formulation\r\n\r\nIn the geometrically exact Kirchhoff–membrane model for a map $u : B_1 \\to \\mathbb{R}^3$ in $W^{2,2}(B_1; \\mathbb{R}^3)$ (with thickness $h > 0$), consider the normalized energy\r\n$$\r\nE_h(u) = \\int_{B_1} \\Bigl(\\operatorname{dist}^2(\\nabla u,\\, O(2,3)) + h^2 |\\nabla^2 u|^2\\Bigr)\\,dx,\r\n$$\r\nsubject to the confinement constraint $|u(x)| \\le R$ for all $x \\in B_1$ (for $0<R\\le R_0$ with some $R_0\\in(0,1/2]$ independent of $h$).\r\n\r\n## Boundary conditions and admissible solutions\r\n\r\nAdmissible maps $u \\in W^{2,2}(B_1; \\mathbb{R}^3)$ satisfying the pointwise ball-confinement constraint $u(B_1) \\subset \\overline{B_R(0)} \\subset \\mathbb{R}^3$, with no additional boundary clamping required.\r\n\r\n## Target and scope\r\n\r\nProve the sharp lower bound\r\n$$\r\n\\inf_{u \\in W^{2,2}(B_1;\\mathbb{R}^3),\\; u(B_1)\\subset \\overline{B_R(0)}} E_h(u) \\;\\ge\\; c(R)\\,h^{5/3}\r\n$$\r\nfor every $0<h\\le1$, closing the scaling gap between the known $h^{5/3}$ upper bound and weaker known lower bounds in the confinement problem of Conti and Maggi (2008).\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90690** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690), citing `arXiv:2612.37296v1`, `arXiv:2612.00263v2`, `arXiv:2405.10097v2`, and `arXiv:2611.27844v1`.\r\n\r\n[Full source statement · PC-90690](https://openrsi.foundation/openrsi-physics/commons/p/PC-090690/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
     "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90690](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90690) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2612.37296](https://arxiv.org/abs/2612.37296)\r\n2. [arXiv:2612.00263](https://arxiv.org/abs/2612.00263)\r\n3. [arXiv:2405.10097](https://arxiv.org/abs/2405.10097)\r\n4. [arXiv:2611.27844](https://arxiv.org/abs/2611.27844)\r\n"
-  },
-  {
-    "id": "AI4Solid-0050",
-    "title": "Six-Frequency Identifiability of Two-Layer Love Waves",
-    "field": "Inverse problems",
-    "category": "Open research",
-    "dimension": "2D",
-    "tags": [
-      "Love waves",
-      "elastic wave inversion",
-      "seismology",
-      "layered half-space",
-      "uniqueness",
-      "physics-commons",
-      "PC-90966"
-    ],
-    "summary": "Can distinct two-layer profiles have identical fundamental Love-wave speeds at six distinct positive frequencies?",
-    "origin": "Adapted from Physics Commons · PC-90966. Source decisions refer to submissions only.",
-    "version": "1.0.0",
-    "language": "en",
-    "registered": "2026-12-29T05:43:25.020592+00:00",
-    "method": "Curated",
-    "submitted_by": null,
-    "n": "0050",
-    "records": [
-      {
-        "id": "AI4Solid-0050-R005",
-        "problem_id": "AI4Solid-0050",
-        "problem_version": "1.0.0",
-        "published": "2026-12-30",
-        "authors": "Zequn Xie",
-        "title": "Result on “Can two distinct two-layer seismic profiles have the same fundamental Love-wave speeds at six frequencies?” (submission #15360)",
-        "links": {
-          "Physics Commons #15360 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15360",
-          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-15360/"
-        },
-        "type": "Physics Commons contribution · local bound of five coincidences",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15360",
-        "registered": "2026-12-30T21:36:03+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "zqxie77"
-      },
-      {
-        "id": "AI4Solid-0050-R002",
-        "problem_id": "AI4Solid-0050",
-        "problem_version": "1.0.0",
-        "published": "2026-12-29",
-        "authors": "Yue Ma",
-        "title": "Explicit worst-case sampling bounds for two-layer fundamental Love waves",
-        "links": {
-          "Physics Commons #12469 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12469"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12469",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "yuema137"
-      },
-      {
-        "id": "AI4Solid-0050-R001",
-        "problem_id": "AI4Solid-0050",
-        "problem_version": "1.0.0",
-        "published": "2026-12-26",
-        "authors": "Xinglang Zhang, Zhiqing Cui",
-        "title": "Single-crossing criterion, two-frequency recovery and five coincidences at fixed lower thickness",
-        "links": {
-          "Physics Commons #9680 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9680"
-        },
-        "type": "Physics Commons contribution",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9680",
-        "registered": "2026-12-29T05:43:25.020592+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons issue label at audit, not peer review",
-        "source_submitter": "DelicateNorman"
-      },
-      {
-        "id": "AI4Solid-0050-R004",
-        "problem_id": "AI4Solid-0050",
-        "problem_version": "1.0.0",
-        "published": "2024",
-        "authors": "Maarten V. de Hoop, Josselin Garnier, Alexei Iantchenko and Julien Ricaud",
-        "title": "Inverse problem for Love waves in a layered, elastic half-space",
-        "links": {
-          "DOI": "https://doi.org/10.1088/1361-6420/ad2781"
-        },
-        "type": "Inverse problem · layered half-space",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0050-R003",
-        "problem_id": "AI4Solid-0050",
-        "problem_version": "1.0.0",
-        "published": "2020",
-        "authors": "Maarten V. de Hoop, Alexei Iantchenko, Robert D. van der Hilst and Jian Zhai",
-        "title": "Semiclassical inverse spectral problem for seismic surface waves in isotropic media: part I. Love waves",
-        "links": {
-          "DOI": "https://doi.org/10.1088/1361-6420/ab8446"
-        },
-        "type": "Semiclassical recovery · Love waves",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0050 · Six-Frequency Identifiability of Two-Layer Love Waves\r\n\r\n## Question\r\n\r\nCan distinct two-layer profiles have identical fundamental Love-wave speeds at six distinct positive frequencies?\r\n\r\n## Mathematical formulation and target\r\n\r\nAt unit density specify shear moduli $0<a<b<1$ in successive layers of thickness $h,l>0$, above a half-space of modulus one. Thus $m(z)$ takes values $a,b,1$ and the corresponding speeds are their square roots. For each $\\omega>0$ select the wavenumber $k>0$ admitting a strictly positive square-integrable solution of\r\n$$\r\n-(mv')'+k^2mv=\\omega^2v,\\qquad v'(0)=0.\r\n$$\r\nMatch $v$ and $mv'$ across both interfaces. Determine whether two different quadruples can yield exactly the same $\\omega/k$ at six distinct finite frequencies chosen with the profiles. Tangencies count once. Use neither group speeds nor overtones.\r\n\r\n## Source and scope\r\n\r\nIndexed as **PC-90966** (listed open in the 2026-12-27 index) in [Physics Commons](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90966), citing `arXiv:2302.08173`, `arXiv:1908.10529`, `arXiv:math/0012051`, and `arXiv:2612.37837`.\r\n\r\n[Full source statement · PC-90966](https://openrsi.foundation/openrsi-physics/commons/p/PC-090966/). This is an independent formulation. Consult the source for the precise benchmark and admissibility requirements. Contributor names follow the linked submissions; platform decisions are not independent proof checks.\r\n",
-    "refs": "## Origin and attribution\r\n\r\n- **Discovery source:** [Physics Commons · PC-90966](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90966) (`https://github.com/OpenRSI-Foundation/physics-commons`, surveyed `2026-12-28`, UTC `2026-12-29T04:53:00+00:00`).\r\n- **Formulation:** AI4Solid.\r\n\r\n## References\r\n\r\n1. [arXiv:2302.08173](https://arxiv.org/abs/2302.08173)\r\n2. [arXiv:1908.10529](https://arxiv.org/abs/1908.10529)\r\n3. [arXiv:math/0012051](https://arxiv.org/abs/math/0012051)\r\n4. [arXiv:2612.37837](https://arxiv.org/abs/2612.37837)\r\n"
   },
   {
     "id": "AI4Solid-0052",

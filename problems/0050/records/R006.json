@@ -1,0 +1,23 @@
+{
+  "id": "AI4Solid-0050-R006",
+  "problem_id": "AI4Solid-0050",
+  "problem_version": "1.0.0",
+  "published": "2026-12-31",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "At most five coincidences of the fundamental Love-wave speeds of nearby two-layer profiles in an explicit parameter region",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Love_Wave_Coincidences/tree/v1.0.0",
+    "Physics Commons #16047": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16047"
+  },
+  "type": "Partial result · at most five coincidences for nearby profiles in an explicit parameter region (computer-assisted); distant pairs remain open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Love_Wave_Coincidences/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16047",
+  "registered": "2026-12-31T12:45:00+00:00",
+  "source_submitter": "ssong26"
+}
