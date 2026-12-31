@@ -1,5 +1,238 @@
 [
   {
+    "id": "AI4Solid-0004",
+    "title": "Strong Eshelby Conjecture: Two Equal Principal Eigenstresses",
+    "version": "1.0.0",
+    "language": "en",
+    "field": "Linear elasticity",
+    "category": "Conjecture",
+    "dimension": "3D",
+    "tags": [
+      "rigidity",
+      "inclusion",
+      "ellipsoid",
+      "Lean 4"
+    ],
+    "summary": "If one uniform eigenstress with two equal principal values induces constant strain, must the inclusion be an ellipsoid?",
+    "origin": "AI4Solid formulation based on Song (2026), v1.0.2",
+    "n": "0004",
+    "records": [
+      {
+        "id": "AI4Solid-0004-R010",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-31",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: long inclusions",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Long_Eshelby_Inclusions/tree/v1.0.0",
+          "Physics Commons #16291 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16291"
+        },
+        "type": "Partial result · long tilted inclusions with −1 < c ≤ −c₀ are ellipsoids under stated conditions; the first field condition alone does not give J ≥ 0; −1 < c < 1/2 remains open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Long_Eshelby_Inclusions/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16291",
+        "registered": "2026-12-31T16:30:00+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-31, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0004-R002",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-30",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: estimates in the open range",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
+          "Physics Commons #15357 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357"
+        },
+        "type": "Partial result",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Lean 4 · Theorems 1.1 to 1.4 and Lemma 5.1 (author-reported)",
+        "evidence": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357",
+        "registered": "2026-12-30T15:01:30+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
+        "id": "AI4Solid-0004-R009",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-29",
+        "authors": "Yue Ma",
+        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #12993)",
+        "links": {
+          "Physics Commons #12993 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
+          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-12993/"
+        },
+        "type": "Physics Commons contribution · connected fibers along the loading direction",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
+        "registered": "2026-12-30T21:36:03+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "yuema137"
+      },
+      {
+        "id": "AI4Solid-0004-R001",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "A partial result on the strong Eshelby conjecture for eigenstresses with two equal principal values",
+        "published": "2026-12-22",
+        "links": {
+          "Zenodo · v1.0.2": "https://doi.org/10.5281/zenodo.25554554",
+          "GitHub · Lean 4": "https://github.com/ssong26/Eshelby_Conjecture/releases/tag/v1.0.2"
+        },
+        "type": "Partial result",
+        "publication": "Zenodo preprint",
+        "peer_review": "Not reported",
+        "formal_verification": "Lean 4 · Theorem 1 (author-reported)",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-29T01:46:02.047575+00:00"
+      },
+      {
+        "id": "AI4Solid-0004-R007",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-17",
+        "authors": "Qingyun Qian",
+        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #2429)",
+        "links": {
+          "Physics Commons #2429 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2429",
+          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-2429/"
+        },
+        "type": "Physics Commons contribution · conditional rigidity when the strain matches a given ellipsoid",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2429",
+        "registered": "2026-12-30T21:36:03+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "QingyunQian"
+      },
+      {
+        "id": "AI4Solid-0004-R008",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-17",
+        "authors": "Xinglang Zhang, Zhiqing Cui",
+        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #2398)",
+        "links": {
+          "Physics Commons #2398 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
+          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-2398/"
+        },
+        "type": "Physics Commons contribution · stability near spheroids and generic ellipsoids",
+        "publication": "Not reported",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
+        "registered": "2026-12-30T21:36:03+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
+        "source_submitter": "DelicateNorman"
+      },
+      {
+        "id": "AI4Solid-0004-R006",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2023",
+        "authors": "Tianyu Yuan, Kefu Huang and Jianxiang Wang",
+        "title": "A constrained proof of the strong version of the Eshelby conjecture for three-dimensional isotropic media",
+        "links": {
+          "DOI": "https://doi.org/10.1007/s10409-023-22064-x"
+        },
+        "type": "Partial result · strong conjecture",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0004-R005",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2010",
+        "authors": "Habib Ammari, Yves Capdeboscq, Hyeonbae Kang, Hyundae Lee, Graeme W. Milton and Habib Zribi",
+        "title": "Progress on the strong Eshelby's conjecture and extremal structures for the elastic moment tensor",
+        "links": {
+          "DOI": "https://doi.org/10.1016/j.matpur.2010.01.003"
+        },
+        "type": "Partial result · strong conjecture",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0004-R003",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2008",
+        "authors": "Hyeonbae Kang and Graeme W. Milton",
+        "title": "Solutions to the Pólya–Szegö Conjecture and the Weak Eshelby Conjecture",
+        "links": {
+          "DOI": "https://doi.org/10.1007/s00205-007-0087-z"
+        },
+        "type": "Weak conjecture proved",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      },
+      {
+        "id": "AI4Solid-0004-R004",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2008",
+        "authors": "Liping Liu",
+        "title": "Solutions to the Eshelby conjectures",
+        "links": {
+          "DOI": "https://doi.org/10.1098/rspa.2007.0219"
+        },
+        "type": "Weak conjecture proved",
+        "publication": "Journal article",
+        "peer_review": "Not reported",
+        "formal_verification": "Not reported",
+        "method": "Curated",
+        "submitted_by": null,
+        "registered": "2026-12-30T21:36:03+00:00"
+      }
+    ],
+    "body": "# AI4Solid-0004 · Strong Eshelby Conjecture\r\n\r\n## Question\r\n\r\nCan a non-ellipsoidal inclusion sustain a uniform interior strain under **one** nonzero uniform eigenstress with exactly two equal principal values? This is the inverse question. The [classical forward problem](../0001/index.html) starts with an ellipsoid and asks for its elastic field.\r\n\r\n## Mathematical formulation\r\n\r\nLet $\\Omega\\subset\\mathbb R^3$ be a nonempty bounded connected Lipschitz domain in a homogeneous isotropic infinite solid with shear modulus $\\mu>0$ and $-1<\\nu<1/2$. In principal coordinates prescribe\r\n\r\n$$\r\nS=\\operatorname{diag}(k_1,k_1,k_3),\\qquad k_1\\ne k_3.\r\n$$\r\n\r\nLet $u$ be a whole-space weak solution with $\\nabla u\\in L^2(\\mathbb R^3)$, where $C$ is the isotropic elasticity tensor and $\\varepsilon(u)$ is the symmetric gradient. Use the sign convention\r\n\r\n$$\r\n\\operatorname{div}\\big(C:\\varepsilon(u)-S\\,\\mathbf 1_\\Omega\\big)=0.\r\n$$\r\n\r\nIf $\\varepsilon(u)$ is constant almost everywhere in $\\Omega$, prove that $\\Omega$ is an ellipsoid or construct a counterexample. The hypothesis concerns a single loading, not every possible eigenstress.\r\n\r\n## Scope of the recorded result\r\n\r\n[Song (2026), Theorem 1](https://doi.org/10.5281/zenodo.25554554) reports rigidity for\r\n\r\n$$\r\nk_1\\ne0,\\qquad 2\\nu\\le k_3/k_1\\le 3-4\\nu .\r\n$$\r\n\r\nThe author reports equality up to a null set for bounded connected open inclusions and exact equality for Lipschitz domains. The archive includes a Lean 4 formalization of Theorem 1.\r\n\r\n## Outside this result\r\n\r\nThe uniaxial case $k_1=0$ and ratios outside the stated interval are not covered by this record. This describes the scope of the cited version, without making a claim about all subsequent work.\r\n",
+    "refs": "Classical background — [Eshelby (1957)](https://doi.org/10.1098/rspa.1957.0133). The forward result provides context for the converse question.\r\n\r\nThe two-equal-value formulation and parameter range follow [Siyuan Song, Zenodo v1.0.2](https://doi.org/10.5281/zenodo.25554554). [Accompanying formalization](https://github.com/ssong26/Eshelby_Conjecture/releases/tag/v1.0.2)."
+  },
+  {
     "id": "AI4Solid-0050",
     "title": "Six-Frequency Identifiability of Two-Layer Love Waves",
     "field": "Inverse problems",
@@ -604,214 +837,6 @@
     ],
     "body": "# AI4Solid-0003 · T-Stress and Path Stability of Pressurized Cracks\r\n\r\n## Question\r\n\r\nWhen a crack is opened by internal pressure, what quantity plays the role of the T-stress in the Cotterell–Rice criterion for the stability of straight Mode I growth? The question arises from a disagreement over the T-stress reported by Abaqus for cracks with loaded faces. The quantity extracted from the straight-crack stress field and the coefficient governing a perturbation of the crack path both need an explicit definition.\r\n\r\n## Technical statement\r\n\r\nStart with a straight crack in a homogeneous, isotropic, two-dimensional linear elastic solid in plane strain, with symmetric Mode I loading. Let $x$ point along the crack extension, $y$ be normal to the crack, and take tension as positive. Apply a prescribed uniform pressure $p>0$ to both crack faces, with zero shear traction. For the baseline propagation problem, assume the same pressure acts normal to the newly created faces up to the moving tip. Compare this with a case where a fluid lag leaves a finite traction-free segment behind the tip.\r\n\r\nLet $T_{xx}^{(0)}$ denote the constant coefficient of the physical stress $\\sigma_{xx}$ after removing the $K_I$ singular field. With pressure reaching the tip, the in-plane constant stress tensor of the straight-crack field is $\\operatorname{diag}(T_{xx}^{(0)},-p)$. The constant tangential stress in the field shifted by $pI$ is therefore $T_{xx}^{(0)}+p$. For the fully pressurized benchmark, this shift makes the face tractions zero on any orientation, provided the outer boundary data are transformed consistently.\r\n\r\nDerive the first-order change of $K_{II}$ for a small perturbation of the advancing crack path, including the traction on the perturbed faces, and impose local symmetry ($K_{II}=0$) at the advancing tip. Determine whether the sign governing growth or decay of the perturbation is that of $T_{xx}^{(0)}$, $T_{xx}^{(0)}+p$, or a quantity involving additional pressure or geometry terms. State the assumptions under which any single-coefficient criterion applies.\r\n\r\n## Benchmark requirements\r\n\r\nRelate the two reporting conventions to the actual path perturbation problem. A resolution should recover the original Cotterell–Rice result as $p\\to0$, show explicitly what changes if pressure stops short of the advancing tip, and check the prediction in a benchmark where the two reported coefficients have opposite signs. The pressurized edge crack used by Wang and Dempsey provides a starting point for that comparison.\r\n\r\n",
     "refs": "Adapted from [ssong26’s community submission](https://github.com/AI4Solid/LeanSolid/blob/main/CommunityProblems/t-stress-for-pressurized-cracks.md).\r\n\r\n\r\n\r\n1. B. Cotterell and J. R. Rice (1980). [Slightly curved or kinked cracks](https://doi.org/10.1007/BF00012619). *International Journal of Fracture*, 16, 155–169.\r\n2. X. Wang and J. P. Dempsey (2022). [On the T-stress extraction method used by current version of Abaqus](https://doi.org/10.1016/j.engfracmech.2022.108881). *Engineering Fracture Mechanics*, 276, 108881.\r\n3. J. A. Hurtado and K. Bose (2023). [Comments on Wang and Dempsey’s note](https://doi.org/10.1016/j.engfracmech.2023.109590). *Engineering Fracture Mechanics*, 291, 109590.\r\n4. H. Zhang, W. Kong, Y. H. Liu, and Y. J. Chao (2024). [Modified Williams’ crack tip solution including crack face pressure](https://doi.org/10.1016/j.engfracmech.2023.109721). *Engineering Fracture Mechanics*, article 109721.\r\n5. Dassault Systèmes. [T-stress extraction](https://docs.software.vt.edu/abaqusv2026/English/SIMACAETHERefMap/simathe-c-tstress.htm). *Abaqus 2026 Theory Guide*.\r\n\r\n"
-  },
-  {
-    "id": "AI4Solid-0004",
-    "title": "Strong Eshelby Conjecture: Two Equal Principal Eigenstresses",
-    "version": "1.0.0",
-    "language": "en",
-    "field": "Linear elasticity",
-    "category": "Conjecture",
-    "dimension": "3D",
-    "tags": [
-      "rigidity",
-      "inclusion",
-      "ellipsoid",
-      "Lean 4"
-    ],
-    "summary": "If one uniform eigenstress with two equal principal values induces constant strain, must the inclusion be an ellipsoid?",
-    "origin": "AI4Solid formulation based on Song (2026), v1.0.2",
-    "n": "0004",
-    "records": [
-      {
-        "id": "AI4Solid-0004-R002",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2026-12-30",
-        "authors": "Siyuan Song",
-        "orcid": "0000-0002-4362-2657",
-        "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: estimates in the open range",
-        "links": {
-          "GitHub · v1.0.0": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
-          "Physics Commons #15357 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357"
-        },
-        "type": "Partial result",
-        "publication": "Preprint",
-        "peer_review": "Not peer-reviewed",
-        "formal_verification": "Lean 4 · Theorems 1.1 to 1.4 and Lemma 5.1 (author-reported)",
-        "evidence": "https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15357",
-        "registered": "2026-12-30T15:01:30+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons issue label, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "ssong26"
-      },
-      {
-        "id": "AI4Solid-0004-R009",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2026-12-29",
-        "authors": "Yue Ma",
-        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #12993)",
-        "links": {
-          "Physics Commons #12993 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
-          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-12993/"
-        },
-        "type": "Physics Commons contribution · connected fibers along the loading direction",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12993",
-        "registered": "2026-12-30T21:36:03+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "yuema137"
-      },
-      {
-        "id": "AI4Solid-0004-R001",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "authors": "Siyuan Song",
-        "orcid": "0000-0002-4362-2657",
-        "title": "A partial result on the strong Eshelby conjecture for eigenstresses with two equal principal values",
-        "published": "2026-12-22",
-        "links": {
-          "Zenodo · v1.0.2": "https://doi.org/10.5281/zenodo.25554554",
-          "GitHub · Lean 4": "https://github.com/ssong26/Eshelby_Conjecture/releases/tag/v1.0.2"
-        },
-        "type": "Partial result",
-        "publication": "Zenodo preprint",
-        "peer_review": "Not reported",
-        "formal_verification": "Lean 4 · Theorem 1 (author-reported)",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-29T01:46:02.047575+00:00"
-      },
-      {
-        "id": "AI4Solid-0004-R007",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2026-12-17",
-        "authors": "Qingyun Qian",
-        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #2429)",
-        "links": {
-          "Physics Commons #2429 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2429",
-          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-2429/"
-        },
-        "type": "Physics Commons contribution · conditional rigidity when the strain matches a given ellipsoid",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2429",
-        "registered": "2026-12-30T21:36:03+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "QingyunQian"
-      },
-      {
-        "id": "AI4Solid-0004-R008",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2026-12-17",
-        "authors": "Xinglang Zhang, Zhiqing Cui",
-        "title": "Result on “Can a nonellipsoidal inclusion have uniform strain under one eigenstress with a double eigenvalue?” (submission #2398)",
-        "links": {
-          "Physics Commons #2398 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
-          "Result page": "https://openrsi.foundation/openrsi-physics/commons/r/PCR-2398/"
-        },
-        "type": "Physics Commons contribution · stability near spheroids and generic ellipsoids",
-        "publication": "Not reported",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/2398",
-        "registered": "2026-12-30T21:36:03+00:00",
-        "source_status": "accepted",
-        "source_status_scope": "Physics Commons result page, AI-checked, 2026-12-30, not peer review",
-        "source_submitter": "DelicateNorman"
-      },
-      {
-        "id": "AI4Solid-0004-R006",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2023",
-        "authors": "Tianyu Yuan, Kefu Huang and Jianxiang Wang",
-        "title": "A constrained proof of the strong version of the Eshelby conjecture for three-dimensional isotropic media",
-        "links": {
-          "DOI": "https://doi.org/10.1007/s10409-023-22064-x"
-        },
-        "type": "Partial result · strong conjecture",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0004-R005",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2010",
-        "authors": "Habib Ammari, Yves Capdeboscq, Hyeonbae Kang, Hyundae Lee, Graeme W. Milton and Habib Zribi",
-        "title": "Progress on the strong Eshelby's conjecture and extremal structures for the elastic moment tensor",
-        "links": {
-          "DOI": "https://doi.org/10.1016/j.matpur.2010.01.003"
-        },
-        "type": "Partial result · strong conjecture",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0004-R003",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2008",
-        "authors": "Hyeonbae Kang and Graeme W. Milton",
-        "title": "Solutions to the Pólya–Szegö Conjecture and the Weak Eshelby Conjecture",
-        "links": {
-          "DOI": "https://doi.org/10.1007/s00205-007-0087-z"
-        },
-        "type": "Weak conjecture proved",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      },
-      {
-        "id": "AI4Solid-0004-R004",
-        "problem_id": "AI4Solid-0004",
-        "problem_version": "1.0.0",
-        "published": "2008",
-        "authors": "Liping Liu",
-        "title": "Solutions to the Eshelby conjectures",
-        "links": {
-          "DOI": "https://doi.org/10.1098/rspa.2007.0219"
-        },
-        "type": "Weak conjecture proved",
-        "publication": "Journal article",
-        "peer_review": "Not reported",
-        "formal_verification": "Not reported",
-        "method": "Curated",
-        "submitted_by": null,
-        "registered": "2026-12-30T21:36:03+00:00"
-      }
-    ],
-    "body": "# AI4Solid-0004 · Strong Eshelby Conjecture\r\n\r\n## Question\r\n\r\nCan a non-ellipsoidal inclusion sustain a uniform interior strain under **one** nonzero uniform eigenstress with exactly two equal principal values? This is the inverse question. The [classical forward problem](../0001/index.html) starts with an ellipsoid and asks for its elastic field.\r\n\r\n## Mathematical formulation\r\n\r\nLet $\\Omega\\subset\\mathbb R^3$ be a nonempty bounded connected Lipschitz domain in a homogeneous isotropic infinite solid with shear modulus $\\mu>0$ and $-1<\\nu<1/2$. In principal coordinates prescribe\r\n\r\n$$\r\nS=\\operatorname{diag}(k_1,k_1,k_3),\\qquad k_1\\ne k_3.\r\n$$\r\n\r\nLet $u$ be a whole-space weak solution with $\\nabla u\\in L^2(\\mathbb R^3)$, where $C$ is the isotropic elasticity tensor and $\\varepsilon(u)$ is the symmetric gradient. Use the sign convention\r\n\r\n$$\r\n\\operatorname{div}\\big(C:\\varepsilon(u)-S\\,\\mathbf 1_\\Omega\\big)=0.\r\n$$\r\n\r\nIf $\\varepsilon(u)$ is constant almost everywhere in $\\Omega$, prove that $\\Omega$ is an ellipsoid or construct a counterexample. The hypothesis concerns a single loading, not every possible eigenstress.\r\n\r\n## Scope of the recorded result\r\n\r\n[Song (2026), Theorem 1](https://doi.org/10.5281/zenodo.25554554) reports rigidity for\r\n\r\n$$\r\nk_1\\ne0,\\qquad 2\\nu\\le k_3/k_1\\le 3-4\\nu .\r\n$$\r\n\r\nThe author reports equality up to a null set for bounded connected open inclusions and exact equality for Lipschitz domains. The archive includes a Lean 4 formalization of Theorem 1.\r\n\r\n## Outside this result\r\n\r\nThe uniaxial case $k_1=0$ and ratios outside the stated interval are not covered by this record. This describes the scope of the cited version, without making a claim about all subsequent work.\r\n",
-    "refs": "Classical background — [Eshelby (1957)](https://doi.org/10.1098/rspa.1957.0133). The forward result provides context for the converse question.\r\n\r\nThe two-equal-value formulation and parameter range follow [Siyuan Song, Zenodo v1.0.2](https://doi.org/10.5281/zenodo.25554554). [Accompanying formalization](https://github.com/ssong26/Eshelby_Conjecture/releases/tag/v1.0.2)."
   },
   {
     "id": "AI4Solid-0007",
