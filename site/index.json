@@ -43,6 +43,31 @@
         "source_submitter": "ssong26"
       },
       {
+        "id": "AI4Solid-0004-R011",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2026-12-31",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: flat and long flat inclusions",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Flat_Eshelby_Inclusions/tree/v1.0.0",
+          "Physics Commons #16742 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16742"
+        },
+        "type": "Partial result · flat, and long with any cross-sectional aspect ratio, tilted inclusions with −1 < c ≤ −c₀ are ellipsoids under stated angle conditions; −1 < c < 1/2 remains open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Flat_Eshelby_Inclusions/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16742",
+        "registered": "2026-12-31T20:00:00+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons issue label for v1.0.0, AI-checked, 2026-12-31, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
         "id": "AI4Solid-0004-R002",
         "problem_id": "AI4Solid-0004",
         "problem_version": "1.0.0",
