@@ -18,6 +18,31 @@
     "n": "0004",
     "records": [
       {
+        "id": "AI4Solid-0004-R012",
+        "problem_id": "AI4Solid-0004",
+        "problem_version": "1.0.0",
+        "published": "2027-01-01",
+        "authors": "Siyuan Song",
+        "orcid": "0000-0002-4362-2657",
+        "title": "The strong Eshelby conjecture for eigenstresses with two equal principal values: inclusions inside the matched ellipsoid and special classes of shapes",
+        "links": {
+          "GitHub · v1.0.0": "https://github.com/ssong26/Special_Eshelby_Inclusions/tree/v1.0.0",
+          "Physics Commons #18073 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18073"
+        },
+        "type": "Partial result · inclusions contained in the matched ellipsoid (−1 < c < 0) and four special classes of shapes are ellipsoids, tilt allowed; −1 < c < 1/2 remains open",
+        "publication": "Preprint",
+        "peer_review": "Not peer-reviewed",
+        "formal_verification": "Not reported",
+        "evidence": "https://github.com/ssong26/Special_Eshelby_Inclusions/tree/v1.0.0",
+        "method": "Curated",
+        "submitted_by": null,
+        "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18073",
+        "registered": "2027-01-01T14:10:00+00:00",
+        "source_status": "accepted",
+        "source_status_scope": "Physics Commons listing for v1.0.0, AI-checked, grade B, 2027-01-01, not peer review",
+        "source_submitter": "ssong26"
+      },
+      {
         "id": "AI4Solid-0004-R010",
         "problem_id": "AI4Solid-0004",
         "problem_version": "1.0.0",
