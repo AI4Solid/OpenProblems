@@ -1,0 +1,25 @@
+{
+  "id": "AI4Solid-0053-R006",
+  "problem_id": "AI4Solid-0053",
+  "problem_version": "1.0.0",
+  "published": "2027-01-01",
+  "authors": "Siyuan Song",
+  "orcid": "0000-0002-4362-2657",
+  "title": "At most three strict local minima of the fitted waiting-time error for three modes",
+  "links": {
+    "GitHub · v1.0.0": "https://github.com/ssong26/Fitted_Waiting_Times/tree/v1.0.0",
+    "Physics Commons #18111 · accepted": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18111"
+  },
+  "type": "Partial result · at most three strict local minima for n = 3, for all rates, positive strengths and true waiting times (computer-assisted); n ≥ 4 remains open",
+  "publication": "Preprint",
+  "peer_review": "Not peer-reviewed",
+  "formal_verification": "Not reported",
+  "evidence": "https://github.com/ssong26/Fitted_Waiting_Times/tree/v1.0.0",
+  "method": "Curated",
+  "submitted_by": null,
+  "issue": "https://github.com/OpenRSI-Foundation/physics-commons/issues/18111",
+  "registered": "2027-01-02T04:13:53+00:00",
+  "source_status": "accepted",
+  "source_status_scope": "Physics Commons listing for v1.0.0, AI-checked, grade B, 2027-01-01, not peer review",
+  "source_submitter": "ssong26"
+}
